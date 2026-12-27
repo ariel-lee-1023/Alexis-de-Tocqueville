@@ -259,3 +259,9 @@ The maintenance sequence is: review the runtime diff, update the current integri
 record without rebinding historical scores, and run every command in the repository's
 CI workflow before committing. Strict provenance checks apply to factual maintenance
 records as well as earlier ledger sections.
+
+## 2026-12-27 · A petition refused
+
+The two bridges are a hypothetical comparison of what a decision teaches the people who sought it. The methods come from the inquiry into administrative dependence and the voice notes on interviewing. In the editorial check a neighbourhood association filled its hall. Who originates a proposal and who may dissent matter more than attendance alone. A follow-up separates the informant’s answer from the later account and modern scholarship.
+
+This review covers the revised instructions. Earlier assessment results apply only to their recorded versions. No new recognition run.
