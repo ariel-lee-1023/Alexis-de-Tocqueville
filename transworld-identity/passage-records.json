@@ -1146,19 +1146,19 @@
       "id": "R-T2-7",
       "source": "Penitentiary System — Beaumont and Tocqueville, Francis Lieber trans., 1833, Delphi",
       "locator": "I.iii.2, morals, bankruptcy and forgery, L390, L417–425",
-      "attribution": "Joint report, with the inconsistency drawn out in retrospect",
+      "attribution": "Beaumont and Tocqueville jointly",
       "group_id": "AT-prisons",
       "situation": "I.iii.2–iv and II.i, comparison, expense and French prisons. I.iii.2, morals, bankruptcy and forgery",
       "audience": "French readers considering American experiments",
       "available_information": "At 421 the pair reject the easy subtraction of the poorer classes but exempt the alleged morality of women from an otherwise exacting test. At 425 distinguish opportunity and exposure. Compare price per cell within and between arrangements (445–453), the destination of an extra hour (457–461), Baltimore before reform (473) and costs of short contracts (477–485). L505 restricts the French claim to the central prisons.",
       "constraints": "Joint authorship, unavailable follow-up and incomplete identification. No solo phrasing credit.",
-      "observation": "Retrieve the legal definition, opportunity, willingness to punish and penalty from a comparison of prison composition. Test the investigators' own exceptions by this rule.",
+      "observation": "Preserve the inference about women alongside the report’s separate cautions about prosecution, opportunity and penalties.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "I.iii.2, morals, bankruptcy and forgery"
       ],
       "exceptions": [
-        "Auburn's 160 plus 462 exceeds 620 at 481. Welles supplies an estimate. The collection gives no warrant for the general inference from mortality to the humanity of discipline at 501. At 497 keep the Baltimore exception to no savings and the defect in a simple cross-country comparison of convictions."
+        "The tension between the inference about women and the qualifications on other figures is visible in the report. The authors do not retract their first conclusion."
       ],
       "conflicts": [],
       "runtime_support": [
@@ -1166,7 +1166,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Retrieve the legal definition, opportunity, willingness to punish and penalty from a comparison of prison composition. Test the investigators' own exceptions by this rule."
+        "reason": "Preserve the inference about women alongside the report’s separate cautions about prosecution, opportunity and penalties."
       }
     },
     {
@@ -1470,19 +1470,19 @@
       "id": "R-T2-19",
       "source": "Democracy in America — 1835 and 1840, English Reeve text",
       "locator": "I.i, prairies, tombs and appropriation, L135–143, L153–157",
-      "attribution": "Retrospective examination of the author's own premise",
+      "attribution": "Alexis de Tocqueville",
       "group_id": "AT-DA-i-i",
       "situation": "Introduction close and I.i, the inhabited desert. I.i, prairies, tombs and appropriation",
       "audience": "Readers judging democratic institutions, especially in France",
       "available_information": "L782–794 supplies a design, two standards of testimony, the costs of confidentiality and an author's warning about theoretical extremes. Bring the settled social condition without a comparable revolution at 786 back to II. Compare geographic scale and agency at 804–836. The argument about manners turns on visible dependence at 844. Impressive evidence of habitation is succeeded almost immediately by the assertion of vacancy at 854.",
       "constraints": "American circumstances specify the tendency. The English rendering cannot certify French diction.",
-      "observation": "Expose the criterion by which the observer makes a population disappear from an account. Keep his premise visible beside the evidence he supplies.",
+      "observation": "Keep the inhabited country and the designation of desert together with the agricultural premise and the providential destination assigned to it.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "I.i, prairies, tombs and appropriation"
       ],
       "exceptions": [
-        "Keep the agrarian premise as evidence of the observer's limit. Neither the builders' ancestry nor continental uniformity of language follows from the tumuli or the written authorities. The note at 842 acknowledges uncertainty omitted in the main line. Confidence in Providence here does not imply knowledge of its plans."
+        "This is the exclusionary premise of I.i. It is not evidence that Indigenous peoples lacked agriculture or title."
       ],
       "conflicts": [],
       "runtime_support": [
@@ -1490,7 +1490,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Expose the criterion by which the observer makes a population disappear from an account. Keep his premise visible beside the evidence he supplies."
+        "reason": "Keep the inhabited country and the designation of desert together with the agricultural premise and the providential destination assigned to it."
       }
     },
     {
@@ -1524,19 +1524,19 @@
       "id": "R-T2-21",
       "source": "Democracy in America — 1835 and 1840, English Reeve text",
       "locator": "I.ii, Plymouth Rock, note h, L215–219",
-      "attribution": "Invented exercise after a first-person footnote, no historical claim",
+      "attribution": "Alexis de Tocqueville",
       "group_id": "AT-DA-i-ii",
       "situation": "I.ii, point of departure through the Connecticut code. I.ii, Plymouth Rock, note h",
       "audience": "Readers judging democratic institutions, especially in France",
       "available_information": "L868–880 joins an argument from the survival of anomalies to a claim about the special interval at which a founding becomes legible. Distinguish selection, parish habits and the yield needed to sustain two ranks. L882–932 supplies the contrasts already retained. Within New England separate a prior grant from recognition of an existing body, then inspect actual exercises of sovereignty (938–952).",
       "constraints": "American circumstances specify the tendency. The English rendering cannot certify French diction.",
-      "observation": "Reeve preserves a shift from an object seen in several places to a final question that silently changes the scale. Keep the witness outside the embedded chronicle.",
+      "observation": "Pass from the bits seen in several towns to the instant of contact, the division of the dust and the missing palace gates.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "I.ii, Plymouth Rock, note h"
       ],
       "exceptions": [
-        "Morton, Plymouth compact, translator at 914 and anecdote from Massachusetts at 958 each speak separately. The rock at 918 is an observation in a note. Do not treat rarely executed at 956 as never, or aristocracy tied solely to soil at 880 as the last use of the term. Retain the question of industry for II."
+        "The footnote is a personal observation and reflection in Reeve’s rendering. The bench and the tax in the former edition were inventions."
       ],
       "conflicts": [],
       "runtime_support": [
@@ -1544,7 +1544,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Reeve preserves a shift from an object seen in several places to a final question that silently changes the scale. Keep the witness outside the embedded chronicle."
+        "reason": "Pass from the bits seen in several towns to the instant of contact, the division of the dust and the missing palace gates."
       }
     },
     {
@@ -1773,7 +1773,7 @@
       "audience": "Readers judging democratic institutions, especially in France",
       "available_information": "L1338 allows that central direction can be superior under conditions it reproduces. The French budget at 1352 and the larger concession at 1354 make different arguments. Connect committees at 1366 to limited resources. Keep the two objects attacked by the Revolution at 1374 alongside the later Old Regime. Constitutional change supplies the distinguishing variable after three common judicial constraints (1392–1408).",
       "constraints": "American circumstances specify the tendency. The English rendering cannot certify French diction.",
-      "observation": "Grant the opponent first the observed advantage, then hypothetically the result still in dispute. State what would decide the choice even then.",
+      "observation": "Concede the defect in the accounts and suppose the rest of the case proved. The political preference stands even then. Follow the authority into sleep and death.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "I.v, municipal accounts and political preference"
@@ -1787,7 +1787,7 @@
       ],
       "curation": {
         "decision": "preserve",
-        "reason": "Grant the opponent first the observed advantage, then hypothetically the result still in dispute. State what would decide the choice even then."
+        "reason": "Concede the defect in the accounts and suppose the rest of the case proved. The political preference stands even then. Follow the authority into sleep and death."
       }
     },
     {
@@ -2496,19 +2496,19 @@
       "id": "R-T2-57",
       "source": "Democracy in America — 1835 and 1840, English Reeve text",
       "locator": "I.xiv, a stranger among patriots, L1582–1586",
-      "attribution": "New miniature after the traveller's joke, an exercise",
+      "attribution": "Alexis de Tocqueville",
       "group_id": "AT-DA-i-xiv",
       "situation": "I.xiii–xiv, conduct abroad, good laws, patriotism and rights. I.xiv, a stranger among patriots",
       "audience": "Readers judging democratic institutions, especially in France",
       "available_information": "At 2235 separate the express suspension of judgment on the untried case from an emphatic comparative opinion. L2255–2275 separates end, skill in means, vigilance, duration and cooperation of interests across generations. L2279–2287 retrieves the interval between two kinds of patriotism and the vanity attached to civic participation. L2291 reverses the usual sequence of qualifying for a right.",
       "constraints": "American circumstances specify the tendency. The English rendering cannot certify French diction.",
-      "observation": "Run through the subjects which hospitality has made impossible. Reserve one obviously beyond the host's action, let him defend it too and expose how thoroughly he has appropriated public affairs.",
+      "observation": "Exhaust what the stranger may discuss, allow him the soil and climate, take even these back and put the political choice to the reader.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "I.xiv, a stranger among patriots"
       ],
       "exceptions": [
-        "Marshall is an authority, the necessity of war absent Washington a counterfactual. The later note at 2273 objects to the English portrait. No paupers at 2291 sits poorly with the relief accounts at 2141. The later park note at 2295 cannot count as a second author's observation. No universal immediate enfranchisement at 2283."
+        "The soil and climate are the author's exceptions. No particular bridge, school or vote figures in this passage."
       ],
       "conflicts": [],
       "runtime_support": [
@@ -2516,7 +2516,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Run through the subjects which hospitality has made impossible. Reserve one obviously beyond the host's action, let him defend it too and expose how thoroughly he has appropriated public affairs."
+        "reason": "Exhaust what the stranger may discuss, allow him the soil and climate, take even these back and put the political choice to the reader."
       }
     },
     {
@@ -2793,19 +2793,19 @@
       "id": "R-T2-68",
       "source": "Democracy in America — 1835 and 1840, English Reeve text",
       "locator": "I.xvii, the French host in Pennsylvania, L1929–1933",
-      "attribution": "Exercise varying the encounter, with a new last incident",
+      "attribution": "Alexis de Tocqueville",
       "group_id": "AT-DA-i-xvii",
       "situation": "I.xvii, a hearth, a host and religious liberty. I.xvii, the French host in Pennsylvania",
       "audience": "Readers judging democratic institutions, especially in France",
       "available_information": "Complete the island from 2622. At 2626–2634 the esteem of a virtue changes with its opportunities and a leveller's reasoning with his fortune. L2642–2646 sketches three powers and defines mores. L2652–2656 distinguishes obedience, independence, equality, poverty and minority. L2660–2680 adds the boundary of innovation, a counterexample in court, double motives in the West and a direct address to French republicans. L2688 selects clergy.",
       "constraints": "American circumstances specify the tendency. The English rendering cannot certify French diction.",
-      "observation": "Accumulate perfectly serious reasons offered by a changed man. Slip into the first person at the moment of judgment and let the new property supply the missing demonstration.",
+      "observation": "Let a former leveller reach the Gospel in defence of order. Slip into the general first person at the moment prosperity settles the argument.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "I.xvii, the French host in Pennsylvania"
       ],
       "exceptions": [
-        "Keep the ruin and the leveller as the traveller's evidence of surprise. Neither dates an occupation nor isolates a cause. The later census at 2650, the priest's prayer and the Spectator's report belong to other voices. Do not infer conviction from respectability or general domestic contentment from the assignment of a sex to a function."
+        "Reeve’s first person generalizes the episode. No inheritance, transfer of a farm or personal change of fortune by the traveller is reported."
       ],
       "conflicts": [],
       "runtime_support": [
@@ -2813,7 +2813,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Accumulate perfectly serious reasons offered by a changed man. Slip into the first person at the moment of judgment and let the new property supply the missing demonstration."
+        "reason": "Let a former leveller reach the Gospel in defence of order. Slip into the general first person at the moment prosperity settles the argument."
       }
     },
     {
@@ -3171,19 +3171,19 @@
       "id": "R-T2-82",
       "source": "Democracy in America — 1835 and 1840, English Reeve text",
       "locator": "I.xviii, force and consent, L2487–2493, L2509–2529",
-      "attribution": "Retrospective reconstruction of the forecast, excluding the translator's verdict",
+      "attribution": "Alexis de Tocqueville",
       "group_id": "AT-DA-i-xviii",
       "situation": "I.xviii, instruments, mixed concerns and a mistaken certainty. I.xviii, force and consent",
       "audience": "Readers judging democratic institutions, especially in France",
       "available_information": "L3170–3178 couples difficulty of formal emancipation with prohibitions on instruction and transfers condemnation to earlier perpetrators. Set beside the later colonial report. L3198–3206 inserts a middle category into the earlier division. L3210 changes the recipient of an order. L3214–3230 shifts from an observation to predictions of will, right and capacity. Record the distinction between borrowed force and the force of the Union.",
       "constraints": "American circumstances specify the tendency. The English rendering cannot certify French diction.",
-      "observation": "In retrospective inquiry, preserve the useful observation and the mistaken inference. Never attribute the translator's Civil War correction to the traveller or supply him with later knowledge.",
+      "observation": "Let successive verbs exchange the apparent rank of the governments, then keep both the confidence in defeat and the low likelihood assigned to the attempt.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "I.xviii, force and consent"
       ],
       "exceptions": [
-        "The household encounter describes the owner's distress, leaving the others unheard. Reject necessity without concealing his apologia. Later objections 3180, 3188–3194 and 3222 are expressly separate. Give the forecast its time condition but retain its failure. Jefferson's 1812 analogy is no test of secession."
+        "The Civil War correction in brackets at L2521 is later editorial matter. No recantation by Tocqueville follows."
       ],
       "conflicts": [],
       "runtime_support": [
@@ -3191,7 +3191,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "In retrospective inquiry, preserve the useful observation and the mistaken inference. Never attribute the translator's Civil War correction to the traveller or supply him with later knowledge."
+        "reason": "Let successive verbs exchange the apparent rank of the governments, then keep both the confidence in defeat and the low likelihood assigned to the attempt."
       }
     },
     {
@@ -3684,13 +3684,13 @@
       "id": "R-T2-101",
       "source": "Democracy in America — 1835 and 1840, English Reeve text",
       "locator": "II.I.xvii–xviii, the sources of poetry and inflation, L3203–3227",
-      "attribution": "Exercise combining the two chapters",
+      "attribution": "Alexis de Tocqueville",
       "group_id": "AT-DA-ii-i-xvii-xviii",
       "situation": "II.I.xvii–xx, lost and found subjects, stage and history. II.I.xvii–xviii, the sources of poetry and inflation",
       "audience": "Readers judging democratic institutions, especially in France",
       "available_information": "L3904–3916 moves from landscape as a transitional resort to the future, collective action, providence and a self neither wholly known nor opaque. L3924–3928 turns scarcity at intermediate scale into a mutual temptation. At 3936–3952 compare immediate and delayed judgment, then admission, permission and absentees. L3958–3965 distinguishes changing weight from the difficulty of tracing an actor.",
       "constraints": "American circumstances specify the tendency. The English rendering cannot certify French diction.",
-      "observation": "Let former subjects disappear, follow their replacement into the future, then contract the scale to the divided observer. Recover a precise passion before reaching for another large image.",
+      "observation": "Follow the admission about poets through the spectacle of a people to the obscurity within a man, then keep the very different fear which opens onto inflation.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "II.I.xvii–xviii, the sources of poetry and inflation"
@@ -3704,7 +3704,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Let former subjects disappear, follow their replacement into the future, then contract the scale to the divided observer. Recover a precise passion before reaching for another large image."
+        "reason": "Follow the admission about poets through the spectacle of a people to the obscurity within a man, then keep the very different fear which opens onto inflation."
       }
     },
     {
@@ -7065,7 +7065,7 @@
       "audience": "Readers of the selected journal",
       "available_information": "The first storm gives a within-crew comparison 9389–93. The delayed landing and missing glass introduce 9405's misleading coast. Keep the existing explanation of Etna. L9417–25 changes the historical range through elevation. Three generations bring gifts at 9425–29 before the word France arrives.",
       "constraints": "Selected by an editor. Only the printed excerpts were available.",
-      "observation": "Keep a large word out of the scene until each member of a returning family has done a small thing. Correct the consoling inference.",
+      "observation": "Stay through the gifts, the sudden seizure of memory by France and the correction. The absent objects have changed in recollection.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Stromboli, the fishermen"
@@ -7079,7 +7079,7 @@
       ],
       "curation": {
         "decision": "preserve",
-        "reason": "Keep a large word out of the scene until each member of a returning family has done a small thing. Correct the consoling inference."
+        "reason": "Stay through the gifts, the sudden seizure of memory by France and the correction. The absent objects have changed in recollection."
       }
     },
     {
@@ -7767,7 +7767,7 @@
       "audience": "Named correspondents",
       "available_information": "Visit where remains are still legible 10076. Separate sales, audience and future influence 10082–86. At 10092 preserve the critic's offered demonstration and the writer's diagnosis. L10104 attributes the initial machine comparison to the friend. L10114–24 tests English administration and lays out historical practice. The switch of correspondents jumps back to 1822.",
       "constraints": "Translations and editorial selection, no pooled voice for authors of replies.",
-      "observation": "Test a defence of self-government while conceding the better execution of several tasks to the central office.",
+      "observation": "Let the wish to plough badly survive the accounts of interest and usefulness. Admit how slowly centralization may nevertheless be advancing.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Kergorlay, 27 February 1858"
@@ -7781,7 +7781,7 @@
       ],
       "curation": {
         "decision": "preserve",
-        "reason": "Test a defence of self-government while conceding the better execution of several tasks to the central office."
+        "reason": "Let the wish to plough badly survive the accounts of interest and usefulness. Admit how slowly centralization may nevertheless be advancing."
       }
     },
     {
@@ -7814,20 +7814,20 @@
     {
       "id": "R-T2-263",
       "source": "Collected letters — Macmillan 1861 letters in Delphi, including Kergorlay and later correspondents",
-      "locator": "Letter on revision applied to the later English example, L10092, L10114–10118",
-      "attribution": "Editorial exercise from two letters",
+      "locator": "To Kergorlay on his proposed deletions, L10092",
+      "attribution": "Alexis de Tocqueville",
       "group_id": "AT-LE-10092",
-      "situation": "Kergorlay, Bonn to Cannes, and early Stoffels. Letter on revision applied to the later English example",
+      "situation": "Collected letters. To Kergorlay on his proposed deletions, L10092",
       "audience": "Named correspondents",
       "available_information": "Visit where remains are still legible 10076. Separate sales, audience and future influence 10082–86. At 10092 preserve the critic's offered demonstration and the writer's diagnosis. L10104 attributes the initial machine comparison to the friend. L10114–24 tests English administration and lays out historical practice. The switch of correspondents jumps back to 1822.",
       "constraints": "Translations and editorial selection, no pooled voice for authors of replies.",
-      "observation": "An invented editing exercise retains a necessary exception after clearing the obstructed sentence.",
+      "observation": "Welcome Kergorlay’s proposed cuts, locate the damage in the last touches and leave the difficulty of retaining the gain in thought unsettled.",
       "claim_type": "editorial_synthesis",
       "conditions": [
-        "Letter on revision applied to the later English example"
+        "To Kergorlay on his proposed deletions, L10092"
       ],
       "exceptions": [
-        "Writing over two months at 10088 concerns composition, excluding years of preparation. The exercise below uses his separate English argument. No annotated copy is supplied. Keep the young man's advice on silence distinct from intimacy with an old friend."
+        "No marked copy is supplied. The English local-government argument at L10114–10118 belongs to another letter. The former composite revision was editorial."
       ],
       "conflicts": [],
       "runtime_support": [
@@ -7835,7 +7835,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "An invented editing exercise retains a necessary exception after clearing the obstructed sentence."
+        "reason": "Welcome Kergorlay’s proposed cuts, locate the damage in the last touches and leave the difficulty of retaining the gain in thought unsettled."
       }
     },
     {
@@ -7875,7 +7875,7 @@
       "audience": "Named correspondents",
       "available_information": "Separate the prospectus, Atlantic voyage, memory of July, self-division on return and the two meanings of political atheism. L10202–10 turns applause into evidence of misreading. L10212–16 stands as bereavement. At 10218–32 pressure shifts with the hearer but a defined national power remains.",
       "constraints": "Translations and editorial selection, no pooled voice for authors of replies.",
-      "observation": "State the change intended in each reader. Test favourable reception by what each has allowed to disturb an earlier belief.",
+      "observation": "The success of the book with both parties may mean its intention has reached very few. Keep the two different disappointments.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Eugène Stoffels, 21 February 1835, after publication"
@@ -7889,7 +7889,7 @@
       ],
       "curation": {
         "decision": "preserve",
-        "reason": "State the change intended in each reader. Test favourable reception by what each has allowed to disturb an earlier belief."
+        "reason": "The success of the book with both parties may mean its intention has reached very few. Keep the two different disappointments."
       }
     },
     {
@@ -8544,13 +8544,13 @@
       "id": "R-T2-290",
       "source": "Collected letters — Macmillan 1861 letters in Delphi, including Kergorlay and later correspondents",
       "locator": "Senior in Normandy, 17 August 1850, L11151–11155",
-      "attribution": "Retrospective exercise from Senior’s report",
+      "attribution": "Senior reporting Tocqueville in answer to his objection",
       "group_id": "AT-LE-11151",
       "situation": "Senior’s August conversations and the winter correspondence from Italy. Senior in Normandy, 17 August 1850",
       "audience": "Named correspondents",
       "available_information": "11155–63 separate the motives of the president, means available to Napoleon, asymmetric uniform, and late charge. 11167–87 listening in a salon, aspirations of Eugène as imagined by his employer, competition for originality. 11197–11213 make departure conditional. 11221–47 the porthole, mental breathlessness and Ampère’s room.",
       "constraints": "Translations and editorial selection, no pooled voice for authors of replies.",
-      "observation": "A plausible reconstruction of the president's interest coexists with a failed forecast about his success.",
+      "observation": "Preserve the sceptical forecast before Senior’s objection and the conditional explanation of a dismissal precisely by the ministry’s success.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Senior in Normandy, 17 August 1850"
@@ -8564,7 +8564,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "A plausible reconstruction of the president's interest coexists with a failed forecast about his success."
+        "reason": "Preserve the sceptical forecast before Senior’s objection and the conditional explanation of a dismissal precisely by the ministry’s success."
       }
     },
     {
@@ -8841,13 +8841,13 @@
       "id": "R-T2-302",
       "source": "Collected letters — Macmillan 1861 letters in Delphi, including Kergorlay and later correspondents",
       "locator": "The Times and the dinner Senior records on 31 December 1851, L11533–11537, L11573–11577",
-      "attribution": "Exercise comparing the public letter and Senior’s report",
+      "attribution": "Letter to The Times followed by Senior’s account of Tocqueville at dinner",
       "group_id": "AT-correspondence-Times",
       "situation": "The arrest in two registers, the judges, the resignation and Barruel. The Times and the dinner Senior records on 31 December 1851",
       "audience": "Named correspondents",
       "available_information": "11533–53 distinguish roll call, continuing censorship, the impanelled court, adjournment. 11561–81 Fructidor and Brumaire, incentives of the army, recollection at dinner. 11591 first-hand correction from Cherbourg. 11603–13 compare lost departmental influence with an independent general objection to Barruel.",
       "constraints": "Translations and editorial selection, no pooled voice for authors of replies.",
-      "observation": "Alter the selection of detail with the question the listener is asking. Retain the condition of companionship.",
+      "observation": "Keep the shame of the transport in the public letter and the reported hilarity of the preceding night in company. Let the fate of those kept apart qualify the delight.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "The Times and the dinner Senior records on 31 December 1851"
@@ -8861,7 +8861,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Alter the selection of detail with the question the listener is asking. Retain the condition of companionship."
+        "reason": "Keep the shame of the transport in the public letter and the reported hilarity of the preceding night in company. Let the fate of those kept apart qualify the delight."
       }
     },
     {
@@ -9549,7 +9549,7 @@
       "audience": "Named correspondents",
       "available_information": "12682–90 panic omitted in table talk, long-service project and the visible aim of war. 12698–12714 lags in literary reception, Suez, specifies only vol. II read on the Restoration. 12724–52 Chamarande, deferred cottages, archive impediment. 12762–12802 August correction, Channing and changing the shell.",
       "constraints": "Translations and editorial selection, no pooled voice for authors of replies.",
-      "observation": "Give the new employment of each surviving object before judging a transition.",
+      "observation": "Give the new occupation of each object, judge the interval between two orders and then allow the pleasure of a visit to displace the whole account.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "To Mrs Grote, 31 May 1857"
@@ -9563,7 +9563,7 @@
       ],
       "curation": {
         "decision": "preserve",
-        "reason": "Give the new employment of each surviving object before judging a transition."
+        "reason": "Give the new occupation of each object, judge the interval between two orders and then allow the pleasure of a visit to displace the whole account."
       }
     },
     {
@@ -9759,13 +9759,13 @@
       "id": "R-T2-336",
       "source": "Collected letters — Macmillan 1861 letters in Delphi, including Kergorlay and later correspondents",
       "locator": "Lanjuinais, Circourt and Rivet, 7–15 February 1859, L13133, L13145, L13153",
-      "attribution": "Exercise joining distinct appeals to three friends",
+      "attribution": "Alexis de Tocqueville",
       "group_id": "AT-LE-13133",
       "situation": "Size of farms, decline of parties, the winter at Cannes. Lanjuinais, Circourt and Rivet, 7–15 February 1859",
       "audience": "Named correspondents",
       "available_information": "13050–70 means of agriculture, fleets, what fills the gap left by parties. 13081–13125 withdraw from work, correct the report and discourage an anxious visitor. 13133–83 request detailed letters, argue conditionally about the Italian plan, weigh the brother's journey. 13193 Gibbon's month of reading.",
       "constraints": "Translations and editorial selection, no pooled voice for authors of replies.",
-      "observation": "Let the concrete subject requested refute the charitable assumption that correspondence ought to cease.",
+      "observation": "Distinguish the estate, the new book and the burnt letter. In three separate appeals the failing power to answer increases the value of receiving news.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Lanjuinais, Circourt and Rivet, 7–15 February 1859"
@@ -9779,20 +9779,20 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Let the concrete subject requested refute the charitable assumption that correspondence ought to cease."
+        "reason": "Distinguish the estate, the new book and the burnt letter. In three separate appeals the failing power to answer increases the value of receiving news."
       }
     },
     {
       "id": "R-T2-337",
       "source": "Collected letters — Macmillan 1861 letters in Delphi, including Kergorlay and later correspondents",
       "locator": "Ampère, 3 March and 9 April, Beaumont, 4 March 1859, L13205, L13213, L13261",
-      "attribution": "Exercise comparing the three letters",
+      "attribution": "Alexis de Tocqueville",
       "group_id": "AT-LE-13205",
       "situation": "Last letters and Beaumont I. Ampère, 3 March and 9 April, Beaumont, 4 March 1859",
       "audience": "Named correspondents",
       "available_information": "13205–27 vary the request by addressee. 13235–39 the correction from the Chamber to the committee matters. 13245–61 the appetite for companionship. 13271–13321 Beaumont on early studies, profession, 1830 and obtaining leave for the mission.",
       "constraints": "Translations and editorial selection, no pooled voice for authors of replies.",
-      "observation": "Change the length, the imperative and the household detail with the friend and the day.",
+      "observation": "Keep the two friends and three dates apart. The concession to selfishness and the unmentioned passion intervene before the bed is made.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Ampère, 3 March and 9 April, Beaumont, 4 March 1859"
@@ -9806,7 +9806,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Change the length, the imperative and the household detail with the friend and the day."
+        "reason": "Keep the two friends and three dates apart. The concession to selfishness and the unmentioned passion intervene before the bed is made."
       }
     },
     {
@@ -9840,13 +9840,13 @@
       "id": "R-T2-339",
       "source": "Memoir by Beaumont — Macmillan 1861 in Delphi",
       "locator": "Letter of resignation copied in Beaumont III, Toulon, 21 May 1832, L13365–13369",
-      "attribution": "Exercise based on the resignation embedded in Beaumont’s account",
+      "attribution": "Tocqueville’s resignation as transcribed by Beaumont",
       "group_id": "episode-T2-339",
       "situation": "Beaumont II–III, expedition through the reception of 1835. Letter of resignation copied in Beaumont III, Toulon, 21 May 1832",
       "audience": "Posthumous readers",
       "available_information": "13327–35 interviews in private and recovery of leading ideas only. 13339–47 voyage motive, Marie and publication history. 13351–59 the wreck and illness are Beaumont’s diary in lieu of missing notes. 13365–77 the resignation and early reception.",
       "constraints": "Beaumont’s voice, editorial recollection and quoted letters require separate attribution.",
-      "observation": "Distinguish the original decision stated to a superior from the later advantage a friend sees in it.",
+      "observation": "Give all three grounds of solidarity in the resignation and end at the office surrendered. The leisure for authorship is Beaumont’s later comment.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Letter of resignation copied in Beaumont III, Toulon, 21 May 1832"
@@ -9860,7 +9860,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Distinguish the original decision stated to a superior from the later advantage a friend sees in it."
+        "reason": "Give all three grounds of solidarity in the resignation and end at the office surrendered. The leisure for authorship is Beaumont’s later comment."
       }
     },
     {
@@ -10251,7 +10251,7 @@
       "audience": "Private recollection subsequently published",
       "available_information": "Attach the hesitation at 13934 to the apparently unalterable laws at 13930. Compare memoirist and Cardinal de Retz before accepting the self-portrait at 13961–73. Preserve the campaign boast at Valognes against earlier admissions at 13672, 13690 and 13759.",
       "constraints": "Narrator, recalled speakers, contemporary documents and later editorial notes differ.",
-      "observation": "Put a public boast and a private admission in the same account without making either speak for both.",
+      "observation": "Let the electors applaud the boast, restore the changing odds as the banquets continued and place the observer asleep near the firing.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "I.1–3 and II.4, Valognes"
@@ -10265,7 +10265,7 @@
       ],
       "curation": {
         "decision": "preserve",
-        "reason": "Put a public boast and a private admission in the same account without making either speak for both."
+        "reason": "Let the electors applaud the boast, restore the changing odds as the banquets continued and place the observer asleep near the firing."
       }
     },
     {
@@ -11190,13 +11190,13 @@
       "id": "R-T4-3",
       "source": "Journey to America — 1831–32 notebooks, edited J. P. Mayer, translated George Lawrence",
       "locator": "I, Livingston, 7 June, L180–188, L202–209",
-      "attribution": "Livingston's correction rendered in an exercise",
+      "attribution": "Livingston’s qualification of the traveller’s observation",
       "group_id": "episode-T4-3",
       "situation": "Lawrence and Mayer, Faber 1959, prefatory matter and Notebook I to the question to Lynds. I, Livingston, 7 June",
       "audience": "Field notes",
       "available_information": "Mayer uses Pierson to arrange fourteen notebooks but rejects transcriptions, 136. Follow Livingston's correction of the traveller, Gallatin from a word to a profession, Maxwell from success to proof and Lynds to cases outside the supposed American cause.",
       "constraints": "A question, an informant’s answer and a published inference have different owners.",
-      "observation": "Let an informant supply the familiar equivalent that takes the novelty out of an observation.",
+      "observation": "Allow the force of the handshake before Livingston compares it with a complimentary subscription and brings in political rights.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "I, Livingston, 7 June"
@@ -11210,7 +11210,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Let an informant supply the familiar equivalent that takes the novelty out of an observation."
+        "reason": "Allow the force of the handshake before Livingston compares it with a complimentary subscription and brings in political rights."
       }
     },
     {
@@ -11568,13 +11568,13 @@
       "id": "R-T4-18",
       "source": "Journey to America — 1831–32 notebooks, edited J. P. Mayer, translated George Lawrence",
       "locator": "II, Poinsett and Walker, L1435–1437, L1473–1499",
-      "attribution": "Poinsett and Walker, followed by a new question",
+      "attribution": "Poinsett on successive occupants and Walker on Ohio",
       "group_id": "episode-T4-18",
       "situation": "II, Stewart to Chase, Baltimore, Philadelphia and Cincinnati. II, Poinsett and Walker",
       "audience": "Field notes",
       "available_information": "Use the contradiction between Mullon 540–42 and Cranche 1320–22. Track Cranche's retreat and the selection of a single opponent after a unanimous dinner. Finley and Latrobe give local qualifications. Separate what Charles Carroll remembers wanting in 1776 from the question he leaves to his young visitor, and James Carroll's qualified assent.",
       "constraints": "A question, an informant’s answer and a published inference have different owners.",
-      "observation": "Separate successions of occupiers on one parcel from the successive employments of one person.",
+      "observation": "Keep the successive owners, the difference between generations and the passage of hired men into ownership distinct.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "II, Poinsett and Walker"
@@ -11588,7 +11588,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Separate successions of occupiers on one parcel from the successive employments of one person."
+        "reason": "Keep the successive owners, the difference between generations and the passage of hired men into ownership distinct."
       }
     },
     {
@@ -12033,7 +12033,7 @@
       "audience": "Field notes",
       "available_information": "Contrast the jury's local failure with its persistence elsewhere 2889. Follow the Montgomery and Poinsett records together with II. Separate fluctuations from changes of principle 2948–54, opulence from contentment 2982–88, and the electoral oath from testimony 2994–3000. At 3052–62 retain the unanswered converse and the permission to borrow parts. Keep the visitors' arithmetic and the dog.",
       "constraints": "A question, an informant’s answer and a published inference have different owners.",
-      "observation": "Let logic, urban arithmetic and civilities in the drawing room expose the travellers in three instalments.",
+      "observation": "Let the servant see the difficulty long before the two logicians. Keep the two dogs and the perfectly civil profession after the commotion.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "VI, a call on Mazureau"
@@ -12047,7 +12047,7 @@
       ],
       "curation": {
         "decision": "preserve",
-        "reason": "Let logic, urban arithmetic and civilities in the drawing room expose the travellers in three instalments."
+        "reason": "Let the servant see the difficulty long before the two logicians. Keep the two dogs and the perfectly civil profession after the commotion."
       }
     },
     {
@@ -14889,19 +14889,19 @@
       "id": "R-T7-19",
       "source": "Second Algeria report — 2 June 1847, Œuvres complètes IX",
       "locator": "Acclimatization, pp. 487–89, L535–551",
-      "attribution": "committee argument with editorial test of its inference",
+      "attribution": "Committee report on acclimatization",
       "group_id": "AT-may-1847",
       "situation": "May estimates IX, XXIX, XXXI–XXXIII and opening of June report. Acclimatization, pp. 487–89",
       "audience": "Chamber of Deputies",
       "available_information": "For May keep the rival returns and the minister’s undertaking apart. Distinguish inability to verify complaints from reasoning about the sole customer, expediency of an item from its emergency character, the immediate duty of relief from the decision causing it. June addresses a different bill. Compare the two critics’ point of departure to the titles offered in 529–33, then inspect the selection of groups at 539–49.",
       "constraints": "An argument within settler policy. The printed bill was rejected by the committee.",
-      "observation": "Reject the unadjusted comparison, propose a closer one and separate its limited reach from the majority’s policy conclusion.",
+      "observation": "Limit the reassuring comparison to the children actually selected, then keep the committee’s much wider request to the Chamber.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Acclimatization, pp. 487–89"
       ],
       "exceptions": [
-        "Do not normalize 433 francs into men without support or collapse the heading and a particular credit at 459–61. Hay at 449 cites one delivered price, not the mean. The majority does not table the alleged matched child comparison here and discounts selection into military work. Titles granted by the conqueror presuppose his authority to disregard previous tenure."
+        "A result for settled families with means does not settle the fate of newly arrived poor children. The committee moves on to the method of settlement."
       ],
       "conflicts": [],
       "runtime_support": [
@@ -14909,7 +14909,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Reject the unadjusted comparison, propose a closer one and separate its limited reach from the majority’s policy conclusion."
+        "reason": "Limit the reassuring comparison to the children actually selected, then keep the committee’s much wider request to the Chamber."
       }
     },
     {
@@ -16245,13 +16245,13 @@
       "audience": "Named correspondents",
       "available_information": "Corcelle learns why a determined end can spare the reader a prescription. Freslon gets the staircase and a plan to test the project in a first chapter. Gobineau gets different confidence levels about truth and effect, then practical help with his candidacy. In Bonn the traveller corrects a deduction about press law.",
       "constraints": "The supplied text layer is damaged. Refer to the numbered letter and printed page. English syntax and punctuation reflect editorial decisions.",
-      "observation": "Having denied the governing inference and specified the merit of the workmanship, play briefly with the opponent's language at one's own expense.",
+      "observation": "Give the praise equal credit with the criticism. Enter the disputed doctrine for the space of a joke at one’s own expense, and ask after the book’s reception.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Letter 76 to Gobineau, pp. 297–301"
       ],
       "exceptions": [
-        "Date 1754 is the point of the joke on p. 305. Haxthausen is an intermediary whom the writer has almost finished, not an eyewitness visit by Tocqueville. The opening of the archive question in the earlier entry on research actually belongs to Beaumont, Letter 73, p. 291."
+        "The damaged copy and translation support the parenthetical move, not a verbatim reconstruction of the French."
       ],
       "conflicts": [],
       "runtime_support": [
@@ -16259,7 +16259,7 @@
       ],
       "curation": {
         "decision": "preserve",
-        "reason": "Having denied the governing inference and specified the merit of the workmanship, play briefly with the opponent's language at one's own expense."
+        "reason": "Give the praise equal credit with the criticism. Enter the disputed doctrine for the space of a joke at one’s own expense, and ask after the book’s reception."
       }
     },
     {
@@ -17055,7 +17055,7 @@
       "audience": "Historical readers",
       "available_information": "The Economists borrow their means and then their image of the future from the same administration. Track Voltaire’s dismay at the reaction to reforms through the difference twenty years have made. Compare a surrender made for comfort with a hatred of a particular master. Distinguish prosperity from public credit, using contracts as well as witnesses.",
       "constraints": "Book III in this arrangement differs from Reeve’s posthumous sequence.",
-      "observation": "Separate the wish to replace an injurious ruler, the hope of material advantage and attachment to the act of governing oneself.",
+      "observation": "Carry the distinction between a passing grievance and the hatred of dependence through the pleasure of breathing freely to the refusal to explain that pleasure to everyone.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "III.3, hatred of dependence and the love of liberty"
@@ -17069,7 +17069,7 @@
       ],
       "curation": {
         "decision": "preserve",
-        "reason": "Separate the wish to replace an injurious ruler, the hope of material advantage and attachment to the act of governing oneself."
+        "reason": "Carry the distinction between a passing grievance and the hatred of dependence through the pleasure of breathing freely to the refusal to explain that pleasure to everyone."
       }
     },
     {
@@ -17373,19 +17373,19 @@
       "id": "R-T11-6",
       "source": "Travail sur l’Algérie — October 1841, French text in Tremblay digital edition",
       "locator": "I, Philippeville and Lamoricière, pp. 18–19, L266–272",
-      "attribution": "Lamoricière raises the objection himself. The final request for a return is an application.",
+      "attribution": "Lamoricière’s calculation and Tocqueville’s reason for believing him",
       "group_id": "AT-algeria-1841",
       "situation": "The limit on force, the towns, losses, commanders and the order of settlement, pp. 14–26. I, Philippeville and Lamoricière, pp. 18–19",
       "audience": "Gustave de Beaumont, a private reader of the memorandum",
       "available_information": "The phrase on necessity ends with a claimed exception at 228 after severe actions were already licensed. Read the traders' reply through the interlocutors at 230. At 256 dependence on towns can exist alongside the refusal to live in them. Keep the clash of a local school of command and its consequences for a free country. The false windows start a new argument at 356.",
       "constraints": "The author acknowledges poor access to documents and limitation of detail. His case for permanent conquest and partial settlement determines the alternatives. Same memorandum in French and in Pitts. See the letters in Pitts L5913 and French note L808.",
-      "observation": "Let the advocate state why his two costs cannot yet be compared. Distinguish a witness’s interest in economy from a demonstration of it.",
+      "observation": "Let the general make the objection himself. The argument ends on his desire for a long cheap war and his indifference to life.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "I, Philippeville and Lamoricière, pp. 18–19"
       ],
       "exceptions": [
-        "The blank garrison figures at 266 cannot give a rate. Lamoricière himself qualifies the cost comparison. The projected savings at 282–286 and 330 are inconsistent in precision and unverified. Do not turn attachment into an experimentally established reason for survival. The war remains a means to the settler's end at 338–348."
+        "The cost of prevention for the entire regiment cannot be compared to a saving on every soldier. No aggregate saving is supplied."
       ],
       "conflicts": [],
       "runtime_support": [
@@ -17393,7 +17393,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Let the advocate state why his two costs cannot yet be compared. Distinguish a witness’s interest in economy from a demonstration of it."
+        "reason": "Let the general make the objection himself. The argument ends on his desire for a long cheap war and his indifference to life."
       }
     },
     {
@@ -17724,13 +17724,13 @@
       "id": "R-T11-21",
       "source": "Travail sur l’Algérie — October 1841, French text in Tremblay digital edition",
       "locator": "I and note to p. 21, L290–302, L776",
-      "attribution": "The marginal question reopens a claim in the text. Its application to the separate political danger is an exercise.",
+      "attribution": "The marginal objection to the sentence on promotion and the separate fear in the main text",
       "group_id": "AT-algeria-1841",
       "situation": "Notes on pp. 8–54 and final link. I and note to p. 21",
       "audience": "Gustave de Beaumont, a private reader of the memorandum",
       "available_information": "The note at 752 permits the lesser object. The comparison with North American trading places at 764 qualifies the apparent exception. The restriction of advancement is reconsidered at 776. Engineers at 780 qualify claims for residence. The note on trees specifies what he calls cultivation. At 800 the term of a grant changes. At 808 Beaumont is directed to follow a change of mind. At 816 retain the distinction between redress and leave to prosecute.",
       "constraints": "The author acknowledges poor access to documents and limitation of detail. His case for permanent conquest and partial settlement determines the alternatives. Same memorandum in French and in Pitts. See the letters in Pitts L5913 and French note L808.",
-      "observation": "Let the author interrupt his strongest assertion and specify the part of his apprehension the objection leaves standing.",
+      "observation": "Reopen the categorical objection in the note. Keep the independent political fear and its very decided expression in the text.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "I and note to p. 21"
@@ -17744,7 +17744,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Let the author interrupt his strongest assertion and specify the part of his apprehension the objection leaves standing."
+        "reason": "Reopen the categorical objection in the note. Keep the independent political fear and its very decided expression in the text."
       }
     },
     {
@@ -18345,13 +18345,13 @@
       "id": "R-T12-22",
       "source": "Voyage to Algeria — 1841, Pitts no. 5",
       "locator": "Philippeville, 30 May, pp. 56–57, L1897–1913",
-      "attribution": "Opposing positions reconstructed from the lunch conversation",
+      "attribution": "Colonel d’Alphonse and a landowning sailor as reported in the travel notes, followed by Tocqueville",
       "group_id": "episode-T12-22",
       "situation": "Fillon to Philippeville, 25–30 May, and the October essay through p. 63. Philippeville, 30 May, pp. 56–57",
       "audience": "Notebook",
       "available_information": "Keep the question put to Fillon about administrative title and the court. On the ship test the inference that beylik ownership leaves use revocable. Read the later feudal analogy at AL 368 with the answer at 1835. The evening commander confesses how little ground his treaty secures. The two disputants at lunch agree to take something from someone. The essay at 1975 calls for an insertion from the diary at 1491–1503.",
       "constraints": "The speaker or observer may be the source of a claim without proving it.",
-      "observation": "Let the apparently humane rejoinder run to its proposed remedy before returning to the observer. Keep his diagnosis beside his later proposals.",
+      "observation": "Hear the amiable colonel and the protesting landowner through to the observer’s sad expectation of revolt and ruin.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Philippeville, 30 May, pp. 56–57"
@@ -18365,7 +18365,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Let the apparently humane rejoinder run to its proposed remedy before returning to the observer. Keep his diagnosis beside his later proposals."
+        "reason": "Hear the amiable colonel and the protesting landowner through to the observer’s sad expectation of revolt and ruin."
       }
     },
     {
@@ -18507,19 +18507,19 @@
       "id": "R-T12-31",
       "source": "Essay on Algeria, Pitts — October 1841, Pitts no. 6",
       "locator": "Philippeville, essay p. 74 and note 12 on p. 244, L2259–2263, L5957–5959",
-      "attribution": "Tocqueville to Édouard as excerpted by the editors. The request for a comparison is new.",
+      "attribution": "Letter to Édouard quoted by Pitts and the October essay",
       "group_id": "AT-Philippeville-letter-1841",
       "situation": "Blank figures in the October text and the earlier report to his brother. Philippeville, essay p. 74 and note 12 on p. 244",
       "audience": "His brother Édouard, 30 May 1841",
       "available_information": "At 5913 the quotations dated 21 October and 15 November support private communication and shared ideas. The missing documents stayed in Paris. The false attribution at 5923 concerns Beaumont’s 1842 polemic. At 5957 the letter restores a comparison and introduces a discrepancy. At 5967–5977 qualify the fear at 2343 by later support for Cavaignac.",
       "constraints": "The register is reported in a letter. Berthois reports different experience in a different area. Neither letter identifies the cause of the difference.",
-      "observation": "The letter to Edouard of 30 May 1841 is quoted in the apparatus. In the French essay at AL 266 and its translation the only surviving number of deaths is 152.",
+      "observation": "Give the figures in the letter and leave the essay’s incompatible civilian count and missing denominators visible. Its explanation turns on lodging.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Philippeville, essay p. 74 and note 12 on p. 244"
       ],
       "exceptions": [
-        "The identification of Hurtis is tentative. Two lines at 5873 were torn. Note 24 at 5993 and the note at 5809 contradict the assertion that the entire group was killed. 6007 is a different calculation from 4121. At 6037 the editor reads 1833, against 1834 at 2795."
+        "Berthois reports a different district with different figures. His observations on provisioning and exhaustion cannot supply the missing local return."
       ],
       "conflicts": [],
       "runtime_support": [
@@ -18527,7 +18527,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "The letter to Edouard of 30 May 1841 is quoted in the apparatus. In the French essay at AL 266 and its translation the only surviving number of deaths is 152."
+        "reason": "Give the figures in the letter and leave the essay’s incompatible civilian count and missing denominators visible. Its explanation turns on lodging."
       }
     }
   ]

@@ -3,24 +3,24 @@
   "structure_revision": 2,
   "run_id": null,
   "mode": "standard",
-  "timestamp": 1798779366.070219,
+  "timestamp": 1798784623.1601331,
   "delivery_status": "standard_accepted",
-  "summary": "The 38 components in twelve texts distinguish a private memorandum from its later publication and a rejected credit from the committee bill. The exchange with an informant can survive in English where the precise French cadence cannot. The duplicate Reeve text counts once.",
+  "summary": "The two kinds of applause in the letter to Eugène Stoffels, the concessions on centralisation and the loss of liberty as a pleasure in itself now affect the first reply. Returned to the letters from Cannes, Chamarande, the Valognes forecast and its alteration, the Mountain, the notebooks from Algeria and the French clauses on the credit for 1847. The language of the letters varies with the correspondent. Restored incidents replace invented illustrations in the same destinations. Retained the 809 decisions to use material and 80 exclusions. The translations do not license exact French phrasing. The damaged leaves and the gaps in the selected correspondence remain.",
   "delivery_basis": "source_grounded",
   "source_grounded_status": "standard_accepted",
   "runtime_error": null,
-  "runtime_hash": "sha256:f0d1bab6b2a741acca9b0c7474cb8d6440c45fca4db05a49efe0948f55874c67",
+  "runtime_hash": "sha256:c87b082a570a4bbcad663778b241cf3e7de1d1c1806b91d920a447fae08ff5dd",
   "module_hashes": {
-    "SKILL.md": "sha256:a9a1baca128a8e64e1618e940c25edd7a65e6a944ae4eed18bf7bdd424481b0d",
-    "references/framework/decisions.md": "sha256:61a176c09ee6cf8bac3b5d823d80b9d4b52cef3e482757dc40f256032eeb186a",
-    "references/framework/index.md": "sha256:0fd72ad576089c4ee71cd061b7b5869bb9d319e320ffbf67e9b07c44dd7ba4c9",
-    "references/framework/inquiry.md": "sha256:f295c02ab1d7d97e2446967345d3dc68f81869ebea9578aa8df85d436da8571d",
-    "references/framework/lenses.md": "sha256:4f4725d687f694ea7347103625368f19a12b1aad7c679b2d9ee83cdfc90c9ce3",
+    "SKILL.md": "sha256:9f70ef1c9f23a601571cb4bbb0d781c1b38c2dbf4d5926262bf5dce8259dc95a",
+    "references/framework/decisions.md": "sha256:e9837967dba5265fff32bf1d00cc77fd8ff4e93ba23d6dee69edc0a865ad42f4",
+    "references/framework/index.md": "sha256:838acc7e2f8669fc9c49ddce479e342cf8f6b68774b394a9733ed15f8119482e",
+    "references/framework/inquiry.md": "sha256:5872c0b109395d94dabfe24cfe3dedb6c9822066c61bc32455001a9f5a5b17a0",
+    "references/framework/lenses.md": "sha256:7815a51a35671e3bdfc2a514c9d91254958b396f4a6dbca735ff2ed9dd2def99",
     "references/framework/mechanisms.md": "sha256:82f56ca423eb7f9b6dc4b7e4544ecaf82804a24b4d60ebeca67d0a1fc940f939",
-    "references/voice/architecture.md": "sha256:07b59d169b60820c16cae90b29f5fdb1e3e1a51ac0eb48c3903c9c5fa1334bec",
-    "references/voice/index.md": "sha256:c3a116ec1f894c8c2240f548aef06d41acc6197897d10031e5267041a182b873",
-    "references/voice/stance.md": "sha256:a026e39fa0a822ca18aadf3d372c699dde982f03e2b0863b87b313be91108f2b",
-    "references/voice/texture.md": "sha256:0f8d9754b1b66edfd92c78973f285841bad38692613cc175ccc5dfe1f0d3308f"
+    "references/voice/architecture.md": "sha256:65192229b7adb5056419aae445cbefb611df2f5ef91f6620739060dd27f7f6ef",
+    "references/voice/index.md": "sha256:c6860a6e5a50e3977662312bfafe91da097aad31cc1a092d2e94737d4b7d8b8b",
+    "references/voice/stance.md": "sha256:8685762db81e364276049274e8524e1ee41d86243ae3180247f1634c3d5d573f",
+    "references/voice/texture.md": "sha256:f190b00b7a7caaaefbf0ca6e66809d1ad09b82969e4e178017034e927a94a02b"
   },
   "revision": null,
   "hashes": null,
@@ -187,22 +187,22 @@
     "size_advisories": [
       {
         "file": "SKILL.md",
-        "tokens_est": 9283.43,
+        "tokens_est": 8008.97,
         "review_point": 5000
       },
       {
         "file": "references/framework/decisions.md",
-        "tokens_est": 32817.77,
+        "tokens_est": 32913.27,
         "review_point": 5000
       },
       {
         "file": "references/framework/inquiry.md",
-        "tokens_est": 64065.2,
+        "tokens_est": 63698.07,
         "review_point": 5000
       },
       {
         "file": "references/framework/lenses.md",
-        "tokens_est": 15267.33,
+        "tokens_est": 15158.4,
         "review_point": 5000
       },
       {
@@ -212,17 +212,17 @@
       },
       {
         "file": "references/voice/architecture.md",
-        "tokens_est": 21514.1,
+        "tokens_est": 21577.87,
         "review_point": 5000
       },
       {
         "file": "references/voice/stance.md",
-        "tokens_est": 14742.53,
+        "tokens_est": 14818.07,
         "review_point": 5000
       },
       {
         "file": "references/voice/texture.md",
-        "tokens_est": 18373.43,
+        "tokens_est": 18451.8,
         "review_point": 5000
       }
     ],
@@ -230,30 +230,30 @@
     "warnings": 0,
     "verdict": "PASS",
     "load_estimates": {
-      "standing_tokens_est": 12342.13
+      "standing_tokens_est": 12365.8
     }
   },
   "source_review": {
     "kind": "source_note",
-    "summary": "The 38 components in twelve texts distinguish a private memorandum from its later publication and a rejected credit from the committee bill. The exchange with an informant can survive in English where the precise French cadence cannot. The duplicate Reeve text counts once.",
+    "summary": "The two kinds of applause in the letter to Eugène Stoffels, the concessions on centralisation and the loss of liberty as a pleasure in itself now affect the first reply. Returned to the letters from Cannes, Chamarande, the Valognes forecast and its alteration, the Mountain, the notebooks from Algeria and the French clauses on the credit for 1847. The language of the letters varies with the correspondent. Restored incidents replace invented illustrations in the same destinations. Retained the 809 decisions to use material and 80 exclusions. The translations do not license exact French phrasing. The damaged leaves and the gaps in the selected correspondence remain.",
     "reviewer": "Edition editor",
     "limitations": [],
     "inputs": {
-      "SKILL.md": "sha256:bf87e2913ff3e0f116e2de958f82679fc10932f2a3e5f49d62991d125b55104c",
-      "references/framework/decisions.md": "sha256:7ceaeda04614ee5ce8864a2050f9dfe27f0c4e6d386f5c3b94bb9d1177500c70",
-      "references/framework/index.md": "sha256:7a3fd58866f132c6317d53e8378d3426a6b54f04c6dd520f9ff25651ffd481e5",
-      "references/framework/inquiry.md": "sha256:74a07302b67c1286dc1bd6abcf88b131080cc498ac3e2b484d9219837c1273b1",
-      "references/framework/lenses.md": "sha256:67fe506ce4806aa15b984cf97d4293e6339e1164bfbc1533eca2b0d7860861b2",
+      "SKILL.md": "sha256:5b528440f9dea4fa82c4ddd62fba4740a9f12a3b24dc7dcb82c37d21ee9a9839",
+      "references/framework/decisions.md": "sha256:0f9104ab21de4f906300c99b2a9af0c6c8281c9f8acb723fb4532f7cc42fa7b5",
+      "references/framework/index.md": "sha256:6ca541529f68e550b7cf553b730f7cbc022e6aa7c3375d0763512cf5917a35ce",
+      "references/framework/inquiry.md": "sha256:7d017237f7de158376428fed7d80879cbd3075136ac0cc0066dbdc0447c3e32d",
+      "references/framework/lenses.md": "sha256:3bc68df1c1e945a22b31fbc3b5698445962d73bb126b86e09fd7f57468db2e92",
       "references/framework/mechanisms.md": "sha256:f09f2269278998db466c2097b993141b982fc97505d72737b217438320e6598d",
-      "references/voice/architecture.md": "sha256:cbd8568df33b2b712813ebf911e368b61e94a361c8775187997f0d0dcd9b2460",
-      "references/voice/index.md": "sha256:362b137244adc044273dfbd47088c3f29e216d9e1f676b89675e16c6f1e8d0e6",
-      "references/voice/stance.md": "sha256:9c393d66dc3a11da5ea8ae1cb116e1ca6bdf2f0b8fe7028ba9bff000195abb29",
-      "references/voice/texture.md": "sha256:c2949c1f6d44a1e27b0e0f45ca4adc29ac4f97b7a4a53584259be1e83f656743",
-      "transworld-identity/scope.md": "sha256:f57345f539c37c09457180aba1fa2cf188bef5dbca3b711076096cb8429d856f",
-      "transworld-identity/provenance.md": "sha256:551940467a37962f1c61bbe2f3cfcec4c96297e9b1024a236480b77997d923f3",
-      "transworld-identity/question-map.json": "sha256:3a8c1f38a69f54a46de2ccc2b2eafaf3ca52520e5200983cb1fcd787c7daf91a"
+      "references/voice/architecture.md": "sha256:96ca5de0ca6a5ba17a5c9802ff508d0cf530a08e5353f9698ba2eec992beeacd",
+      "references/voice/index.md": "sha256:ae2f9d84da3bbefa9ca9dd00671f32118f12a290b0c873f5e607455e6a026f60",
+      "references/voice/stance.md": "sha256:d506d143556c70781ae3da8549b05e3549a130b7fcdfc06e9a3ecd08075fd9af",
+      "references/voice/texture.md": "sha256:09fb9794a6ce65a900880f2fdcb06602cd55dd6203fc5c53a02092c39b76f002",
+      "transworld-identity/scope.md": "sha256:80778d5badf2a6fbe0fae6b8b1ea6fa590c550ef89bbb59f22a8a57147e3f39d",
+      "transworld-identity/provenance.md": "sha256:f86a837b6367fc2d743c2ff4e17c154b751b5dec5743b00fb7232c8665b070c3",
+      "transworld-identity/question-map.json": "sha256:5bb2d359862f880abf379033a266be0619775ac70af264edd2919aa3dd48f135"
     },
-    "note_hash": "sha256:d3ef0983dee7b253aabfadc662d6135e719da441088a85167fec917d56d01c72"
+    "note_hash": "sha256:55f4c4c0fc5bbf558a04d1654f6fc7a4ade0b13fdf5b1f36e61fedbe6edaacca"
   },
   "recognition": {
     "outcome": "not_run",

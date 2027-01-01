@@ -985,12 +985,12 @@
         },
         {
           "locator": "I, Philippeville and Lamoricière, pp. 18–19, L266–272",
-          "summary": "Let the advocate state why his two costs cannot yet be compared. Distinguish a witness’s interest in economy from a demonstration of it.",
+          "summary": "Let the general make the objection himself. The argument ends on his desire for a long cheap war and his indifference to life.",
           "role": "other speaker",
           "targets": [
             "references/framework/inquiry.md#The two sous that everybody will cost"
           ],
-          "cue": "Lamoricière raises the objection himself. The final request for a return is an application."
+          "cue": "Lamoricière’s calculation and Tocqueville’s reason for believing him"
         },
         {
           "locator": "I, standing corps and the education of officers, pp. 20–23, L282–304, L316–326",
@@ -1002,12 +1002,11 @@
         },
         {
           "locator": "I, comparison of permanent and visiting corps, pp. 21–23, L288, L308–318, L780",
-          "summary": "Before attributing a difference to long residence ask how the comparison group was constituted and who disappeared from it.",
-          "role": "revision",
+          "summary": "Account for losses in the first year and the previous selection of specialists before crediting residence with their endurance.",
+          "role": "support",
           "targets": [
             "references/framework/inquiry.md#Who chose the men still present"
-          ],
-          "cue": "A proposed comparison drawn from the author’s argument about losses and his note to p. 22"
+          ]
         },
         {
           "locator": "II, choosing the first province, pp. 25–27, L356–366",
@@ -1107,12 +1106,12 @@
         },
         {
           "locator": "I and note to p. 21, L290–302, L776",
-          "summary": "Let the author interrupt his strongest assertion and specify the part of his apprehension the objection leaves standing.",
+          "summary": "Reopen the categorical objection in the note. Keep the independent political fear and its very decided expression in the text.",
           "role": "revision",
           "targets": [
             "references/voice/stance.md#The objection I left at the foot of my page"
           ],
-          "cue": "The marginal question reopens a claim in the text. Its application to the separate political danger is an exercise."
+          "cue": "The marginal objection to the sentence on promotion and the separate fear in the main text"
         },
         {
           "locator": "Lamoricière, notes to pp. 19 and 23, civil government, L272, L324–326, L624–634, L784, L808",
@@ -1406,12 +1405,12 @@
         },
         {
           "locator": "Acclimatization, pp. 487–89, L535–551",
-          "summary": "Reject the unadjusted comparison, propose a closer one and separate its limited reach from the majority’s policy conclusion.",
+          "summary": "Limit the reassuring comparison to the children actually selected, then keep the committee’s much wider request to the Chamber.",
           "role": "other speaker",
           "targets": [
             "references/framework/inquiry.md#Would you condemn the climate of France on this return?"
           ],
-          "cue": "committee argument with editorial test of its inference"
+          "cue": "Committee report on acclimatization"
         },
         {
           "locator": "Sahel and Mitidja, pp. 491–93, L563–585",
@@ -1819,12 +1818,12 @@
         },
         {
           "locator": "Philippeville, 30 May, pp. 56–57, L1897–1913",
-          "summary": "Let the apparently humane rejoinder run to its proposed remedy before returning to the observer. Keep his diagnosis beside his later proposals.",
+          "summary": "Hear the amiable colonel and the protesting landowner through to the observer’s sad expectation of revolt and ruin.",
           "role": "other speaker",
           "targets": [
             "references/voice/architecture.md#The two men who quarrelled at lunch"
           ],
-          "cue": "Opposing positions reconstructed from the lunch conversation"
+          "cue": "Colonel d’Alphonse and a landowning sailor as reported in the travel notes, followed by Tocqueville"
         }
       ]
     },
@@ -1851,30 +1850,30 @@
         },
         {
           "locator": "The exchange of prisoners and the October essay, pp. 50 and 71, L1747–1759, L2195–2201",
-          "summary": "Collate the traveller’s notes with the later use of the same complaint. This question tests the argument against material it omits.",
+          "summary": "Distinguish the longer threat in the travel report from the use of the commercial complaint in the later essay.",
           "role": "revision",
           "targets": [
             "references/framework/inquiry.md#A sentence which did not travel with the herds"
           ],
-          "cue": "The comparison is editorial. The threat reaches the notebook through Berbrugger."
+          "cue": "Report through Berbrugger in the notebook and the October essay’s shorter account"
         },
         {
           "locator": "On fusion, p. 111, against the letters, pp. 5 and 25–26, L753–755, L1165–1195, L2971–2975",
-          "summary": "Link the traveller’s qualification to the confidence of the man he himself had been before travelling. The arrangement of the laws persists while its object changes.",
+          "summary": "Keep the earlier confidence and the contemptuous dismissal after the visit without inventing an explicit self-rebuke.",
           "role": "revision",
           "targets": [
             "references/voice/stance.md#The error of those who have never been there"
           ],
-          "cue": "The self-encounter is composed from the letters and essay. He does not explicitly identify his earlier self in the second passage."
+          "cue": "The 1837 letters and the reversal in October 1841"
         },
         {
           "locator": "Philippeville, essay p. 74 and note 12 on p. 244, L2259–2263, L5957–5959",
-          "summary": "The letter to Edouard of 30 May 1841 is quoted in the apparatus. In the French essay at AL 266 and its translation the only surviving number of deaths is 152.",
-          "role": "revision",
+          "summary": "Give the figures in the letter and leave the essay’s incompatible civilian count and missing denominators visible. Its explanation turns on lodging.",
+          "role": "other speaker",
           "targets": [
             "references/framework/inquiry.md#What the register supplied to the letter"
           ],
-          "cue": "The last comparison uses the adjacent letter of Berthois about a different area. Do not fill the essay from either letter silently."
+          "cue": "Letter to Édouard quoted by Pitts and the October essay"
         },
         {
           "locator": "Pitts on the essay and publication, pp. xxi–xxv, L367–427",
@@ -2017,12 +2016,12 @@
         },
         {
           "locator": "The appropriation, substitute and bill, pp. 190–191 and 197–198. Compare the French report L681,741–743, L4705–4725, L4751, L4857–4869",
-          "summary": "An editorial exercise from discrepancies between Pitts and the French clauses at R2 L681, L741–743. Neither proposal secured committee approval.",
+          "summary": "The credits for 1847 come out of the totals in the French clauses. Neither the bill nor the substitute secured approval.",
           "role": "other speaker",
           "targets": [
             "references/framework/inquiry.md#How much is opened for the first year"
           ],
-          "cue": "Committee recommendation and a new reading exercise on the two bills"
+          "cue": "Committee conclusions and the two proposals, amounts from the French clauses"
         },
         {
           "locator": "Rejected bill and proposed replacement, pp. 190–191, 197–198, L4709–4725, L4857–4869",
@@ -2056,12 +2055,12 @@
         },
         {
           "locator": "Letter to Beaumont, 9 October 1843, n. 31 on p. 260, L6453",
-          "summary": "A private letter about rereading Broglie, before the first article. The order of the reasons can defeat the impression even when the writer has the right passion.",
-          "role": "revision",
+          "summary": "Keep the verdict on the report before the objection to its order and the sudden attack on philanthropists after the praise of humanity.",
+          "role": "other speaker",
           "targets": [
             "references/voice/architecture.md#How a masterpiece loses a reader"
           ],
-          "cue": "The experiment in rearrangement is a reconstruction from the distinction in the letter."
+          "cue": "Tocqueville to Beaumont, quoted in the notes by Pitts"
         },
         {
           "locator": "British returns and the change of ministry, nn. 23–25 and 36, L6427, L6439–6441, L6471",
@@ -2448,12 +2447,11 @@
         },
         {
           "locator": "I.i, prairies, tombs and appropriation, L135–143, L153–157",
-          "summary": "Expose the criterion by which the observer makes a population disappear from an account. Keep his premise visible beside the evidence he supplies.",
-          "role": "other speaker",
+          "summary": "Keep the inhabited country and the designation of desert together with the agricultural premise and the providential destination assigned to it.",
+          "role": "support",
           "targets": [
             "references/framework/lenses.md#The desert has inhabitants"
-          ],
-          "cue": "Retrospective examination of the author's own premise"
+          ]
         },
         {
           "locator": "I.ii, colonial powers, L223–225, L237–251",
@@ -2465,12 +2463,11 @@
         },
         {
           "locator": "I.ii, Plymouth Rock, note h, L215–219",
-          "summary": "Reeve preserves a shift from an object seen in several places to a final question that silently changes the scale. Keep the witness outside the embedded chronicle.",
-          "role": "other speaker",
+          "summary": "Pass from the bits seen in several towns to the instant of contact, the division of the dust and the missing palace gates.",
+          "role": "support",
           "targets": [
             "references/voice/texture.md#The small object in the note"
-          ],
-          "cue": "Invented exercise after a first-person footnote, no historical claim"
+          ]
         },
         {
           "locator": "I.ii, English bail in a democracy, L317–323",
@@ -2538,7 +2535,7 @@
         },
         {
           "locator": "I.v, municipal accounts and political preference, L637–657, L661–665",
-          "summary": "Grant the opponent first the observed advantage, then hypothetically the result still in dispute. State what would decide the choice even then.",
+          "summary": "Concede the defect in the accounts and suppose the rest of the case proved. The political preference stands even then. Follow the authority into sleep and death.",
           "role": "support",
           "targets": [
             "references/voice/architecture.md#Concede the whole account"
@@ -2754,12 +2751,11 @@
         },
         {
           "locator": "I.xiv, a stranger among patriots, L1582–1586",
-          "summary": "Run through the subjects which hospitality has made impossible. Reserve one obviously beyond the host's action, let him defend it too and expose how thoroughly he has appropriated public affairs.",
-          "role": "other speaker",
+          "summary": "Exhaust what the stranger may discuss, allow him the soil and climate, take even these back and put the political choice to the reader.",
+          "role": "support",
           "targets": [
             "references/voice/texture.md#Reserve one innocent subject"
-          ],
-          "cue": "New miniature after the traveller's joke, an exercise"
+          ]
         },
         {
           "locator": "I.xiv, obedience and confidence, L1612–1616",
@@ -2843,12 +2839,11 @@
         },
         {
           "locator": "I.xvii, the French host in Pennsylvania, L1929–1933",
-          "summary": "Accumulate perfectly serious reasons offered by a changed man. Slip into the first person at the moment of judgment and let the new property supply the missing demonstration.",
-          "role": "other speaker",
+          "summary": "Let a former leveller reach the Gospel in defence of order. Slip into the general first person at the moment prosperity settles the argument.",
+          "role": "support",
           "targets": [
             "references/voice/texture.md#The argument that came into his possession"
-          ],
-          "cue": "Exercise varying the encounter, with a new last incident"
+          ]
         },
         {
           "locator": "I.xvii, separation, schism and indifference, L1971–1975, L1987–1995, L2007–2015",
@@ -2956,12 +2951,11 @@
         },
         {
           "locator": "I.xviii, force and consent, L2487–2493, L2509–2529",
-          "summary": "In retrospective inquiry, preserve the useful observation and the mistaken inference. Never attribute the translator's Civil War correction to the traveller or supply him with later knowledge.",
-          "role": "other speaker",
+          "summary": "Let successive verbs exchange the apparent rank of the governments, then keep both the confidence in defeat and the low likelihood assigned to the attempt.",
+          "role": "support",
           "targets": [
             "references/voice/stance.md#An inference I carried too far"
-          ],
-          "cue": "Retrospective reconstruction of the forecast, excluding the translator's verdict"
+          ]
         },
         {
           "locator": "I.xviii, apportionment, notes o and p, L2599–2607, L2617–2623",
@@ -3109,12 +3103,11 @@
         },
         {
           "locator": "II.I.xvii–xviii, the sources of poetry and inflation, L3203–3227",
-          "summary": "Let former subjects disappear, follow their replacement into the future, then contract the scale to the divided observer. Recover a precise passion before reaching for another large image.",
-          "role": "other speaker",
+          "summary": "Follow the admission about poets through the spectacle of a people to the obscurity within a man, then keep the very different fear which opens onto inflation.",
+          "role": "support",
           "targets": [
             "references/voice/architecture.md#Return from mankind to one man"
-          ],
-          "cue": "Exercise combining the two chapters"
+          ]
         },
         {
           "locator": "II.I.xxi, parliamentary eloquence, L3278–3294",
@@ -3638,12 +3631,12 @@
         },
         {
           "locator": "I, Livingston, 7 June, L180–188, L202–209",
-          "summary": "Let an informant supply the familiar equivalent that takes the novelty out of an observation.",
+          "summary": "Allow the force of the handshake before Livingston compares it with a complimentary subscription and brings in political rights.",
           "role": "other speaker",
           "targets": [
             "references/voice/texture.md#The rich man who gives me his hand"
           ],
-          "cue": "Livingston's correction rendered in an exercise"
+          "cue": "Livingston’s qualification of the traveller’s observation"
         },
         {
           "locator": "I, Mackinac, 7 August, L546–580, L604–632",
@@ -3763,12 +3756,12 @@
         },
         {
           "locator": "II, Poinsett and Walker, L1435–1437, L1473–1499",
-          "summary": "Separate successions of occupiers on one parcel from the successive employments of one person.",
+          "summary": "Keep the successive owners, the difference between generations and the passage of hired men into ownership distinct.",
           "role": "other speaker",
           "targets": [
             "references/framework/inquiry.md#A man lost between two counts"
           ],
-          "cue": "Poinsett and Walker, followed by a new question"
+          "cue": "Poinsett on successive occupants and Walker on Ohio"
         },
         {
           "locator": "II, Walker, 3 December, L1632–1648",
@@ -3909,7 +3902,7 @@
         },
         {
           "locator": "VI, a call on Mazureau, L2877–2879, L2974–2980",
-          "summary": "Let logic, urban arithmetic and civilities in the drawing room expose the travellers in three instalments.",
+          "summary": "Let the servant see the difficulty long before the two logicians. Keep the two dogs and the perfectly civil profession after the commotion.",
           "role": "support",
           "targets": [
             "references/voice/texture.md#The arithmetic of New Orleans"
@@ -4429,7 +4422,7 @@
         },
         {
           "locator": "Stromboli, the fishermen, L9425–9429",
-          "summary": "Keep a large word out of the scene until each member of a returning family has done a small thing. Correct the consoling inference.",
+          "summary": "Stay through the gifts, the sudden seizure of memory by France and the correction. The absent objects have changed in recollection.",
           "role": "support",
           "targets": [
             "references/voice/architecture.md#The child who had stayed at home"
@@ -4677,12 +4670,12 @@
         },
         {
           "locator": "I.iii.2, morals, bankruptcy and forgery, L390, L417–425",
-          "summary": "Retrieve the legal definition, opportunity, willingness to punish and penalty from a comparison of prison composition. Test the investigators' own exceptions by this rule.",
+          "summary": "Preserve the inference about women alongside the report’s separate cautions about prosecution, opportunity and penalties.",
           "role": "other speaker",
           "targets": [
             "references/framework/inquiry.md#A crime conspicuous by its absence"
           ],
-          "cue": "Joint report, with the inconsistency drawn out in retrospect"
+          "cue": "Beaumont and Tocqueville jointly"
         },
         {
           "locator": "I.iv, construction and annual returns, L445–457, L473–477",
@@ -5743,7 +5736,7 @@
         },
         {
           "locator": "III.3, hatred of dependence and the love of liberty, L1605–1619",
-          "summary": "Separate the wish to replace an injurious ruler, the hope of material advantage and attachment to the act of governing oneself.",
+          "summary": "Carry the distinction between a passing grievance and the hatred of dependence through the pleasure of breathing freely to the refusal to explain that pleasure to everyone.",
           "role": "support",
           "targets": [
             "references/framework/decisions.md#Let the master put the grievance right"
@@ -5834,21 +5827,21 @@
         },
         {
           "locator": "Note 73, market dues, weights and hunting, L2885–2889, L2903",
-          "summary": "Distinguish exercise, local permission and authority to grant. Seek a use the granting party could not have authorised in law.",
+          "summary": "Keep the everyday permission beside the want of power to give it.",
           "role": "other speaker",
           "targets": [
             "references/framework/inquiry.md#What a man may do with the lord’s permission"
           ],
-          "cue": "Practice and prohibitions in the account of the feudal jurists. The examination and the columns are constructed."
+          "cue": "Account of the feudal jurists cited in Note 73"
         },
         {
           "locator": "Note 73, fishing, hunting and valuation, L2899–2905, L2913–2927",
-          "summary": "Before inferring the disappearance of a privilege from a valuation, ask which rights an expert was entitled to price.",
+          "summary": "Separate the exclusion from a revenue estimate from the restrictions on who could hunt.",
           "role": "other speaker",
           "targets": [
             "references/framework/lenses.md#The right the appraiser leaves out"
           ],
-          "cue": "Renauldon’s estimates and the earlier account by the feudal lawyers. The reader and the act of turning back are constructed."
+          "cue": "Renauldon’s valuation and the earlier legal account in Note 73"
         },
         {
           "locator": "Whose papers could produce a different Revolution, L179–189",
@@ -5974,9 +5967,9 @@
         "III.4, London, Turin and Constantinople, L14667–14671, L14683–14695",
         "III.4 and note 24, Turin, L14657–14667, L14742–14760",
         "Appendix I and II, conversations on 24 and 10 October 1850, L14794–14806, L14814–14830",
-        "II, the Assembly in May. Compare Democracy II.I.16, Reeve L3179–3183, L14041, L14045",
         "Duration between the opening and June, L14033, L14081",
-        "Last line of the conversation on revision, L14876–14898"
+        "Last line of the conversation on revision, L14876–14898",
+        "II, the Assembly in May, L14041, L14045"
       ],
       "items": [
         {
@@ -6171,7 +6164,7 @@
         },
         {
           "locator": "I.1–3 and II.4, Valognes, L13672, L13690, L13759, L13991–14001",
-          "summary": "Put a public boast and a private admission in the same account without making either speak for both.",
+          "summary": "Let the electors applaud the boast, restore the changing odds as the banquets continued and place the observer asleep near the firing.",
           "role": "support",
           "targets": [
             "references/voice/stance.md#An elector hears a better prophet"
@@ -6434,13 +6427,12 @@
           ]
         },
         {
-          "locator": "II, the Assembly in May. Compare Democracy II.I.16, Reeve L3179–3183, L14041, L14045",
-          "summary": "Expose the traveller to what he had explained at a distance. Let his surprise and his social distaste survive.",
-          "role": "revision",
+          "locator": "II, the Assembly in May, L14041, L14045",
+          "summary": "The traveller discovers a foreign district from his seat in the Assembly. The conjunction of coarse words and ambitious phrases disturbs him.",
+          "role": "support",
           "targets": [
             "references/voice/stance.md#The foreign country on the next bench"
-          ],
-          "cue": "A reconstruction across two works, prompted by Guellec"
+          ]
         },
         {
           "locator": "Duration between the opening and June, L14033, L14081",
@@ -6484,7 +6476,6 @@
         "Kergorlay, 16 May 1858. Compare Selected Letters 102, pp. 372–373, L10120–10124",
         "Kergorlay, 27 February 1858, L10114–10118",
         "Kergorlay, July to September 1856, L10082, L10088–10098",
-        "Letter on revision applied to the later English example, L10092, L10114–10118",
         "Eugène Stoffels, 16 February 1835, L10202",
         "Eugène Stoffels, 21 February 1835, after publication, L10206–10210",
         "Eugène Stoffels, Berne and Tocqueville, 1836, L10218–10232",
@@ -6561,7 +6552,8 @@
         "Ampère, 3 March and 9 April, Beaumont, 4 March 1859, L13205, L13213, L13261",
         "To Senior, 15 March 1859, L13235–13239",
         "The Baugy letter, L9895, L9905–9913",
-        "The voyage and its anniversary, L10164–10184"
+        "The voyage and its anniversary, L10164–10184",
+        "To Kergorlay on his proposed deletions, L10092"
       ],
       "items": [
         {
@@ -6734,7 +6726,7 @@
         },
         {
           "locator": "Kergorlay, 27 February 1858, L10114–10118",
-          "summary": "Test a defence of self-government while conceding the better execution of several tasks to the central office.",
+          "summary": "Let the wish to plough badly survive the accounts of interest and usefulness. Admit how slowly centralization may nevertheless be advancing.",
           "role": "support",
           "targets": [
             "references/framework/decisions.md#The right to plough badly"
@@ -6749,13 +6741,12 @@
           ]
         },
         {
-          "locator": "Letter on revision applied to the later English example, L10092, L10114–10118",
-          "summary": "An invented editing exercise retains a necessary exception after clearing the obstructed sentence.",
-          "role": "other speaker",
+          "locator": "To Kergorlay on his proposed deletions, L10092",
+          "summary": "Welcome Kergorlay’s proposed cuts, locate the damage in the last touches and leave the difficulty of retaining the gain in thought unsettled.",
+          "role": "support",
           "targets": [
             "references/voice/texture.md#Return the qualification to its own place"
-          ],
-          "cue": "Editorial exercise from two letters"
+          ]
         },
         {
           "locator": "Eugène Stoffels, 16 February 1835, L10202",
@@ -6767,7 +6758,7 @@
         },
         {
           "locator": "Eugène Stoffels, 21 February 1835, after publication, L10206–10210",
-          "summary": "State the change intended in each reader. Test favourable reception by what each has allowed to disturb an earlier belief.",
+          "summary": "The success of the book with both parties may mean its intention has reached very few. Keep the two different disappointments.",
           "role": "support",
           "targets": [
             "references/framework/inquiry.md#Two favourable notices which trouble me"
@@ -6969,12 +6960,12 @@
         },
         {
           "locator": "Senior in Normandy, 17 August 1850, L11151–11155",
-          "summary": "A plausible reconstruction of the president's interest coexists with a failed forecast about his success.",
+          "summary": "Preserve the sceptical forecast before Senior’s objection and the conditional explanation of a dismissal precisely by the ministry’s success.",
           "role": "other speaker",
           "targets": [
             "references/framework/decisions.md#Why he might dismiss a successful ministry"
           ],
-          "cue": "Retrospective exercise from Senior’s report"
+          "cue": "Senior reporting Tocqueville in answer to his objection"
         },
         {
           "locator": "Senior in Normandy, 22 August 1850, L11159–11163",
@@ -7071,12 +7062,12 @@
         },
         {
           "locator": "The Times and the dinner Senior records on 31 December 1851, L11533–11537, L11573–11577",
-          "summary": "Alter the selection of detail with the question the listener is asking. Retain the condition of companionship.",
+          "summary": "Keep the shame of the transport in the public letter and the reported hilarity of the preceding night in company. Let the fate of those kept apart qualify the delight.",
           "role": "other speaker",
           "targets": [
             "references/voice/stance.md#The gayest evening and the disgrace of the vans"
           ],
-          "cue": "Exercise comparing the public letter and Senior’s report"
+          "cue": "Letter to The Times followed by Senior’s account of Tocqueville at dinner"
         },
         {
           "locator": "Bunsen, 2 January and 23 May 1853, L11665–11669, L11693",
@@ -7283,7 +7274,7 @@
         },
         {
           "locator": "To Mrs Grote, 31 May 1857, L12724–12728",
-          "summary": "Give the new employment of each surviving object before judging a transition.",
+          "summary": "Give the new occupation of each object, judge the interval between two orders and then allow the pleasure of a visit to displace the whole account.",
           "role": "support",
           "targets": [
             "references/voice/texture.md#The fountains have found employment"
@@ -7348,21 +7339,19 @@
         },
         {
           "locator": "Lanjuinais, Circourt and Rivet, 7–15 February 1859, L13133, L13145, L13153",
-          "summary": "Let the concrete subject requested refute the charitable assumption that correspondence ought to cease.",
-          "role": "other speaker",
+          "summary": "Distinguish the estate, the new book and the burnt letter. In three separate appeals the failing power to answer increases the value of receiving news.",
+          "role": "support",
           "targets": [
             "references/voice/stance.md#What I can still receive"
-          ],
-          "cue": "Exercise joining distinct appeals to three friends"
+          ]
         },
         {
           "locator": "Ampère, 3 March and 9 April, Beaumont, 4 March 1859, L13205, L13213, L13261",
-          "summary": "Change the length, the imperative and the household detail with the friend and the day.",
-          "role": "other speaker",
+          "summary": "Keep the two friends and three dates apart. The concession to selfishness and the unmentioned passion intervene before the bed is made.",
+          "role": "support",
           "targets": [
             "references/voice/stance.md#Who is being asked to come"
-          ],
-          "cue": "Exercise comparing the three letters"
+          ]
         },
         {
           "locator": "To Senior, 15 March 1859, L13235–13239",
@@ -7433,7 +7422,6 @@
         "Letter 62 from Frankfurt, pp. 230–234, PDF leaves 245–249",
         "Letter 63 to Beaumont, pp. 234–236, PDF leaves 249–251",
         "Letter 66 to Beaumont, pp. 247–250, PDF leaves 262–265",
-        "Letter 64 to Beaumont, pp. 241–244, with n. 15 to Letter 60. The closing question is a retrospective exercise. See also Letters 71–73, PDF leaves 256–259,232–233",
         "Letter 67 to Harriet Grote, pp. 250–251, PDF leaves 265–266",
         "Letter 68 to Kergorlay, pp. 253–257, PDF leaves 268–272",
         "Letter 69 to Beaumont, pp. 259–262, PDF leaves 274–277",
@@ -7460,7 +7448,8 @@
         "Letter 103 to Gobineau, pp. 374–376, PDF leaves 389–391",
         "Letter 104 to Beaumont, Cannes, pp. 377–378, PDF leaves 392–393",
         "Editor on friendship and the neglect of diversion, introduction pp. 4–8, PDF leaves 19–23",
-        "Letters 2 and 5, journey totals and Sing Sing certificate, pp. 30–33, 36–37, PDF leaves 45–48,51–52"
+        "Letters 2 and 5, journey totals and Sing Sing certificate, pp. 30–33, 36–37, PDF leaves 45–48,51–52",
+        "Letter 64 to Beaumont, pp. 241–244, PDF leaves 256–259"
       ],
       "items": [
         {
@@ -7801,8 +7790,8 @@
           ]
         },
         {
-          "locator": "Letter 64 to Beaumont, pp. 241–244, with n. 15 to Letter 60. The closing question is a retrospective exercise. See also Letters 71–73, PDF leaves 256–259,232–233",
-          "summary": "The wish for any strong power need not be personal devotion. Mark separately the conjecture about success and the much less defensible certainty about duration.",
+          "locator": "Letter 64 to Beaumont, pp. 241–244, PDF leaves 256–259",
+          "summary": "Distinguish the doubt about seizing power from the categorical and mistaken prediction that the government cannot last.",
           "role": "support",
           "targets": [
             "references/framework/inquiry.md#Can they take power and can they keep it"
@@ -7866,7 +7855,7 @@
         },
         {
           "locator": "Letter 76 to Gobineau, pp. 297–301, PDF leaves 312–316",
-          "summary": "Having denied the governing inference and specified the merit of the workmanship, play briefly with the opponent's language at one's own expense.",
+          "summary": "Give the praise equal credit with the criticism. Enter the disputed doctrine for the space of a joke at one’s own expense, and ask after the book’s reception.",
           "role": "support",
           "targets": [
             "references/voice/texture.md#Let the opponent have the last little proof"
@@ -8069,12 +8058,12 @@
         },
         {
           "locator": "Letter to Charles Stoffels, 31 July 1834, excerpt in Schleifer II, pp. 123–124 and n. 5, L1782–1791, L1924–1927",
-          "summary": "Try the rule on a comparison. Introduce one relation at a time and reject a striking image if its parts do not correspond to the case.",
+          "summary": "Move from what is peculiar to each writer to good sense, then give that apparently simple answer its consequences for order, words and figures.",
           "role": "other speaker",
           "targets": [
             "references/voice/architecture.md#What I wish the reader to see at one time"
           ],
-          "cue": "Tocqueville in Schleifer’s translation. An exercise in applying the letter to the example at Ivry, Bevan L2370–2389"
+          "cue": "Tocqueville to Charles Stoffels in Schleifer’s translation"
         },
         {
           "locator": "Chronology, the two runs of Le Siècle, L418–420",
@@ -8237,12 +8226,12 @@
         },
         {
           "locator": "Letter of resignation copied in Beaumont III, Toulon, 21 May 1832, L13365–13369",
-          "summary": "Distinguish the original decision stated to a superior from the later advantage a friend sees in it.",
+          "summary": "Give all three grounds of solidarity in the resignation and end at the office surrendered. The leisure for authorship is Beaumont’s later comment.",
           "role": "other speaker",
           "targets": [
             "references/framework/decisions.md#Who owns the consequence of a dismissal"
           ],
-          "cue": "Exercise based on the resignation embedded in Beaumont’s account"
+          "cue": "Tocqueville’s resignation as transcribed by Beaumont"
         },
         {
           "locator": "Who took the winter notes, L13347–13359",

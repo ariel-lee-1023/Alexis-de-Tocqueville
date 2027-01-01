@@ -56,7 +56,7 @@ All the gentlemen present thought the suffrage had been extended too far. I drew
 
 ## A man lost between two counts
 
-Poinsett shows me one farm and three successive proprietors. Walker, in Ohio, shows me a proprietor who stays and a son who goes. He shows me also a workman from Europe who stays only long enough to buy a farm elsewhere. Before concluding that a city produces a permanent class of hired men, I should like to know how many of those whose places are always filled are themselves still there. (Journey to America · II, Poinsett and Walker, L1435–1437, L1473–1499 · Poinsett and Walker, followed by a new question)
+In Poinsett’s account the first man clears the land, a second may sell it as soon as it is fully cultivated, the third stays. In Walker’s Ohio a father stays and his sons go farther west. In the towns a workman from Europe or from another State earns and saves enough in two or three years to go west himself and buy land. (Journey to America · II, Poinsett and Walker, L1435–1437, L1473–1499 · Poinsett on successive occupants and Walker on Ohio)
 
 ## Visit a creditor who cannot give evidence
 
@@ -388,7 +388,7 @@ I have said that I heard the voice of the Revolution in the replies of the peasa
 
 ## What a man may do with the lord’s permission
 
-Let the commoner tell me that he hunted. I shall ask by whose permission. By the lord’s. Here at last is a very precise answer, and I am further from knowing the law than I was before. The lord who gave him leave was himself forbidden to do so. I should like to see set down in adjoining columns what each man could do, what he did, and what he was in the habit of letting his neighbour do. (Ancien Régime, Bevan · Note 73, market dues, weights and hunting, L2885–2889, L2903 · Practice and prohibitions in the account of the feudal jurists. The examination and the columns are constructed.)
+A commoner has gone hunting with the lord’s permission. Nothing more ordinary. The lord himself was forbidden to give it. Even a freeholding commoner lacked the right. Every day lords could be seen granting leave to noblemen and to commoners alike. (Ancien Régime, Bevan · Note 73, market dues, weights and hunting, L2885–2889, L2903 · Account of the feudal jurists cited in Note 73)
 
 ## A point of departure needs a means of transmission
 
@@ -604,7 +604,7 @@ The new prison began in 1790. It is the decline of crime in the years immediatel
 
 ## A crime conspicuous by its absence
 
-There were no bankrupts in the prisons. Admirable commercial honesty, if only we had first ascertained that bankruptcy sent a man to prison. A people whose manners most condemn a fault may be the only one to prosecute it. And to compare the number of forgers one ought also to compare the occasions offered them by the circulation of paper. We were much less exacting when we thought the small number of women imprisoned a sufficient warrant for judging the manners of their sex. (Penitentiary System · I.iii.2, morals, bankruptcy and forgery, L390, L417–425 · Joint report, with the inconsistency drawn out in retrospect)
+Four women in a hundred prisoners in America, twenty in France. We took the proportion as a remarkable testimony to the morals of white American women. Now for the morality of commerce. Not a bankrupt in the American prisons. Shall we conclude there are no bankruptcies? First ascertain what the law punishes. The very rarity of an offence may induce people to punish it. Ten forgers in a hundred prisoners against two in France? Consider the three hundred and fifty banks issuing paper and the occasions they offer a forger. Even the same offence may carry two different penalties. (Penitentiary System · I.iii.2, morals, bankruptcy and forgery, L390, L417–425 · Beaumont and Tocqueville jointly)
 
 ## Subtract the towers before comparing the cells
 
@@ -682,7 +682,7 @@ In the account of the Treasury the price of carriage falls. In whose account was
 
 ## Would you condemn the climate of France on this return?
 
-Would you decide from the mortality of foundlings whether the climate of France permits its people to live? Let us compare a child born here and brought up by parents in easy circumstances in an established village with one similarly placed on the coast of Provence. That is a much narrower question. Notice the distance between the child we have chosen for the comparison and the child of the emigrant family for whose fate we have to answer. (Second Algeria report · Acclimatization, pp. 487–89, L535–551 · committee argument with editorial test of its inference)
+Would you take the mortality of foundlings as a measure of the climate of France? We grant the enormous losses among young children recently brought to Africa by poor parents. Take a child born there of healthy parents in easy circumstances, brought up by them in a settled town or village with the precautions the country requires. Compare him with a child similarly placed in Provence. We find little in this comparison to justify alarm. We ask the Chamber to put aside the question whether to colonize and consider how. (Second Algeria report · Acclimatization, pp. 487–89, L535–551 · Committee report on acclimatization)
 
 ## Two fields left untilled
 
@@ -706,11 +706,11 @@ The two directors can each cause a survey to be made of the Mitidja. I learn tha
 
 ## The two sous that everybody will cost
 
-A sick soldier costs you twenty sous a day in hospital. Add two sous to his food. You save money and you spare a man. But it is the general who stops me. I must feed the whole regiment better and at present I pay the twenty sous for only a part of it. He persisted in his conclusion. I was very much disposed to trust his zeal for economy. To settle the account I should have to know how many days in hospital this additional food would have spared the regiment, and how many men I had otherwise to send out to replace the sick. (Travail sur l’Algérie · I, Philippeville and Lamoricière, pp. 18–19, L266–272 · Lamoricière raises the objection himself. The final request for a return is an application.)
+A good hospital cures a soldier. Would it not be more economical, and even more humane, to keep him well? Lamoricière would add two sous to the ration. A sick soldier costs twenty. It is the general himself who observes that the two sous are for everybody and the twenty only for the sick. He persists. When a man so anxious to make war cheaply because he wants to make it a long time, and so little attached to the lives of his fellow men, speaks in this way, I think we may believe him. (Travail sur l’Algérie · I, Philippeville and Lamoricière, pp. 18–19, L266–272 · Lamoricière’s calculation and Tocqueville’s reason for believing him)
 
 ## Who chose the men still present
 
-You show me the men who have lived longest in the country and I admire the ease with which they bear its fatigues. Let me have also the roll of the regiment on the day it landed. Where are the young soldiers and the infirm? If I confine my inspection to the men before me I run the risk of praising long residence for a choice which I myself reproach the administration with having left to death. The men of the artillery and the engineers sent out from France appear to withstand the climate almost as well as the Zouaves. At what age and after how many years of service did they arrive? (Travail sur l’Algérie · I, comparison of permanent and visiting corps, pp. 21–23, L288, L308–318, L780 · A proposed comparison drawn from the author’s argument about losses and his note to p. 22)
+Send out a whole regiment, the weak with the strong, the recruits with the veterans. In the first year the weak and the unseasoned sicken and die. The vigorous are left under arms. What an expensive selection! Why do the artillerymen and engineers sent from France bear the climate nearly as well as the Zouaves? They have lungs and stomachs like the infantry. They are generally stronger, longer in the service and, above all, more alert. (Travail sur l’Algérie · I, comparison of permanent and visiting corps, pp. 21–23, L288, L308–318, L780)
 
 ## The second line on the plan
 
@@ -738,15 +738,15 @@ Before asking a man why he prefers a tent to a house, I should like to know what
 
 ## A sentence which did not travel with the herds
 
-I have retained the herds, the want of a market and even the attachment of these men to their chief. Return to the notes of the journey. You will find there a further observation. Driven to despair, they said, they would do us more harm. Their misery bears witness to the power I attributed to us. How far does it bear witness to the use I expected them to make of it? (Essay on Algeria, Pitts · The exchange of prisoners and the October essay, pp. 50 and 71, L1747–1759, L2195–2201 · The comparison is editorial. The threat reaches the notebook through Berbrugger.)
+The herds are there. Where is the town in which to sell them? The men remain attached to Abd-el-Kader. The notebook gives the further warning that, driven to despair, they will do the French far more harm. In the October argument for prohibiting trade the herds, the missing market and the allegiance recur. The warning does not. (Essay on Algeria, Pitts · The exchange of prisoners and the October essay, pp. 50 and 71, L1747–1759, L2195–2201 · Report through Berbrugger in the notebook and the October essay’s shorter account)
 
 ## How much is opened for the first year
 
-Before adding the two sums I should like to read the little words which connect them. Sur cette somme. Of the three millions the government would open a credit of a million and a half for 1847. In the amendment I find a million for that year, drawn again from the three. Have we saved the Treasury half a million? Our committee proposed neither expenditure. The members present were unanimous in rejecting the bill. On the amendment they divided equally. (Second report, Pitts · The appropriation, substitute and bill, pp. 190–191 and 197–198. Compare the French report L681,741–743, L4705–4725, L4751, L4857–4869 · Committee recommendation and a new reading exercise on the two bills)
+Three million francs for the camps. Of this sum the government would open a credit of a million and a half for 1847. The substitute deals with married men discharged from the service, to be settled among civilians. Three million again, of which one million for the first year. The members present were unanimous against the bill. On the substitute they divided equally. Our sole recommendation is rejection. (Second report, Pitts · The appropriation, substitute and bill, pp. 190–191 and 197–198. Compare the French report L681,741–743, L4705–4725, L4751, L4857–4869 · Committee conclusions and the two proposals, amounts from the French clauses)
 
 ## What the register supplied to the letter
 
-In writing to my brother I put down what we had just been shown at Philippeville. Of four thousand inhabitants, a hundred and fifty-eight had died in the preceding year. Of three thousand men of the garrison, eight hundred. Why, in the same place, do the men in the prime of life furnish so much the larger proportion? I looked at their lodging. To know how much to attribute to it I should still want to compare the fatigue and the food. (Essay on Algeria, Pitts · Philippeville, essay p. 74 and note 12 on p. 244, L2259–2263, L5957–5959 · The last comparison uses the adjacent letter of Berthois about a different area. Do not fill the essay from either letter silently.)
+At Philippeville on 30 May the civil registers were shown to us. I wrote to Édouard of 158 deaths among 4,000 inhabitants and 800 among 3,000 men in the garrison. The October essay leaves three blanks and gives 152 civilian deaths. The civilians included the old, women and children. The soldiers were men in their prime. The civilians slept in houses. The soldiers slept in wooden sheds. (Essay on Algeria, Pitts · Philippeville, essay p. 74 and note 12 on p. 244, L2259–2263, L5957–5959 · Letter to Édouard quoted by Pitts and the October essay)
 
 ## Two explanations of a fertile volcano
 
@@ -854,7 +854,7 @@ If I want to live through a month of the Revolution I am often detained longer b
 
 ## Two favourable notices which trouble me
 
-I had hoped that a republican would ask himself how much education, belief and self-restraint his admirable government required. I wished the enemy of democracy to see property respected and religion honoured under it. I am exceedingly well received by both. Each has had the goodness to read with particular attention the pages I wrote for his adversary. (Collected letters · Eugène Stoffels, 21 February 1835, after publication, L10206–10210)
+I wanted the republicans to see how much intelligence, private morality and religion their republic would demand of them. I wanted those to whom democracy meant pillage and murder to see property respected and religion honoured under it. My book has been fortunate enough to please both parties. I find very few who have seized my idea. Each has read attentively the side which confirms him in his convictions. (Collected letters · Eugène Stoffels, 21 February 1835, after publication, L10206–10210)
 
 ## Who won the reasons
 
@@ -966,7 +966,7 @@ I went to Frankfurt and found myself admirably placed for studying one side of t
 
 ## Can they take power and can they keep it
 
-I could give several reasons why a man whom almost all the eminent men despised might succeed. They agreed only in resisting him. The people wanted a power of some sort and he was there. Where I ventured further, I ought to have had fresh reasons. I pronounced that he could never make his government last. Here is a question I ought to have asked. Might the very weariness on which I counted for his accession make men endure him afterwards? (Selected Letters · Letter 64 to Beaumont, pp. 241–244, with n. 15 to Letter 60. The closing question is a retrospective exercise. See also Letters 71–73, PDF leaves 256–259,232–233)
+The great men despise him. Nearly all that unites them is opposition to him. The country wants to be governed. It could scarcely be offered a poorer usurper, which makes the possibility of his success all the more humiliating. The tide runs high, the wind is favourable. The boat is small and badly manned. He may succeed. I doubt even that. But that his government should endure appears to me contrary to the laws of humanity. It will not happen. (Selected Letters · Letter 64 to Beaumont, pp. 241–244, PDF leaves 256–259)
 
 ## A debate beside the advertisements
 

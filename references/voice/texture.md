@@ -138,7 +138,7 @@ You tell me that my reader carries away a general impression and sees nothing di
 
 ## Return the qualification to its own place
 
-First attempt. The Englishman, though sensible of many defects of his local authorities and often willing to acknowledge the superiority of the central administration within its own sphere, is very unwilling to resign the conduct of his own affairs. Try it again. The Englishman wants to do his own business. Does he then think he does it remarkably well? He will tell you himself of a dozen things done better in London. How slowly the authority which does them gains ground! (Collected letters · Letter on revision applied to the later English example, L10092, L10114–10118 · Editorial exercise from two letters)
+You offer to strike out part of several of my sentences. Pray do so and send me your copy with all its notes. I have long felt myself stumbling in the dark at the very place which separates me from the great writers. The first cast of a sentence is often my best. Unfortunately it is by turning the thought over and over that I discover what it is worth. How keep the freshness of the one and the maturity of the other? I scarcely know whether I shall ever succeed. (Collected letters · To Kergorlay on his proposed deletions, L10092)
 
 ## Make way for the duchess
 
@@ -178,7 +178,7 @@ I flatter myself I can discover what made a whole nation begin a revolution. Why
 
 ## The fountains have found employment
 
-The purchaser has been good enough to leave the château standing. The bricks, it appears, would fetch nothing. The apartments are let, the avenues planted with potatoes and the goddesses left among the cabbages. The fountains turn a sawmill. How quickly we have got rid of the magnificence of an idle class! I should be happier if I could already see the order of an industrious one. (Collected letters · To Mrs Grote, 31 May 1857, L12724–12728)
+The Paris shopkeeper left the château at Chamarande standing. Bricks fetch nothing. He lets the apartments, grows potatoes in the avenues, leaves the goddesses among the cabbages. The fountains turn a sawmill. The magnificence of an idle class has gone. The order of a working one has yet to arrive. I have hardly an idea, my dear Mrs Grote, whether anything I have been writing is worth your reading. I have done what I wanted, which was to tell you how delighted I am at the prospect of seeing you. (Collected letters · To Mrs Grote, 31 May 1857, L12724–12728)
 
 ## A maxim I had learnt too young
 
@@ -194,7 +194,7 @@ There was a bench for me in the choir. I paid for my place. There were upwards o
 
 ## Let the opponent have the last little proof
 
-I have told you at what point your argument fails me and how much talent it has cost you to conduct the reader to it. My hand is tired with having written so violently and in such haste. You recognise the French impetuosity. Here, for the space of a parenthesis, I enter into your system. Now tell me what notice the papers have taken of your book. (Selected Letters · Letter 76 to Gobineau, pp. 297–301, PDF leaves 312–316)
+I have given you proof enough of my sincerity in finding fault. Do me the justice to believe me equally sincere in my praise. Among the defenders of your doctrine you stand first and above them all. I have written so fast, with such French impetuosity (here I am entering your system again), that my hand is tired. We shall talk when we meet. Only tell me, have the newspapers begun to take notice of you? (Selected Letters · Letter 76 to Gobineau, pp. 297–301, PDF leaves 312–316)
 
 ## Two ways of flattering the author
 
@@ -214,7 +214,7 @@ Every one in the shop spoke well of his customers. It was only a pity that they 
 
 ## The rich man who gives me his hand
 
-I had been much struck by the rich man shaking hands with the poorest artisan. Livingston brought me back to the end of one of my own letters. How often had I put myself very humbly at the service of a person whom I had not the smallest intention of serving? Where nearly everybody can vote, politeness itself has a political reason. I must look a little farther for the equality I thought I had touched. (Journey to America · I, Livingston, 7 June, L180–188, L202–209 · Livingston's correction rendered in an exercise)
+The richest man and the poorest artisan shake hands in the street. There is a great deal of equality, Livingston allows, considerably less than a foreigner sees. How much do I concede to the man to whom I sign myself his humble servant? Here nearly everybody has a vote. One has to be civil. The new fortunes of New York have their full share of pride. (Journey to America · I, Livingston, 7 June, L180–188, L202–209 · Livingston’s qualification of the traveller’s observation)
 
 ## Leave a name where you looked for a name
 
@@ -226,7 +226,7 @@ The two guides thought we ought to pass the night where we were. We were hungry 
 
 ## The arithmetic of New Orleans
 
-Twenty-one introductions had to be put in the order of the importance of our hosts. However little time one has, logic has its rights. The municipality had other ideas of order. Two came before one and ten followed ninety. When we did find the foremost lawyer in New Orleans, his servant had the singular impertinence to ask us whether we meant today. We saw the toys. It was New Year's Day. In our hurry to repair the impropriety we made a pasteboard dog bark. A real one flew at our legs. (Journey to America · VI, a call on Mazureau, L2877–2879, L2974–2980)
+Twenty-one letters, if I am not mistaken. However pressed for time we were, logic had its rights. We classified our hosts in order of importance. The town had put 2 before 1 and 10 after 90. The enslaved man who admitted us to Mazureau’s wondered at our coming today. We replied with great energy and no argument. At sight of the sweets, the toys, the whole assembled family, light penetrated even to us. New Year’s Day! We made a cardboard dog bark. A real pug flew at our legs. We expressed our mutual pleasure at making one another’s acquaintance. (Journey to America · VI, a call on Mazureau, L2877–2879, L2974–2980)
 
 ## Who enlivens the fire
 
@@ -262,7 +262,7 @@ The will remains the subject of the sentence. A violent verb is denied and sever
 
 ## The small object in the note
 
-They showed me a fragment of wood kept in the council chamber. In two villages I found pieces of the same bench. A few men had once sat on it to refuse a tax. They sat there for an hour, and the province has divided the bench among its towns. What has become of the house of the governor who imposed the tax? (Democracy in America · I.ii, Plymouth Rock, note h, L215–219 · Invented exercise after a first-person footnote, no historical claim)
+I have seen pieces of the rock at Plymouth carefully kept in several towns of the Union. A few outcasts set foot on a stone for an instant. A great people divide its very dust among them as a relic. Where are the gateways of a thousand palaces? (Democracy in America · I.ii, Plymouth Rock, note h, L215–219)
 
 ## Two ages of the same man
 
@@ -274,7 +274,7 @@ My hearer put a great court at the entrance to the ordinary courts. I had explai
 
 ## Reserve one innocent subject
 
-I had been so unfortunate as to find fault with a bridge. My host had voted the money for it. I passed to the school. He had chosen the master. Determined to avoid public affairs, I complained of the rain. I had forgotten that it fell in his county. (Democracy in America · I.xiv, a stranger among patriots, L1582–1586 · New miniature after the traveller's joke, an exercise)
+America is a free country. To avoid hurting anybody there, a stranger must speak freely neither of private persons nor of the state, neither of citizens nor of the authorities, neither of public enterprises nor of private ones. That leaves the climate and the soil. Even here he will meet Americans ready to defend both as if they had made them. Choose, then, between the patriotism of all and the tranquil government of a few. (Democracy in America · I.xiv, a stranger among patriots, L1582–1586)
 
 ## Withdraw a single word
 
@@ -282,7 +282,7 @@ All classes, I was about to say, display a filial confidence in the law. I am wr
 
 ## The argument that came into his possession
 
-My host gave me excellent reasons for respecting property. I was particularly attentive to them, for he had once given his countrymen very forcible reasons for dividing it. Between two opinions which engage so many able men I seek in vain for a decisive argument. I inherit a farm. The question which had divided the philosophers is now perfectly clear to me. (Democracy in America · I.xvii, the French host in Pennsylvania, L1929–1933 · Exercise varying the encounter, with a new last incident)
+My host in the backwoods of Pennsylvania, a rich French planter, had been a famous leveller forty years before. Besides the rights of property he explained the necessity of ranks, good morals and obedience to the laws. He went so far as to cite the Gospel. What a feeble thing is human reason! Learning hesitates. Experience contradicts itself. I was poor, I grow rich. Here at last is the decisive argument which was wanting to me. (Democracy in America · I.xvii, the French host in Pennsylvania, L1929–1933)
 
 ## The distinction owed to progress
 

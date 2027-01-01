@@ -6,7 +6,7 @@ A family can lose the assurance that it will govern its neighbours long before a
 
 ## The desert has inhabitants
 
-I have described peoples, their manners, the languages they speak, even the tombs that struck me beside the Ohio. I come to the settlement of the country and I call it a desert. How has so great a change been wrought in the interval of a few lines? I have made cultivation the title to the soil. With that opinion one can acknowledge the presence of a people on every page and leave its country vacant for the nation whose history one proposes to write. (Democracy in America · I.i, prairies, tombs and appropriation, L135–143, L153–157 · Retrospective examination of the author's own premise)
+The tribes inhabited the country. I nevertheless called it a desert. Occupation I allowed them, possession I denied them, for I made the labour of cultivation the title to the soil and described the inhabitants as hunters. Beside the Ohio I had just found reason to wonder at the disappearance of a people whose tombs had outlasted their name. I announced the destruction of the nations living before my eyes as inevitable and saw a providential destination for the country in the fortunes of another people. (Democracy in America · I.i, prairies, tombs and appropriation, L135–143, L153–157)
 
 ## How near a tyrant can come
 
@@ -82,7 +82,7 @@ A nobleman finds the discussion of the absurdity of privilege an agreeable diver
 
 ## The right the appraiser leaves out
 
-The expert has put a sum opposite the right of fishing. He has put nothing opposite that of hunting. I can imagine a reader concluding that of these two rights the former alone had retained its importance. The lord could let his fishery. He could not let his chase. Turn back to the article on the chase and see how many precautions were taken to reserve to a small number of men a pleasure which has just disappeared so completely from our inventory. (Ancien Régime, Bevan · Note 73, fishing, hunting and valuation, L2899–2905, L2913–2927 · Renauldon’s estimates and the earlier account by the feudal lawyers. The reader and the act of turning back are constructed.)
+The fishery could be let. An expert could value it. The chase belonged to the person and could not be let. In fixing the price of a seigneury the expert had to leave it out altogether. Such was the small place in an estimate of revenues of a right so jealously withheld from commoners. (Ancien Régime, Bevan · Note 73, fishing, hunting and valuation, L2899–2905, L2913–2927 · Renauldon’s valuation and the earlier legal account in Note 73)
 
 ## Retreat after defeat and retreat in security
 

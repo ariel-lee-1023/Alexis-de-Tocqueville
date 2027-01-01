@@ -64,7 +64,7 @@ At sea I recognised our coast. A cape passed, and the mountain became a quarry o
 
 ## The two men who quarrelled at lunch
 
-The colonel, the most amiable of men to look at, has just told us how he disposed of a suspect. He has scarcely less trouble with the settlers who own the carts he wants. At last a sailor protests. I listen with relief. One must protect the settler. To protect him one must give him land. To give him land one must turn out the neighbouring tribes. My two interlocutors are exceedingly angry with one another. I wonder where either of them will leave us. (Voyage to Algeria · Philippeville, 30 May, pp. 56–57, L1897–1913 · Opposing positions reconstructed from the lunch conversation)
+The colonel had a suspect beheaded and his head exhibited on the gate. You would have taken the speaker for the nicest fellow in the world. His indignation against the settlers is extreme. A sailor who owns land protests. Without settlers no colony worth having, without land no settlers. Better dispossess the nearest tribes and put Europeans in their place. What a future for a country delivered over to such men! Where could this flood of violence and injustice end except in the revolt of the inhabitants and the ruin of the Europeans? (Voyage to Algeria · Philippeville, 30 May, pp. 56–57, L1897–1913 · Colonel d’Alphonse and a landowning sailor as reported in the travel notes, followed by Tocqueville)
 
 ## The witness, the vine and the vanished house
 
@@ -96,7 +96,7 @@ In France the collector of the State receives the taxes of the commune. In New E
 
 ## Concede the whole account
 
-The accounts of your commune are better kept. I have no wish to dispute it. I doubt whether its affairs are better conducted. Let us suppose that they are, that it spends less and obtains more, and that you spare its inhabitants every accident which prudence can foresee. I have still one question. On the day when this admirable prudence is at fault, whom have you left in the commune capable of supplying its place? (Democracy in America · I.v, municipal accounts and political preference, L637–657, L661–665)
+The confusion in the accounts of American townships is very justly censured. Our communes have admirable budgets. I am struck by the air of life in the first and by the extraordinary apathy of the second. Is it impossible that the apparent disorder and the prosperity, the perfect order and the misery, may have the same cause? Give the central authority all the further advantages in dispute. I still prefer the political effects of the other system. When that vigilant authority falls asleep must the whole country sleep? When it dies must the State perish? (Democracy in America · I.v, municipal accounts and political preference, L637–657, L661–665)
 
 ## The ruin that was still growing
 
@@ -120,7 +120,7 @@ I have scarcely finished showing how small the dwellings are when I must beg you
 
 ## Return from mankind to one man
 
-I had dismissed the heroes one after another. Their descendants knew them too well. I had given the poet in exchange the entire future of the human race and was beginning to tremble at the use he might make of it. There remains a being of whom I know enough to be moved by his fate and too little to be able to finish his portrait. I have no journey to make to find him. (Democracy in America · II.I.xvii–xviii, the sources of poetry and inflation, L3203–3227 · Exercise combining the two chapters)
+I readily concede that the Americans have no poets. I will not concede that they have no poetical ideas. They hardly see their forests till they cut them down. They see a people advancing. There is another subject, of which complete ignorance would make poetry impossible and complete knowledge leave the imagination nothing to do. I find it in myself. Equality leaves fewer subjects, and vaster ones. My fear for the democratic poet is very little that he will crawl upon the ground. How are we to get him down out of the clouds? (Democracy in America · II.I.xvii–xviii, the sources of poetry and inflation, L3203–3227)
 
 ## Why did they have to announce it?
 
@@ -164,7 +164,7 @@ Of so many able princes who succeeded one another in France I can discover none 
 
 ## What I wish the reader to see at one time
 
-Suppose I had written that the parish was dead. Here are the inhabitants met in assembly. I must either say what I understand by death, or give up the figure. I prefer to give it up. The steeple at Ivry wants repairing. Before describing the meeting I shall ask leave to show you a paper dated the 29th of August. It is the order by which the intendant directs that the assembly be summoned. (Cambridge Companion · Letter to Charles Stoffels, 31 July 1834, excerpt in Schleifer II, pp. 123–124 and n. 5, L1782–1791, L1924–1927 · Tocqueville in Schleifer’s translation. An exercise in applying the letter to the example at Ivry, Bevan L2370–2389)
+Each of the great writers has a way of seizing his reader which belongs to him alone. What is common to them? Good sense. And what is good sense in matters of style? A very long definition would be needed. Put the ideas in the order in which they can most easily be grasped. Let the reader see one clear thing at a time. Give the word as far as possible its narrowest certain meaning, and let the objects in an illustration bear comparison with the thing illustrated. (Cambridge Companion · Letter to Charles Stoffels, 31 July 1834, excerpt in Schleifer II, pp. 123–124 and n. 5, L1782–1791, L1924–1927 · Tocqueville to Charles Stoffels in Schleifer’s translation)
 
 ## A cabinet formed in a memory full of holes
 
@@ -224,7 +224,7 @@ I praise the energy with which these men have been prosecuted. There was one ser
 
 ## How a masterpiece loses a reader
 
-I read the report again and thought it admirable. How then had it moved us so little? I had been able to follow the feeling which animated the author through the whole of his work. I had had a great deal more trouble in following his discussion. To give his opinion its full weight I should scarcely need to add a reason to those he has given. I should have to decide in what order I wished them to occur to the reader. (Emancipation, Pitts · Letter to Beaumont, 9 October 1843, n. 31 on p. 260, L6453 · The experiment in rearrangement is a reconstruction from the distinction in the letter.)
+I have had to read the duc de Broglie’s report again. It is a masterpiece. The discussion is confused, which explains why it has had so little effect. The whole work breathes a sincere love of humanity, that great and noble passion which the childishness of the philanthropists has almost succeeded in making ridiculous. (Emancipation, Pitts · Letter to Beaumont, 9 October 1843, n. 31 on p. 260, L6453 · Tocqueville to Beaumont, quoted in the notes by Pitts)
 
 ## The friend who hoped for an American scene
 
@@ -324,7 +324,7 @@ Henry IV summons the Notables and makes France forget the States-General. Louis 
 
 ## The child who had stayed at home
 
-Their singing had first annoyed me. A child crawled out of a hut to meet the boat. The men made him feel the scales of a fish. Even the little ones, to whom I should have expected presents to be made, found shells to put about his wrist. At that instant I thought of France. One learns in exile the price of all one possessed at home. I am wrong. The things whose absence now made me miserable had scarcely had the power to make me happy. (Sicily · Stromboli, the fishermen, L9425–9429)
+Their singing had annoyed me. A child came crawling out of a hut to meet the boat. The men made him feel the scales of a fish. Even the youngest took pains to put bracelets of shells about his arm and ran off delighted. France seized upon me. I hardly know what I would not have given to be back. Exile teaches us at last the value of the things we possessed. Or rather it teaches us nothing. Memory has altered them. They could not make us happy. They can make us miserable. (Sicily · Stromboli, the fishermen, L9425–9429)
 
 ## Two men agree in being afraid
 

@@ -18,7 +18,7 @@ I regret July as much as you do. I should see a restoration with very little reg
 
 ## The right to plough badly
 
-I can admit all the faults in the conduct of a parish and grant you that the department in London transacts its own business admirably. The landed class has an interest in retaining its employment. The country may attribute some of its activity to the multitude of its imperfect administrations. But there is a simpler difficulty in the way of your reform. The Englishman who allows you to plough better than he does may still insist upon holding the plough. (Collected letters · Kergorlay, 27 February 1858, L10114–10118)
+There are defects in English local administration which strike the English themselves. They know also what the central government does well. The aristocracy has no wish to become superfluous. The country connects the weakness of a great many of its arrangements with the extraordinary life and variety of the whole. But the Englishman has a much simpler reason for refusing to have even his work well done by the government. He wants to do it himself. He will plough badly if he pleases. I think centralization gains ground in England all the same. One hardly sees it move. (Collected letters · Kergorlay, 27 February 1858, L10114–10118)
 
 ## Can I be happy out of office
 
@@ -42,7 +42,7 @@ My English friends may have taken a particular article for the expression of my 
 
 ## Why he might dismiss a successful ministry
 
-If his object had been to make the Republic respected, we should have stayed in office. But the very success with which we passed from one Assembly to another removed an obstacle from his path and was beginning to put a much greater one there. People might grow content with the Republic. This is how I explained my dismissal. I much doubted that he would even attempt to make himself emperor. My explanation of his interest carried me very little way towards judging his resolution. (Collected letters · Senior in Normandy, 17 August 1850, L11151–11155 · Retrospective exercise from Senior’s report)
+Will Louis Napoleon become Emperor? I think not. I doubt whether he will attempt it. He hesitates when it comes to execution. Why, then, dismiss the only respectable ministry to be had? Suppose he wanted to become our permanent master. We had got him safely from one Assembly to another. We had served his turn. Our misfortune was to be doing too well. We were making the Republic respectable. The people might have put up with it. (Collected letters · Senior in Normandy, 17 August 1850, L11151–11155 · Senior reporting Tocqueville in answer to his objection)
 
 ## Who is to govern in the interval
 
@@ -260,7 +260,7 @@ If you wish to know whether the prohibition inconveniences the author, I will re
 
 ## Let the master put the grievance right
 
-I can discover that these men dislike their government without much difficulty. To discover whether they love liberty, I should prefer to see the government improve. Let it remove the abuse which provoked them and procure them, for a time, a greater ease than they could expect from their own efforts. Would they still insist on speaking and acting for themselves at the risk of disturbing a little of this prosperity? (Ancien Régime, Bevan · III.3, hatred of dependence and the love of liberty, L1605–1619)
+Let the master govern well. You will then see who hated dependence and who merely hated the master. For a time liberty can disturb the very enjoyments a despot can procure. Yet what a pleasure to speak, to act, to breathe under God and the law alone! Some peoples let their freedom be taken from them for fear of compromising the prosperity they owe to it. What do they lack to be free? What? The desire to be so. Do not ask me to analyse it. I despair of making it understood by those inferior souls who have never felt it. (Ancien Régime, Bevan · III.3, hatred of dependence and the love of liberty, L1605–1619)
 
 ## Let the syndic answer before and after the election
 
@@ -500,7 +500,7 @@ I begin to fear for liberty when each party, grown indifferent about governing, 
 
 ## Who owns the consequence of a dismissal
 
-I gave the procureur-general three reasons which belonged together. Beaumont was my friend, I held the opinions for which he had suffered and I approved his conduct. It seemed to me that I ought to take upon myself a consequence which had fallen upon him alone. The leisure in which I was afterwards able to write my book does not figure in the letter. (Memoir by Beaumont · Letter of resignation copied in Beaumont III, Toulon, 21 May 1832, L13365–13369 · Exercise based on the resignation embedded in Beaumont’s account)
+Beaumont is my intimate friend. I share his opinions. I approve his conduct. I am bound to share voluntarily the fate which has been imposed on him, and to quit a career in which neither active service nor upright conduct protects a man from unmerited disgrace. Let my resignation as juge suppléant at Versailles be laid before the minister. (Memoir by Beaumont · Letter of resignation copied in Beaumont III, Toulon, 21 May 1832, L13365–13369 · Tocqueville’s resignation as transcribed by Beaumont)
 
 ## The bottle did not alter the hour
 

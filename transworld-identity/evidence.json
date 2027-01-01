@@ -2840,20 +2840,20 @@
     {
       "id": "R-T8-36",
       "source": "Selected Letters — Roger Boesche ed., James Toupin and Roger Boesche trans.",
-      "locator": "Letter 64 to Beaumont, pp. 241–244, with n. 15 to Letter 60. The closing question is a retrospective exercise. See also Letters 71–73, PDF leaves 256–259,232–233",
+      "locator": "Letter 64 to Beaumont, pp. 241–244, PDF leaves 256–259",
       "attribution": "Alexis de Tocqueville",
       "group_id": "AT-crisis-1851",
-      "situation": "Letters 63–67, pp. 237–250. Letter 64 to Beaumont, pp. 241–244, with n. 15 to Letter 60. The closing question is a retrospective exercise. See also Letters 71–73",
+      "situation": "Selected Letters. Letter 64 to Beaumont, pp. 241–244, PDF leaves 256–259",
       "audience": "Named correspondents",
       "available_information": "The case for silence in 63 gains a dangerous cost in 64. Separate an attempt, its success and duration. The night image in 65 ends with a preference even for bad news. In 66 the desired result is more doubtful than the individual vote, and an apparent preference for escaping the constitution retreats under the burden of practical detail.",
       "constraints": "The supplied text layer is damaged. Refer to the numbered letter and printed page. English syntax and punctuation reflect editorial decisions.",
-      "observation": "The wish for any strong power need not be personal devotion. Mark separately the conjecture about success and the much less defensible certainty about duration.",
+      "observation": "Distinguish the doubt about seizing power from the categorical and mistaken prediction that the government cannot last.",
       "claim_type": "editorial_synthesis",
       "conditions": [
-        "Letter 64 to Beaumont, pp. 241–244, with n. 15 to Letter 60. The closing question is a retrospective exercise. See also Letters 71–73"
+        "Letter 64 to Beaumont, pp. 241–244, PDF leaves 256–259"
       ],
       "exceptions": [
-        "Set the prediction of an impermanent regime on p. 243 and the June estimate of military failure against the coup account and chronology. Assurances about secret funds are not a receipt. The three million belong to presidential expenses."
+        "The mistake belongs to the letter. The retrospective question in the earlier edition was editorial. Later developments do not supply a retraction."
       ],
       "conflicts": [],
       "runtime_support": [
@@ -2861,7 +2861,7 @@
       ],
       "curation": {
         "decision": "preserve",
-        "reason": "The wish for any strong power need not be personal devotion. Mark separately the conjecture about success and the much less defensible certainty about duration."
+        "reason": "Distinguish the doubt about seizing power from the categorical and mistaken prediction that the government cannot last."
       }
     },
     {
@@ -3031,13 +3031,13 @@
       "id": "R-T9-30",
       "source": "Ancien Régime, Bevan — Translated and edited by Gerald Bevan, Penguin, 2009 EPUB metadata",
       "locator": "Note 73, market dues, weights and hunting, L2885–2889, L2903",
-      "attribution": "Practice and prohibitions in the account of the feudal jurists. The examination and the columns are constructed.",
+      "attribution": "Account of the feudal jurists cited in Note 73",
       "group_id": "AT-seigneurial-record",
       "situation": "Notes 63–73, courts, administrative conflicts and the practical jurists. Note 73, market dues, weights and hunting",
       "audience": "Historical readers",
       "available_information": "The defect in a court can be found by changing only the opposing party. The poorhouse dispute connects commissions outside their administrative hierarchy. Terray reads the earlier increase as evidence that a second will be easy in Ducluzel’s account. Keep his uncertainty. Note 73 moves from the failure of a sample of terriers to the lawyer who needs to know what can be sold. Compare Reeve L7944 and following.",
       "constraints": "Book III in this arrangement differs from Reeve’s posthumous sequence.",
-      "observation": "Distinguish exercise, local permission and authority to grant. Seek a use the granting party could not have authorised in law.",
+      "observation": "Keep the everyday permission beside the want of power to give it.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Note 73, market dues, weights and hunting"
@@ -3051,20 +3051,20 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Distinguish exercise, local permission and authority to grant. Seek a use the granting party could not have authorised in law."
+        "reason": "Keep the everyday permission beside the want of power to give it."
       }
     },
     {
       "id": "R-T9-31",
       "source": "Ancien Régime, Bevan — Translated and edited by Gerald Bevan, Penguin, 2009 EPUB metadata",
       "locator": "Note 73, fishing, hunting and valuation, L2899–2905, L2913–2927",
-      "attribution": "Renauldon’s estimates and the earlier account by the feudal lawyers. The reader and the act of turning back are constructed.",
+      "attribution": "Renauldon’s valuation and the earlier legal account in Note 73",
       "group_id": "AT-seigneurial-record",
       "situation": "Note 73 continued, valuation, register, glossary through Orry. Note 73, fishing, hunting and valuation",
       "audience": "Historical readers",
       "available_information": "The ninety-nine uncommon rights are a lawyer’s inventory of possibilities. At 2911 Tocqueville hazards a survival claim in his own name. The difference between a witness to what may be levied and one to an actual payment survives at 2975–77. Retain the comparison in Reeve. Add a separate comparison for hunting.",
       "constraints": "Book III in this arrangement differs from Reeve’s posthumous sequence.",
-      "observation": "Before inferring the disappearance of a privilege from a valuation, ask which rights an expert was entitled to price.",
+      "observation": "Separate the exclusion from a revenue estimate from the restrictions on who could hunt.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Note 73, fishing, hunting and valuation"
@@ -3079,26 +3079,26 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Before inferring the disappearance of a privilege from a valuation, ask which rights an expert was entitled to price."
+        "reason": "Separate the exclusion from a revenue estimate from the restrictions on who could hunt."
       }
     },
     {
       "id": "R-T10-1",
       "source": "Cambridge Companion — Cheryl B. Welch ed., 2006",
       "locator": "Letter to Charles Stoffels, 31 July 1834, excerpt in Schleifer II, pp. 123–124 and n. 5, L1782–1791, L1924–1927",
-      "attribution": "Tocqueville, excerpt in Schleifer, n. 5. The example is a new application.",
-      "group_id": "AT-ivry",
+      "attribution": "Tocqueville to Charles Stoffels in Schleifer’s translation",
+      "group_id": "AT-Stoffels-1834",
       "situation": "Schleifer on reassurance and notes, Goldhammer I–III to Burke. Letter to Charles Stoffels, 31 July 1834, excerpt in Schleifer II, pp. 123–124 and n. 5",
       "audience": "Charles Stoffels",
       "available_information": "The passages on unity at 1889–1893 come from drafts per 1939. Note 5 at 1927 identifies the July letter behind the account of style. At 1959–1967 Goldhammer identifies his seven-word sentence and the verb he changed. At 1985 he has read the revised edition. At 2010–2032 ask what account of the agent and his future each adverb presupposes.",
       "constraints": "The cited letter is transmitted through a selection within a critical essay. No invented draft of the book is implied.",
-      "observation": "Try the rule on a comparison. Introduce one relation at a time and reject a striking image if its parts do not correspond to the case.",
+      "observation": "Move from what is peculiar to each writer to good sense, then give that apparently simple answer its consequences for order, words and figures.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Letter to Charles Stoffels, 31 July 1834, excerpt in Schleifer II, pp. 123–124 and n. 5"
       ],
       "exceptions": [
-        "Read the paper first in this exercise. The companion entry on the bell follows the proceedings to their end."
+        "The translation is a quoted excerpt. The case of Ivry belongs to the Old Regime, not to this letter."
       ],
       "conflicts": [],
       "runtime_support": [
@@ -3106,7 +3106,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Try the rule on a comparison. Introduce one relation at a time and reject a striking image if its parts do not correspond to the case."
+        "reason": "Move from what is peculiar to each writer to good sense, then give that apparently simple answer its consequences for order, words and figures."
       }
     },
     {
@@ -3140,13 +3140,13 @@
       "id": "R-T11-8",
       "source": "Travail sur l’Algérie — October 1841, French text in Tremblay digital edition",
       "locator": "I, comparison of permanent and visiting corps, pp. 21–23, L288, L308–318, L780",
-      "attribution": "Editorial comparison of two observations by Tocqueville",
+      "attribution": "Alexis de Tocqueville",
       "group_id": "AT-algeria-1841",
       "situation": "The limit on force, the towns, losses, commanders and the order of settlement, pp. 14–26. I, comparison of permanent and visiting corps, pp. 21–23",
       "audience": "Gustave de Beaumont, a private reader of the memorandum",
       "available_information": "The phrase on necessity ends with a claimed exception at 228 after severe actions were already licensed. Read the traders' reply through the interlocutors at 230. At 256 dependence on towns can exist alongside the refusal to live in them. Keep the clash of a local school of command and its consequences for a free country. The false windows start a new argument at 356.",
       "constraints": "The author acknowledges poor access to documents and limitation of detail. His case for permanent conquest and partial settlement determines the alternatives. Same memorandum in French and in Pitts. See the letters in Pitts L5913 and French note L808.",
-      "observation": "Before attributing a difference to long residence ask how the comparison group was constituted and who disappeared from it.",
+      "observation": "Account for losses in the first year and the previous selection of specialists before crediting residence with their endurance.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "I, comparison of permanent and visiting corps, pp. 21–23"
@@ -3160,7 +3160,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Before attributing a difference to long residence ask how the comparison group was constituted and who disappeared from it."
+        "reason": "Account for losses in the first year and the previous selection of specialists before crediting residence with their endurance."
       }
     },
     {
@@ -3221,19 +3221,19 @@
       "id": "R-T12-23",
       "source": "Essay on Algeria, Pitts — October 1841, Pitts no. 6",
       "locator": "The exchange of prisoners and the October essay, pp. 50 and 71, L1747–1759, L2195–2201",
-      "attribution": "Comparison of two tellings of Berbrugger’s account, the first in the travel notes",
+      "attribution": "Report through Berbrugger in the notebook and the October essay’s shorter account",
       "group_id": "AT-algeria-1841",
       "situation": "October essay pp. 63–74, necessity, inland authority, trade and mortality. The exchange of prisoners and the October essay, pp. 50 and 71",
       "audience": "Gustave de Beaumont, a private reader of the memorandum",
       "available_information": "Compare 2047 with AL and distinguish doubt about a paragraph from withdrawal of the argument. The translation makes clear the two different objects of the French pronouns at 2077. The opposition of borrowing technique and restoring custom at 2101 and 2229 does not prove his subject’s motives. Check what has disappeared between 1757 and 2197.",
       "constraints": "The author acknowledges poor access to documents and limitation of detail. His case for permanent conquest and partial settlement determines the alternatives. Same memorandum in French and in Pitts. See the letters in Pitts L5913 and French note L808.",
-      "observation": "Collate the traveller’s notes with the later use of the same complaint. This question tests the argument against material it omits.",
+      "observation": "Distinguish the longer threat in the travel report from the use of the commercial complaint in the later essay.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "The exchange of prisoners and the October essay, pp. 50 and 71"
       ],
       "exceptions": [
-        "Do not infer mortality rates from 2259. Compare 2247–2249 to the liberty assigned to people without towns. At 2175 compare the interview with Saint-Sauveur at 1811, no second witness on force. The assent to coercion at 2177–2201 governs the supposed exception."
+        "The difference is an editorial collation. The omission alone shows neither intention nor a change in the speakers’ views."
       ],
       "conflicts": [],
       "runtime_support": [
@@ -3241,26 +3241,26 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Collate the traveller’s notes with the later use of the same complaint. This question tests the argument against material it omits."
+        "reason": "Distinguish the longer threat in the travel report from the use of the commercial complaint in the later essay."
       }
     },
     {
       "id": "R-T12-24",
       "source": "Essay on Algeria, Pitts — October 1841, Pitts no. 6",
       "locator": "On fusion, p. 111, against the letters, pp. 5 and 25–26, L753–755, L1165–1195, L2971–2975",
-      "attribution": "The self-encounter is composed from the letters and essay. He does not explicitly identify his earlier self in the second passage.",
+      "attribution": "The 1837 letters and the reversal in October 1841",
       "group_id": "AT-algeria-1841",
       "situation": "Essay pp. 107–116, then funding debate opening. On fusion, p. 111, against the letters, pp. 5 and 25–26",
       "audience": "Gustave de Beaumont, a private reader of the memorandum",
       "available_information": "The civilian head at 2907–2915 is an explicit change of mind with a named exceptional case in the earlier note. Distinguish clerk, undersecretary, minister, governor and council. At 2971 the forecast of 1837 comes back as a dream characteristic of those who have not seen the country. The mayor is excluded at 3005 and municipal control of funds survives the concession. At 3065–3067 the rule changes with the parties.",
       "constraints": "The author acknowledges poor access to documents and limitation of detail. His case for permanent conquest and partial settlement determines the alternatives. Same memorandum in French and in Pitts. See the letters in Pitts L5913 and French note L808.",
-      "observation": "Link the traveller’s qualification to the confidence of the man he himself had been before travelling. The arrangement of the laws persists while its object changes.",
+      "observation": "Keep the earlier confidence and the contemptuous dismissal after the visit without inventing an explicit self-rebuke.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "On fusion, p. 111, against the letters, pp. 5 and 25–26"
       ],
       "exceptions": [
-        "At 3071 the desired recapitulation is not supplied. Keep the call for an inquiry in the margin. At 3091 and 3105 the promised facts do not all follow. Corcelle has already objected at 3111, so withhold attribution to him."
+        "The 1841 essay does not name its author among the men who had never visited. The two dates make the irony visible."
       ],
       "conflicts": [],
       "runtime_support": [
@@ -3268,20 +3268,20 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Link the traveller’s qualification to the confidence of the man he himself had been before travelling. The arrangement of the laws persists while its object changes."
+        "reason": "Keep the earlier confidence and the contemptuous dismissal after the visit without inventing an explicit self-rebuke."
       }
     },
     {
       "id": "R-T12-29",
       "source": "Second report, Pitts — 2 June 1847, Pitts no. 9",
       "locator": "The appropriation, substitute and bill, pp. 190–191 and 197–198. Compare the French report L681,741–743, L4705–4725, L4751, L4857–4869",
-      "attribution": "Committee recommendation and a new reading exercise on the two bills",
+      "attribution": "Committee conclusions and the two proposals, amounts from the French clauses",
       "group_id": "AT-june-1847",
       "situation": "The rejected bill pp. 195–198 and the newspaper series I–II pp. 199–207. The appropriation, substitute and bill, pp. 190–191 and 197–198. Compare the French report L681,741–743",
       "audience": "French deputies",
       "available_information": "Compare both 4723 and 4867 to Sur cette somme in R2 at 681 and 743. Each is an allocation within three million. The annual amount differs. The bank is an obstacle even before it opens, but the security available outranks the absence of a bank. The sequence from astonishment to interest at 4885–4953 confirms the counterfactual strategy in EM.",
       "constraints": "Same episode as the French report. For the share of the total available in 1847 consult the French at T7 L681,741–743.",
-      "observation": "An editorial exercise from discrepancies between Pitts and the French clauses at R2 L681, L741–743. Neither proposal secured committee approval.",
+      "observation": "The credits for 1847 come out of the totals in the French clauses. Neither the bill nor the substitute secured approval.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "The appropriation, substitute and bill, pp. 190–191 and 197–198. Compare the French report L681,741–743"
@@ -3295,20 +3295,20 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "An editorial exercise from discrepancies between Pitts and the French clauses at R2 L681, L741–743. Neither proposal secured committee approval."
+        "reason": "The credits for 1847 come out of the totals in the French clauses. Neither the bill nor the substitute secured approval."
       }
     },
     {
       "id": "R-T12-32",
       "source": "Emancipation, Pitts — 1843, Pitts no. 10",
       "locator": "Letter to Beaumont, 9 October 1843, n. 31 on p. 260, L6453",
-      "attribution": "Tocqueville to Beaumont as excerpted in the notes to the articles",
+      "attribution": "Tocqueville to Beaumont, quoted in the notes by Pitts",
       "group_id": "AT-Beaumont-Broglie-1843",
       "situation": "A private judgment of the report on rereading. Letter to Beaumont, 9 October 1843, n. 31 on p. 260",
       "audience": "Gustave de Beaumont, 9 October 1843",
       "available_information": "The visit in 6343 was conducted by the man who had commissioned the favourable account. The two schemes compressed in the report have different implications for small settlers and Algerians at 6353–6355. At 6361 recover six anonymous dates. At 6453 distinguish the effect of Broglie’s sequence from his force of feeling. Separate the two OC sigla at 6491–6495 and the royal report at 6533.",
       "constraints": "The verdict on the discussion concerns Broglie’s report. The rearrangement is an exercise.",
-      "observation": "A private letter about rereading Broglie, before the first article. The order of the reasons can defeat the impression even when the writer has the right passion.",
+      "observation": "Keep the verdict on the report before the objection to its order and the sudden attack on philanthropists after the praise of humanity.",
       "claim_type": "editorial_synthesis",
       "conditions": [
         "Letter to Beaumont, 9 October 1843, n. 31 on p. 260"
@@ -3322,26 +3322,26 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "A private letter about rereading Broglie, before the first article. The order of the reasons can defeat the impression even when the writer has the right passion."
+        "reason": "Keep the verdict on the report before the objection to its order and the sudden attack on philanthropists after the praise of humanity."
       }
     },
     {
       "id": "R-T2-387",
       "source": "Recollections — Events of 1848 and the ministry, supplementary Berryer conversation, Alexander Teixeira de Mattos trans., 1893, Delphi",
-      "locator": "II, the Assembly in May. Compare Democracy II.I.16, Reeve L3179–3183, L14041, L14045",
-      "attribution": "Tocqueville, memoir and treatise. The juxtaposition follows Laurence Guellec.",
+      "locator": "II, the Assembly in May, L14041, L14045",
+      "attribution": "Alexis de Tocqueville",
       "group_id": "AT-RC-May-Assembly",
-      "situation": "A member of the Constituent Assembly remembers his immediate neighbours. II, the Assembly in May. Compare Democracy II.I.16, Reeve L3179–3183",
+      "situation": "Recollections. II, the Assembly in May, L14041, L14045",
       "audience": "Private recollection subsequently published",
       "available_information": "The discussion of words crossing ranks preceded the meeting. Guellec draws the texts together in the Companion L2394–2402.",
       "constraints": "Narrator, recalled speakers, contemporary documents and later editorial notes differ.",
-      "observation": "Expose the traveller to what he had explained at a distance. Let his surprise and his social distaste survive.",
+      "observation": "The traveller discovers a foreign district from his seat in the Assembly. The conjunction of coarse words and ambitious phrases disturbs him.",
       "claim_type": "editorial_synthesis",
       "conditions": [
-        "II, the Assembly in May. Compare Democracy II.I.16, Reeve L3179–3183"
+        "II, the Assembly in May, L14041, L14045"
       ],
       "exceptions": [
-        "The backward glance at the earlier book is an exercise, not a claim that the author made this comparison."
+        "Guellec prompted comparison with Democracy II.I.16, Reeve L3179–3183. The earlier explanation of mixing vocabularies does not amount to a confession of inconsistency by the memoirist."
       ],
       "conflicts": [],
       "runtime_support": [
@@ -3349,7 +3349,7 @@
       ],
       "curation": {
         "decision": "contextualize",
-        "reason": "Expose the traveller to what he had explained at a distance. Let his surprise and his social distaste survive."
+        "reason": "The traveller discovers a foreign district from his seat in the Assembly. The conjunction of coarse words and ambitious phrases disturbs him."
       }
     }
   ]

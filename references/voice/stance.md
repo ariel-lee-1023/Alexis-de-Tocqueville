@@ -74,7 +74,7 @@ I wish religion to recover its empire as earnestly as you do. That is the reason
 
 ## The gayest evening and the disgrace of the vans
 
-In writing to England I describe the conveyances in which the Government carried off the representatives. At supper I can own that I have seldom laughed so much as on the floor of that barrack. We had finished a most painful duty and could throw a pleasantry from one mattress to the next. Ask the man kept alone what sort of night he passed before supposing that there was anything diverting in captivity. (Collected letters · The Times and the dinner Senior records on 31 December 1851, L11533–11537, L11573–11577 · Exercise comparing the public letter and Senior’s report)
+In the account for England the defenders of the law go to prison in the vans used to take convicts to the hulks. At dinner on 31 December, the gayest time I ever spent was in that barrack. The Duc de Broglie and I tore our chicken to pieces with our hands and teeth. I was too lazy to fetch a mattress. All night the jokes flew from bed to bed. They sound flat in the telling. The men in solitary confinement passed quite a different night. (Collected letters · The Times and the dinner Senior records on 31 December 1851, L11533–11537, L11573–11577 · Letter to The Times followed by Senior’s account of Tocqueville at dinner)
 
 ## The silence before thanking a friend
 
@@ -90,11 +90,11 @@ I had counted so much on your American journal that I feel almost personally inj
 
 ## What I can still receive
 
-I am told you burnt a long political letter because somebody assured you I no longer cared for politics. I wish he had consulted me. Because my hand tires after a few lines it scarcely follows that I have lost my ears. And you who have at last bought your estate, how could you announce so interesting a purchase without giving me a description of it? (Collected letters · Lanjuinais, Circourt and Rivet, 7–15 February 1859, L13133, L13145, L13153 · Exercise joining distinct appeals to three friends)
+To Lanjuinais, on the seventh. You have at last bought the estate. But you have omitted to describe it. Pray do so. To Circourt, on the ninth, my thanks for having understood that a man whose hand cannot hold a pen may still have ears. Has any book appeared that I can send for? To Rivet, on the fifteenth. You burnt a long political letter because somebody told you I did not want one! I am inconsolable that you took his advice. (Collected letters · Lanjuinais, Circourt and Rivet, 7–15 February 1859, L13133, L13145, L13153)
 
 ## Who is being asked to come
 
-To Ampère I could give a dozen reasons why he ought to stay in Rome. I knew what it would cost him to leave it and how anxious I should make him here. The very next day I could hardly get beyond asking Beaumont to come. A month later, when I had scarcely the breath to say anything to Ampère, all my excellent reasons deserted me. We would have his bed made at once. (Collected letters · Ampère, 3 March and 9 April, Beaumont, 4 March 1859, L13205, L13213, L13261 · Exercise comparing the three letters)
+On 3 March I entreat Ampère to stay in Rome. I know him too well. He would suffer in leaving it and torment himself once here. On the fourth, to Beaumont, how much it costs me to ask you to come. Come. On 9 April, to Ampère again, my wife writes on a slate, I can hardly whisper. Never could I enjoy your society less. Never did I so much want it. Come, come. Nothing is more selfish than a great friendship, except one passion a man in my condition does not mention. We shall have your bed made at once. (Collected letters · Ampère, 3 March and 9 April, Beaumont, 4 March 1859, L13205, L13213, L13261)
 
 ## The pleasure of breathing freely
 
@@ -118,7 +118,7 @@ The Opposition applauded me to excess. It believed me hardly more than the major
 
 ## An elector hears a better prophet
 
-I told my electors I had known what the promoters of the banquets were doing better than they knew it themselves. They applauded. Had I been obliged to tell them also which of the two consequences I had thought the more probable, I must have owned that I had expected the people to remain quiet. On the last night of the monarchy I went to sleep quite close to the spot where the firing had taken place, without knowing that the monarchy was at an end. (Recollections · I.1–3 and II.4, Valognes, L13672, L13690, L13759, L13991–14001)
+I knew what they were doing and they did not. My electors at Valognes laughed and applauded me for having refused to join the banquets. I need only put beside that triumph the two chances I had pointed out to my friends. If they failed to stir the people they would strengthen the ministry. If they succeeded no one could tell where they would stop. I had thought failure much the likelier. As the banquets continued, to my surprise the chances changed places. I slept through the last night of the monarchy without hearing the firing almost at my door. (Recollections · I.1–3 and II.4, Valognes, L13672, L13690, L13759, L13991–14001)
 
 ## Listen to the peacemaker on his way home
 
@@ -134,7 +134,7 @@ How was it that I, who could hardly recognize the men I met every day, had becom
 
 ## The objection I left at the foot of my page
 
-I wrote that one could not endure to see a few regiments monopolise advancement. Upon reflection, why not? Each man would advance according to what he had done. Might a small body of excellent troops be preferable to a great army of indifferent ones? I leave my objection at the foot of my own page. It weakens my objection on behalf of the other officers. It scarcely reassures me about the ascendency of these men when they return to France. (Travail sur l’Algérie · I and note to p. 21, L290–302, L776 · The marginal question reopens a claim in the text. Its application to the separate political danger is an exercise.)
+Always the same few regiments in action, always the same officers advancing, the mass left at home scarcely moving. Intolerable. At the foot of the page I ask myself, on reflection, why not? Each would advance according to his services. Would not a small excellent force be worth more than a great indifferent one? Another fear occupies me much more. A people fond of war and making none watches these men alone acquiring military renown. God preserve us from ever seeing France governed by an officer of the army of Africa! (Travail sur l’Algérie · I and note to p. 21, L290–302, L776 · The marginal objection to the sentence on promotion and the separate fear in the main text)
 
 ## An advantage shared with my adversary
 
@@ -142,11 +142,11 @@ I readily acknowledge the merit of his book. If never to have seen the country b
 
 ## The error of those who have never been there
 
-I have been rather severe upon those who dream of the fusion of the two populations without having set foot in Africa. One of them had given the public the benefit of his opinion in two letters. I wrote them. I then wanted the two laws so that the peoples might one day become one. On returning I wanted the two laws because I no longer expected them to do so. (Essay on Algeria, Pitts · On fusion, p. 111, against the letters, pp. 5 and 25–26, L753–755, L1165–1195, L2971–2975 · The self-encounter is composed from the letters and essay. He does not explicitly identify his earlier self in the second passage.)
+In 1837 time might yet bring the two populations together. Only the faults of men could prevent it. In 1841 fusion is a chimera entertained by people who have never set foot in Africa. The two societies grow more separate every day. Hence there can and must be two legislative systems. For the Europeans let the starting point be the law of France with a few exceptions. What a difference in practice if one begins by making the exception the rule. (Essay on Algeria, Pitts · On fusion, p. 111, against the letters, pp. 5 and 25–26, L753–755, L1165–1195, L2971–2975 · The 1837 letters and the reversal in October 1841)
 
 ## The foreign country on the next bench
 
-I had had little difficulty in explaining how the language of the drawing room and that of the street would come to be mixed in a democracy. I had explained it at my ease in a chapter of a book. A few years later I had only to turn my head in the French Assembly. My neighbours on the Mountain passed in a breath from a coarse jest to a maxim. I was as much astonished as if I had landed among a people of whom I had never heard. (Recollections · II, the Assembly in May. Compare Democracy II.I.16, Reeve L3179–3183, L14041, L14045 · A reconstruction across two works, prompted by Guellec)
+One consoles oneself for knowing little of foreign countries by believing that at any rate one knows one’s own. One is mistaken. My seat in the Assembly enabled me to hear the Mountain. I might have discovered a new world. This French belonged neither to the ignorant nor to the cultivated. It had the faults of both. What a profusion of coarse words and ambitious phrases! (Recollections · II, the Assembly in May, L14041, L14045)
 
 ## The admission which a remedy has failed to earn
 
@@ -158,7 +158,7 @@ On a point of law I can put the text into your hands. On a habit of opinion you 
 
 ## An inference I carried too far
 
-Listen to the Union when it addresses a private man. It commands. Let a State present itself and it explains, advises, negotiates. From that change of tone I concluded that the Union would yield to a determined resistance, and even that the other States would scarcely attempt to overcome it. I had observed how the government proceeded while all still intended to live together. I was confident of what they would do the day that intention failed. (Democracy in America · I.xviii, force and consent, L2487–2493, L2509–2529 · Retrospective reconstruction of the forecast, excluding the translator's verdict)
+In dealing with a private citizen the Union commands. A State disputes its competence. The State acts, the Union reasons, appeals, temporizes, negotiates. One would take the legislature of the State for the representative of the nation and Congress for that of a State. While the members mean to remain together the Constitution serves admirably. Should they come to a trial of strength with the Union, I confidently predict its defeat. I hardly think the trial will be made. (Democracy in America · I.xviii, force and consent, L2487–2493, L2509–2529)
 
 ## An enjoyment its loss takes with it
 
