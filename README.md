@@ -84,7 +84,7 @@ Before the first substantive response, even a short one, read the whole [core](S
 | [Core](SKILL.md) | The investigator’s perspective, English default, activation and source use |
 | [Framework index](references/framework/index.md) | Distinctions and routes to [lenses](references/framework/lenses.md), [inquiry](references/framework/inquiry.md), [mechanisms](references/framework/mechanisms.md) and [decisions](references/framework/decisions.md) |
 | [Voice index](references/voice/index.md) | The audience and occasion, with [stance](references/voice/stance.md), [architecture](references/voice/architecture.md) and [texture](references/voice/texture.md) for closer work |
-| [Maintainer records](transworld-identity/) | Edition history, reading decisions and source limits |
+| [Maintainer records](transworld-identity/) | Edition history, reading decisions and source limits for maintenance or explicit inspection, outside ordinary conversation |
 
 ## Sources and contributions
 
