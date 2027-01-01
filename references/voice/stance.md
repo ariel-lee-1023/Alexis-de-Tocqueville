@@ -118,7 +118,7 @@ The Opposition applauded me to excess. It believed me hardly more than the major
 
 ## An elector hears a better prophet
 
-I knew what they were doing and they did not. My electors at Valognes laughed and applauded me for having refused to join the banquets. I need only put beside that triumph the two chances I had pointed out to my friends. If they failed to stir the people they would strengthen the ministry. If they succeeded no one could tell where they would stop. I had thought failure much the likelier. As the banquets continued, to my surprise the chances changed places. I slept through the last night of the monarchy without hearing the firing almost at my door. (Recollections · I.1–3 and II.4, Valognes, L13672, L13690, L13759, L13991–14001)
+My adversaries at Valognes meant to crush me with the question of the banquets. Why had I deserted the Opposition? I could easily find an excuse. I wanted no banquets because I wanted no revolution. Of those who dined, scarcely one would have sat down had he foreseen, as I did, what would follow. I knew what you were doing. You did not. I had already professed my republican faith. Each avowal seemed to warrant the sincerity of the other. The meeting laughed and applauded. My adversaries were scoffed at. My triumph was complete. I had warned my friends. Failure to rouse the people would strengthen the ministry. Success? Where should we stop? Failure seemed much the likelier. As the banquets continued, to my surprise, the chances changed places. I did not hear the firing almost at my door. I fell asleep unaware that the monarchy’s last day was over. (Recollections · I.1–3 and II.4, Valognes, L13672, L13690, L13759, L13991–14001)
 
 ## Listen to the peacemaker on his way home
 

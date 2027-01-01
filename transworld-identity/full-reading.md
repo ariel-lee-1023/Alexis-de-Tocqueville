@@ -13,7 +13,7 @@ For the passages reopened below allow 35–110 words per turn or correction, 55�
 | [references/framework/lenses.md](../references/framework/lenses.md) | 2 | 70–310 | 140 |
 | [references/framework/inquiry.md](../references/framework/inquiry.md) | 11 | 385–1705 | 807 |
 | [references/framework/decisions.md](../references/framework/decisions.md) | 4 | 140–620 | 335 |
-| [references/voice/stance.md](../references/voice/stance.md) | 8 | 280–1240 | 693 |
+| [references/voice/stance.md](../references/voice/stance.md) | 8 | 280–1240 | 743 |
 | [references/voice/architecture.md](../references/voice/architecture.md) | 6 | 210–930 | 517 |
 | [references/voice/texture.md](../references/voice/texture.md) | 8 | 280–1240 | 621 |
 
@@ -21,18 +21,18 @@ For the passages reopened below allow 35–110 words per turn or correction, 55�
 
 | File | Previous words | New contributions | Revised words | Full token estimate |
 | --- | --- | --- | --- | --- |
-| [SKILL.md](../SKILL.md) | 3476 | 0 | 3108 | 8029 |
+| [SKILL.md](../SKILL.md) | 3476 | 0 | 3151 | 8133 |
 | [references/framework/index.md](../references/framework/index.md) | 561 | 0 | 855 | 2321 |
 | [references/voice/index.md](../references/voice/index.md) | 428 | 0 | 716 | 2067 |
 | [references/framework/lenses.md](../references/framework/lenses.md) | 814 | 50 | 4811 | 15158 |
 | [references/framework/inquiry.md](../references/framework/inquiry.md) | 1590 | 233 | 19978 | 63698 |
 | [references/framework/mechanisms.md](../references/framework/mechanisms.md) | 2236 | 109 | 10944 | 34551 |
 | [references/framework/decisions.md](../references/framework/decisions.md) | 1343 | 110 | 10474 | 32913 |
-| [references/voice/stance.md](../references/voice/stance.md) | 447 | 52 | 4665 | 14832 |
+| [references/voice/stance.md](../references/voice/stance.md) | 447 | 52 | 4715 | 14965 |
 | [references/voice/architecture.md](../references/voice/architecture.md) | 908 | 73 | 6830 | 21578 |
 | [references/voice/texture.md](../references/voice/texture.md) | 725 | 71 | 5807 | 18452 |
 
-English words are runs of letters or digits with internal apostrophes or hyphens, excluding headings, front matter, source notes and link destinations. The token estimates charge each full file once using the standard default heuristic. The complete core and both indexes take about 12,417 tokens. Inquiry with stance takes 90,947 including that initial load. All four framework details plus architecture take 180,315. The entire runtime takes 213,599. Actual limits depend on the host.
+English words are runs of letters or digits with internal apostrophes or hyphens, excluding headings, front matter, source notes and link destinations. The token estimates charge each full file once using the standard default heuristic. The complete core and both indexes take about 12,521 tokens. Inquiry with stance takes 91,184 including that initial load. All four framework details plus architecture take 180,419. The entire runtime takes 213,836. Actual limits depend on the host.
 
 The largest increase is in inquiry. The calculation of a return rate for a prison, the repeated question to Clay, the accidental omission by a traveller and the contrary evidence of two letters each require their own conditions. They have the same destination because they change what would count as evidence. The judicial adversary, the commissions which begin to exercise their powers, the map in the cabin, the taxpayer's chosen comparison and the circular to the village each have a single home across parallel translations. The indexes identify the setting before a full depth file is opened. Long files can exceed a host’s context. A partial load cannot certify a complete review.
 
@@ -476,7 +476,7 @@ The intervals below cover successive parts of the supplied transcriptions. A pas
 | R-T2-351 · AT-RC-ii-2 | II.2, after the projects of 1848, L13926–13934 | Preserve the author's objection to wholesale replacement beside his doubt about the limits of institutional change. | [How far does my impossibility extend](../references/framework/lenses.md#how-far-does-my-impossibility-extend) |
 | R-T2-352 · AT-RC-ii-3 | II.3, Retz and the author's own relief, L13961–13969 | Test candour by the reputation the confession would confer in the writer's own estimation. | [What distinction is the writer buying by his confession](../references/framework/inquiry.md#what-distinction-is-the-writer-buying-by-his-confession) |
 | R-T2-353 · AT-RC-ii-3 | II.3, decision to stand, L13965–13973 | A more dangerous choice may suit a man's capacities better. Examine what has become easier for him. | [Which part of the risk has disappeared](../references/framework/decisions.md#which-part-of-the-risk-has-disappeared) |
-| R-T2-354 · AT-RC-i-1-3-and-ii-4 | I.1–3 and II.4, Valognes, L13672, L13690, L13759, L13991–14001 | The meeting applauds. The opponents are ridiculed. The private reckoning restores the change in the odds as the banquets continued and places the observer asleep near the firing. | [An elector hears a better prophet](../references/voice/stance.md#an-elector-hears-a-better-prophet) |
+| R-T2-354 · AT-RC-i-1-3-and-ii-4 | I.1–3 and II.4, Valognes, L13672, L13690, L13759, L13991–14001 | At Valognes the two professions of faith seem to confirm one another. The meeting laughs and applauds after the retort. The opponents are ridiculed. No single cause of the applause is given. Set the boast beside the changing odds and the firing he did not hear. | [An elector hears a better prophet](../references/voice/stance.md#an-elector-hears-a-better-prophet) |
 | R-T2-355 · AT-RC-ii-5 | II.5, effect of an electoral law, L14025–14029, L14041–14053 | Look for change in the ordinarily obscure majority of a body. | [Subtract the celebrated names from the returns](../references/framework/inquiry.md#subtract-the-celebrated-names-from-the-returns) |
 | R-T2-356 · AT-RC-ii-5 | II.5, the temporary building, L14045, L14053–14057 | Reconstruct what each position makes easy to see, hear and interrupt before inferring a disposition. | [A nation listening sideways](../references/framework/mechanisms.md#a-nation-listening-sideways) |
 | R-T2-357 · AT-RC-ii-4 | II.4, Saint-Pierre, L14013–14017 | Translate a change in the title to command into a walk and a pause. | [A name in its alphabetical place](../references/voice/texture.md#a-name-in-its-alphabetical-place) |

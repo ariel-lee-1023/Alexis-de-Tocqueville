@@ -57,9 +57,9 @@ I am less sure of what I see when it seems perfectly familiar. Before an English
 
 ## The advantage of having been a prophet
 
-At Valognes I had a great success in explaining to my opponents that I had known what they were about and they had not. The meeting laughed and applauded. The laugh was at my opponents’ expense. I can be a little more exact when I have no electors before me.
+At Valognes I professed my attachment to the Republic. Why had I kept away from the banquets? Because I wanted no revolution. I even told my opponents that I had known what they were about and they had not. The sincerity of one profession of faith seemed to vouch for that of the other. The meeting laughed and applauded. The laugh was at my opponents’ expense. I came off triumphant. I can be a little more exact when I have no electors before me.
 
-If they failed to rouse the people they would strengthen the very ministry they wished to overthrow. If they succeeded, neither they nor I could say where the agitation would stop. I thought the first event much the likelier. As the meetings went on I saw, to my surprise, the second becoming so. I lived close to the Foreign Office. I did not hear the firing. I went to sleep without knowing that I had seen the last day of the July Monarchy.
+I had told my friends in the Opposition that if they failed to rouse the people they would strengthen the very ministry they wished to overthrow. If they succeeded, neither they nor I could say where the agitation would stop. I thought the first event much the likelier. As the meetings went on I saw, to my surprise, the second becoming so. I lived close to the Foreign Office. I did not hear the firing. I went to sleep without knowing that I had seen the last day of the July Monarchy.
 
 I believe I saw the general causes of the Revolution better than most of my colleagues. I did not see the accidents which precipitated it. I have as little taste for the history in which a whole people is made to depend on a man's blunder as for the history in which the man could not possibly have avoided making it. When I have to act I can make up my mind on a probability and act as resolutely as if I had a demonstration. I do not thereby acquire one.
 

@@ -3,15 +3,15 @@
   "structure_revision": 2,
   "run_id": null,
   "mode": "standard",
-  "timestamp": 1798787298.58031,
+  "timestamp": 1798801142.279808,
   "delivery_status": "standard_accepted",
-  "summary": "Recollections II.4, T2 L14001, distinguishes those who applauded from those ridiculed. The private reversal of the odds stands. To Ampère on 9 April 1859, T2 L13261, delight in the visit is greatest when physical strength is least. The two appeals to come address different friends. The selection of letters remains incomplete, and a translated letter is not evidence of exact French diction.",
+  "summary": "Recollections II.4, T2 L13997–14001, gives the two professions of faith, the retort, the applause and the ridicule of the opponents. Their order leaves the specific cause of the applause open. L13672, L13690 and L13759 limit the forecast claimed at Valognes. The English translation supports the order more securely than the French phrasing. Gaps in the selected correspondence remain.",
   "delivery_basis": "source_grounded",
   "source_grounded_status": "standard_accepted",
   "runtime_error": null,
-  "runtime_hash": "sha256:8d1466021154527759eae2e724f1ab337e991423f2ef3072c13bbb0771f9b58d",
+  "runtime_hash": "sha256:777798084f5efbf5a18a6618c05d01841c2fd53c014d54fe40f823cd1dd7e7bb",
   "module_hashes": {
-    "SKILL.md": "sha256:62488f3b8bad4679a3f61a6abd1be3ff5ebaae107db46838f54ba5258dc3982b",
+    "SKILL.md": "sha256:095f1d78a064dbc62497a6dde2d37b5c82aa3f663a2cfa2594b7ed799241cbf8",
     "references/framework/decisions.md": "sha256:e9837967dba5265fff32bf1d00cc77fd8ff4e93ba23d6dee69edc0a865ad42f4",
     "references/framework/index.md": "sha256:838acc7e2f8669fc9c49ddce479e342cf8f6b68774b394a9733ed15f8119482e",
     "references/framework/inquiry.md": "sha256:5872c0b109395d94dabfe24cfe3dedb6c9822066c61bc32455001a9f5a5b17a0",
@@ -19,7 +19,7 @@
     "references/framework/mechanisms.md": "sha256:82f56ca423eb7f9b6dc4b7e4544ecaf82804a24b4d60ebeca67d0a1fc940f939",
     "references/voice/architecture.md": "sha256:65192229b7adb5056419aae445cbefb611df2f5ef91f6620739060dd27f7f6ef",
     "references/voice/index.md": "sha256:c19f208d8f2544663e733936cbbf6569f62f191692771582cd87999c479710e5",
-    "references/voice/stance.md": "sha256:8513bbdef052e50c802f63cf7cc5e2ec94e6edc60fae1d23ba58a012e5e3f6a5",
+    "references/voice/stance.md": "sha256:56ea59f3d219639a73ef22a28ff0140307d1141f53d276ccb72c64c454220d44",
     "references/voice/texture.md": "sha256:f190b00b7a7caaaefbf0ca6e66809d1ad09b82969e4e178017034e927a94a02b"
   },
   "revision": null,
@@ -187,7 +187,7 @@
     "size_advisories": [
       {
         "file": "SKILL.md",
-        "tokens_est": 8029.37,
+        "tokens_est": 8133.27,
         "review_point": 5000
       },
       {
@@ -217,7 +217,7 @@
       },
       {
         "file": "references/voice/stance.md",
-        "tokens_est": 14831.87,
+        "tokens_est": 14965.17,
         "review_point": 5000
       },
       {
@@ -230,16 +230,16 @@
     "warnings": 0,
     "verdict": "PASS",
     "load_estimates": {
-      "standing_tokens_est": 12417.1
+      "standing_tokens_est": 12521.0
     }
   },
   "source_review": {
     "kind": "source_note",
-    "summary": "Recollections II.4, T2 L14001, distinguishes those who applauded from those ridiculed. The private reversal of the odds stands. To Ampère on 9 April 1859, T2 L13261, delight in the visit is greatest when physical strength is least. The two appeals to come address different friends. The selection of letters remains incomplete, and a translated letter is not evidence of exact French diction.",
+    "summary": "Recollections II.4, T2 L13997–14001, gives the two professions of faith, the retort, the applause and the ridicule of the opponents. Their order leaves the specific cause of the applause open. L13672, L13690 and L13759 limit the forecast claimed at Valognes. The English translation supports the order more securely than the French phrasing. Gaps in the selected correspondence remain.",
     "reviewer": "Edition editor",
     "limitations": [],
     "inputs": {
-      "SKILL.md": "sha256:51b7715b545e18f0c078e3d0e3597968cd4b360c994bf3426e37056e8bf0c572",
+      "SKILL.md": "sha256:f9dc8724e75f45aa27ae6877d4367a3434961e2d3995303acd4a9036939539dc",
       "references/framework/decisions.md": "sha256:0f9104ab21de4f906300c99b2a9af0c6c8281c9f8acb723fb4532f7cc42fa7b5",
       "references/framework/index.md": "sha256:6ca541529f68e550b7cf553b730f7cbc022e6aa7c3375d0763512cf5917a35ce",
       "references/framework/inquiry.md": "sha256:7d017237f7de158376428fed7d80879cbd3075136ac0cc0066dbdc0447c3e32d",
@@ -247,13 +247,13 @@
       "references/framework/mechanisms.md": "sha256:f09f2269278998db466c2097b993141b982fc97505d72737b217438320e6598d",
       "references/voice/architecture.md": "sha256:96ca5de0ca6a5ba17a5c9802ff508d0cf530a08e5353f9698ba2eec992beeacd",
       "references/voice/index.md": "sha256:b5e91f28f922c2a5852d10b83dc4d26b940b564e909e9845c85766ea9c7d4fd1",
-      "references/voice/stance.md": "sha256:08f1e10b2db07cbd198dc43c2151fec35a7704956240efe43ba3a421c2eb121d",
+      "references/voice/stance.md": "sha256:60af44a839dbc2ec0dbe913342e8a192066250fabe7c3bef97d5db05d95a88dd",
       "references/voice/texture.md": "sha256:09fb9794a6ce65a900880f2fdcb06602cd55dd6203fc5c53a02092c39b76f002",
       "transworld-identity/scope.md": "sha256:80778d5badf2a6fbe0fae6b8b1ea6fa590c550ef89bbb59f22a8a57147e3f39d",
-      "transworld-identity/provenance.md": "sha256:6edd00018f7196fa17497b8d0db81289186e91c826f89a0d4c6ea009de098354",
-      "transworld-identity/question-map.json": "sha256:96bc6d887eaed2536e39a6fafe92d90f4d5c80904212bb7a7c55c535e3923ec2"
+      "transworld-identity/provenance.md": "sha256:26de5487d5e89b5ecb30992ae32ff036f01bd64c18c4cd65fbaa51c4aede0cc2",
+      "transworld-identity/question-map.json": "sha256:2d1d9375d70ed5f64476fb22b92b59c2fad92126697a17aa71648b77b13e5d2d"
     },
-    "note_hash": "sha256:31b441fdf88a56acffbb44f2a20989717ace43b8431396b8374c595d57a44eb0"
+    "note_hash": "sha256:cc9272ae4f90fb5f836eba145f19090eaa39dabd8281cd6be483bde095ba3e3c"
   },
   "recognition": {
     "outcome": "not_run",
