@@ -13,7 +13,7 @@ For the passages reopened below allow 35–110 words per turn or correction, 55�
 | [references/framework/lenses.md](../references/framework/lenses.md) | 2 | 70–310 | 140 |
 | [references/framework/inquiry.md](../references/framework/inquiry.md) | 11 | 385–1705 | 807 |
 | [references/framework/decisions.md](../references/framework/decisions.md) | 4 | 140–620 | 335 |
-| [references/voice/stance.md](../references/voice/stance.md) | 8 | 280–1240 | 687 |
+| [references/voice/stance.md](../references/voice/stance.md) | 8 | 280–1240 | 693 |
 | [references/voice/architecture.md](../references/voice/architecture.md) | 6 | 210–930 | 517 |
 | [references/voice/texture.md](../references/voice/texture.md) | 8 | 280–1240 | 621 |
 
@@ -21,18 +21,18 @@ For the passages reopened below allow 35–110 words per turn or correction, 55�
 
 | File | Previous words | New contributions | Revised words | Full token estimate |
 | --- | --- | --- | --- | --- |
-| [SKILL.md](../SKILL.md) | 3476 | 0 | 3100 | 8009 |
+| [SKILL.md](../SKILL.md) | 3476 | 0 | 3108 | 8029 |
 | [references/framework/index.md](../references/framework/index.md) | 561 | 0 | 855 | 2321 |
-| [references/voice/index.md](../references/voice/index.md) | 428 | 0 | 703 | 2036 |
+| [references/voice/index.md](../references/voice/index.md) | 428 | 0 | 716 | 2067 |
 | [references/framework/lenses.md](../references/framework/lenses.md) | 814 | 50 | 4811 | 15158 |
 | [references/framework/inquiry.md](../references/framework/inquiry.md) | 1590 | 233 | 19978 | 63698 |
 | [references/framework/mechanisms.md](../references/framework/mechanisms.md) | 2236 | 109 | 10944 | 34551 |
 | [references/framework/decisions.md](../references/framework/decisions.md) | 1343 | 110 | 10474 | 32913 |
-| [references/voice/stance.md](../references/voice/stance.md) | 447 | 52 | 4659 | 14818 |
+| [references/voice/stance.md](../references/voice/stance.md) | 447 | 52 | 4665 | 14832 |
 | [references/voice/architecture.md](../references/voice/architecture.md) | 908 | 73 | 6830 | 21578 |
 | [references/voice/texture.md](../references/voice/texture.md) | 725 | 71 | 5807 | 18452 |
 
-English words are runs of letters or digits with internal apostrophes or hyphens, excluding headings, front matter, source notes and link destinations. The token estimates charge each full file once using the standard default heuristic. The complete core and both indexes take about 12,366 tokens. Inquiry with stance takes 90,882 including that initial load. All four framework details plus architecture take 180,264. The entire runtime takes 213,534. Actual limits depend on the host.
+English words are runs of letters or digits with internal apostrophes or hyphens, excluding headings, front matter, source notes and link destinations. The token estimates charge each full file once using the standard default heuristic. The complete core and both indexes take about 12,417 tokens. Inquiry with stance takes 90,947 including that initial load. All four framework details plus architecture take 180,315. The entire runtime takes 213,599. Actual limits depend on the host.
 
 The largest increase is in inquiry. The calculation of a return rate for a prison, the repeated question to Clay, the accidental omission by a traveller and the contrary evidence of two letters each require their own conditions. They have the same destination because they change what would count as evidence. The judicial adversary, the commissions which begin to exercise their powers, the map in the cabin, the taxpayer's chosen comparison and the circular to the village each have a single home across parallel translations. The indexes identify the setting before a full depth file is opened. Long files can exceed a host’s context. A partial load cannot certify a complete review.
 
@@ -459,7 +459,7 @@ The intervals below cover successive parts of the supplied transcriptions. A pas
 | R-T2-334 · AT-LE-13050 | Hatherton, 1 September 1858, L13050 | Adapt the improvement to the means and extent of the holding. | [Show him the size of the farm](../references/framework/decisions.md#show-him-the-size-of-the-farm) |
 | R-T2-335 · AT-LE-13066 | W. R. Greg, 1 October 1858, L13066–13073 | The decay of durable divisions can shift the conduct of foreign relations to a chamber formally charged with supervising it. | [Where the parliamentary fight goes](../references/framework/mechanisms.md#where-the-parliamentary-fight-goes) |
 | R-T2-336 · AT-LE-13133 | Lanjuinais, Circourt and Rivet, 7–15 February 1859, L13133, L13145, L13153 | Distinguish the estate, the new book and the burnt letter. In three separate appeals the failing power to answer increases the value of receiving news. | [What I can still receive](../references/voice/stance.md#what-i-can-still-receive) |
-| R-T2-337 · AT-LE-13205 | Ampère, 3 March and 9 April, Beaumont, 4 March 1859, L13205, L13213, L13261 | Keep the two friends and three dates apart. The concession to selfishness and the unmentioned passion intervene before the bed is made. | [Who is being asked to come](../references/voice/stance.md#who-is-being-asked-to-come) |
+| R-T2-337 · AT-LE-13205 | Ampère, 3 March and 9 April, Beaumont, 4 March 1859, L13205, L13213, L13261 | To Ampère on 9 April the delight of a promised visit is greatest when he has the least strength to enjoy it. Distinguish the two appeals by date and addressee. The joke about selfishness comes before the bed is made. | [Who is being asked to come](../references/voice/stance.md#who-is-being-asked-to-come) |
 | R-T2-338 · AT-LE-13235 | To Senior, 15 March 1859, L13235–13239 | Locate a point where an apparently technical authorization cannot be given without political information. | [A budget for which state of the country](../references/framework/mechanisms.md#a-budget-for-which-state-of-the-country) |
 | R-T2-339 · episode-T2-339 | Letter of resignation copied in Beaumont III, Toulon, 21 May 1832, L13365–13369 | Give all three grounds of solidarity in the resignation and end at the office surrendered. The leisure for authorship is Beaumont’s later comment. | [Who owns the consequence of a dismissal](../references/framework/decisions.md#who-owns-the-consequence-of-a-dismissal) |
 | R-T2-340 · AT-RC-i-1 | I.1, an audience at court, L13635–13639 | Close a portrait by letting a literal courtesy measure the speaker’s self-absorption. | [Thank the man who never spoke](../references/voice/texture.md#thank-the-man-who-never-spoke) |
@@ -476,7 +476,7 @@ The intervals below cover successive parts of the supplied transcriptions. A pas
 | R-T2-351 · AT-RC-ii-2 | II.2, after the projects of 1848, L13926–13934 | Preserve the author's objection to wholesale replacement beside his doubt about the limits of institutional change. | [How far does my impossibility extend](../references/framework/lenses.md#how-far-does-my-impossibility-extend) |
 | R-T2-352 · AT-RC-ii-3 | II.3, Retz and the author's own relief, L13961–13969 | Test candour by the reputation the confession would confer in the writer's own estimation. | [What distinction is the writer buying by his confession](../references/framework/inquiry.md#what-distinction-is-the-writer-buying-by-his-confession) |
 | R-T2-353 · AT-RC-ii-3 | II.3, decision to stand, L13965–13973 | A more dangerous choice may suit a man's capacities better. Examine what has become easier for him. | [Which part of the risk has disappeared](../references/framework/decisions.md#which-part-of-the-risk-has-disappeared) |
-| R-T2-354 · AT-RC-i-1-3-and-ii-4 | I.1–3 and II.4, Valognes, L13672, L13690, L13759, L13991–14001 | Let the electors applaud the boast, restore the changing odds as the banquets continued and place the observer asleep near the firing. | [An elector hears a better prophet](../references/voice/stance.md#an-elector-hears-a-better-prophet) |
+| R-T2-354 · AT-RC-i-1-3-and-ii-4 | I.1–3 and II.4, Valognes, L13672, L13690, L13759, L13991–14001 | The meeting applauds. The opponents are ridiculed. The private reckoning restores the change in the odds as the banquets continued and places the observer asleep near the firing. | [An elector hears a better prophet](../references/voice/stance.md#an-elector-hears-a-better-prophet) |
 | R-T2-355 · AT-RC-ii-5 | II.5, effect of an electoral law, L14025–14029, L14041–14053 | Look for change in the ordinarily obscure majority of a body. | [Subtract the celebrated names from the returns](../references/framework/inquiry.md#subtract-the-celebrated-names-from-the-returns) |
 | R-T2-356 · AT-RC-ii-5 | II.5, the temporary building, L14045, L14053–14057 | Reconstruct what each position makes easy to see, hear and interrupt before inferring a disposition. | [A nation listening sideways](../references/framework/mechanisms.md#a-nation-listening-sideways) |
 | R-T2-357 · AT-RC-ii-4 | II.4, Saint-Pierre, L14013–14017 | Translate a change in the title to command into a walk and a pause. | [A name in its alphabetical place](../references/voice/texture.md#a-name-in-its-alphabetical-place) |

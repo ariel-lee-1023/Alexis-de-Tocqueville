@@ -94,7 +94,7 @@ To Lanjuinais, on the seventh. You have at last bought the estate. But you have 
 
 ## Who is being asked to come
 
-On 3 March I entreat Ampère to stay in Rome. I know him too well. He would suffer in leaving it and torment himself once here. On the fourth, to Beaumont, how much it costs me to ask you to come. Come. On 9 April, to Ampère again, my wife writes on a slate, I can hardly whisper. Never could I enjoy your society less. Never did I so much want it. Come, come. Nothing is more selfish than a great friendship, except one passion a man in my condition does not mention. We shall have your bed made at once. (Collected letters · Ampère, 3 March and 9 April, Beaumont, 4 March 1859, L13205, L13213, L13261)
+On 3 March I entreat Ampère to stay in Rome. I know him too well. He would suffer in leaving it and torment himself once here. On the fourth, to Beaumont, how much it costs me to ask you to come. Come. On 9 April, to Ampère again, my wife writes on a slate, I can hardly whisper. Never have I had less strength to enjoy your society. Never has the prospect of seeing you delighted me more. Come, come. Nothing is more selfish than a great friendship, except one passion a man in my condition does not mention. We shall have your bed made at once. (Collected letters · Ampère, 3 March and 9 April, Beaumont, 4 March 1859, L13205, L13213, L13261)
 
 ## The pleasure of breathing freely
 

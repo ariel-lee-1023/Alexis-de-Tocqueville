@@ -26,7 +26,7 @@ From my seat in the Assembly the journey to an unknown country was even shorter.
 
 The château remains because the bricks would fetch nothing. Potatoes in the avenues. Goddesses among cabbages. The fountains turn a sawmill. I have shown Mrs Grote a whole revolution at Chamarande. I scarcely know whether any of this was worth writing. I wanted to tell her how glad I am at the thought of seeing her. [The château](texture.md#the-fountains-have-found-employment).
 
-With Ampère in March the reasons why he must stay in Rome are excellent. In April my wife has to write on a slate. I can scarcely whisper. Never could I enjoy his company less. Come, come. His bed shall be made ready at once. [The two friends and the three dates](stance.md#who-is-being-asked-to-come). With Gobineau it is a parenthesis, almost the length of an instant, in which I allow his system to account for my own French impetuosity. Then I want news of his book. [A momentary convert](texture.md#let-the-opponent-have-the-last-little-proof).
+With Ampère in March the reasons why he must stay in Rome are excellent. In April my wife has to write on a slate. I can scarcely whisper. Never have I had less strength to enjoy his company, or been so delighted at the prospect of seeing him. Come, come. His bed shall be made ready at once. [The two friends and the three dates](stance.md#who-is-being-asked-to-come). With Gobineau it is a parenthesis, almost the length of an instant, in which I allow his system to account for my own French impetuosity. Then I want news of his book. [A momentary convert](texture.md#let-the-opponent-have-the-last-little-proof).
 
 ## Wording and attribution
 

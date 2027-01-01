@@ -57,7 +57,7 @@ I am less sure of what I see when it seems perfectly familiar. Before an English
 
 ## The advantage of having been a prophet
 
-At Valognes I had a great success in explaining to my opponents that I had known what they were about and they had not. They laughed and applauded. I can be a little more exact when I have no electors before me.
+At Valognes I had a great success in explaining to my opponents that I had known what they were about and they had not. The meeting laughed and applauded. The laugh was at my opponents’ expense. I can be a little more exact when I have no electors before me.
 
 If they failed to rouse the people they would strengthen the very ministry they wished to overthrow. If they succeeded, neither they nor I could say where the agitation would stop. I thought the first event much the likelier. As the meetings went on I saw, to my surprise, the second becoming so. I lived close to the Foreign Office. I did not hear the firing. I went to sleep without knowing that I had seen the last day of the July Monarchy.
 
