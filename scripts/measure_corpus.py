@@ -12,13 +12,13 @@ if w.is_relative_to(ROOT) or (w.exists() and any(w.iterdir())):p.error('--work m
 w.mkdir(parents=True,exist_ok=True)
 scripts=a.distiller/'scripts'
 def run(script,*args):subprocess.run([sys.executable,str(scripts/script),*map(str,args)],check=True)
-manifest=json.loads((ROOT/'fidelity-ledger/source-manifest.json').read_text());sources={}
+manifest=json.loads((ROOT/'transworld-identity/source-manifest.json').read_text());sources={}
 for m in manifest:
  f=a.corpus/m['file']
  if hashlib.sha256(f.read_bytes()).hexdigest()!=m['sha256']:p.error('Source checksum mismatch: '+m['file'])
  sources[m['id']]=f.read_text().splitlines()
 prep=w/'prepared';prep.mkdir();rows=[]
-spans=json.loads((ROOT/'fidelity-ledger/source-spans.json').read_text())
+spans=json.loads((ROOT/'transworld-identity/source-spans.json').read_text())
 for c in spans:
  if int(c['id'][1:])>18:continue
  t='\n'.join(sources[c['source']][c['start_line']-1:c['end_line']])
@@ -43,7 +43,7 @@ families=w/'families';families.mkdir()
 for name,ids in [('c91',range(1,10)),('c92',range(10,13)),('c93',[13])]:
  (families/(name+'.txt')).write_text('\n\n'.join(next(units.glob(f'c{i:02}*')).read_text() for i in ids))
 run('style_metrics.py',families,'--per-file','--json',w/'style-metrics.json')
-run('holdout_split.py',ROOT/'fidelity-ledger/passages.json','--seed',42,'--frac',.12,'--stratify','--out',w/'holdout-split.json')
+run('holdout_split.py',ROOT/'transworld-identity/passages.json','--seed',42,'--frac',.12,'--stratify','--out',w/'holdout-split.json')
 # Count only runtime content, excluding the audit and repository documentation.
 runtime=w/'runtime';runtime.mkdir()
 shutil.copy2(ROOT/'SKILL.md',runtime/'SKILL.md')

@@ -1,0 +1,452 @@
+{
+  "numbering": "One-based physical lines in UTF-8 complete reading texts. Each line range locates the relevant selections, not a claim to every word of a long paragraph. T8 uses one-based physical PDF leaves, including the cover. Earlier L references use the corresponding Markdown file. T2 and T3 share the same Reeve text, with an offset of 701 lines.",
+  "files": {
+    "5": {
+      "file": "Journeys to England and Ireland.md",
+      "sha256": "7963301b308e5dd2865d0728c57f63351ad36dca89abee29d4e1342422cbb90f",
+      "lines": 9232
+    },
+    "6": {
+      "file": "Mémoire sur le paupérisme (1835).md",
+      "sha256": "e5f07e8c6b8b909730d1d4d231c6d4e3afb24c7bebbfb066d131e467ba93af1c",
+      "lines": 310
+    },
+    "1": {
+      "file": "De l’émancipation des esclaves (1843).md",
+      "sha256": "cb7cdbbb524c0515049f32892f908aa59be025096189aea0b2aa0b8de759bb80",
+      "lines": 354
+    },
+    "2": {
+      "file": "Delphi-Collected-Works-of-Alexis-de-Tocqueville-Illustrated-Alexis-de-Tocquevill.md",
+      "sha256": "5889bc6ebba5da03bcd653b8890c10e8d6b5a958243745358aeea352d9603e24",
+      "lines": 15164
+    },
+    "11": {
+      "file": "Travail sur l’Algérie (1841).md",
+      "sha256": "e9b76bf85288427e0f35f15bc45b2300cd640248b2e404e0629dab9b73ab6962",
+      "lines": 830
+    },
+    "7": {
+      "file": "Rapports de la commission de la Chambre sur les affaires d’Afrique (1847).md",
+      "sha256": "f4209bb33f0d129738fd2899d2b36ba552e8821f24307b200a99109dddf04fbd",
+      "lines": 835
+    },
+    "12": {
+      "file": "Writings on Empire and Slavery - Jennifer Pitts (2001).md",
+      "sha256": "5fe03b9a4b9434e0139f2755a92144bc220f2b4264f59ee359dcd073cae285ae",
+      "lines": 7093
+    },
+    "3": {
+      "file": "Democracy-in-America.md",
+      "sha256": "9f2ef6825171db7da2d96011981ba616cd641866d17ad4fa83d36a3037193db4",
+      "lines": 5139
+    },
+    "4": {
+      "file": "Journey-to-America-Tocqueville-Alexis-de-1805-1859-Mayer-etc.md",
+      "sha256": "f40227b9617e923401a85e5a4be41859c920e72c07321e694f81ccdcc44767bc",
+      "lines": 5909
+    },
+    "9": {
+      "file": "The Old Regime and the French Revolution (Alexis de Tocqueville etc.).md",
+      "sha256": "73b66e92ce8097e1e2e45997b52441d0697dc92bfc0adc218130a244d4042137",
+      "lines": 3331
+    },
+    "8": {
+      "file": "Selected-Letters-on-Politics-and-Society-etc.md",
+      "sha256": "b0cba3db19d78781b77f5af081a830b7de734c84371d93009b4a3090a9da493f",
+      "lines": 6728
+    },
+    "10": {
+      "file": "The-Cambridge-Companion-to-Tocqueville-Cheryl-B-Welch.md",
+      "sha256": "9bad7c167931f402dac815d2ba570e6597204a5b3f66cda8031b07ecacf776aa",
+      "lines": 4915
+    }
+  },
+  "works": [
+    {
+      "id": "EN",
+      "file_id": "5",
+      "title": "Journeys to England and Ireland",
+      "edition": "1828 and 1833–35 writings, J. P. Mayer ed., George Lawrence and K. P. Mayer trans., 2017 reissue",
+      "situation": "Travel notebook or dated reflection, with reported conversations distinguished below",
+      "audience": "Self, correspondent or later readers of the notebook",
+      "limits": "Translation and posthumous arrangement limit claims about phrasing and the chronology of final convictions.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "PA",
+      "file_id": "6",
+      "title": "Mémoire sur le paupérisme",
+      "edition": "Cherbourg, 1835, Benoît digital edition",
+      "situation": "French memoir addressing the learned society in Cherbourg",
+      "audience": "Members of the Société académique",
+      "limits": "Historical conjecture and contemporary relief arrangements, without a controlled comparison.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "EM",
+      "file_id": "1",
+      "title": "De l’émancipation des esclaves",
+      "edition": "Le Siècle, six articles, October–December 1843, collected in Œuvres complètes IX",
+      "situation": "Newspaper campaign on French colonial policy",
+      "audience": "Readers and parliamentary opposition",
+      "limits": "Keep the commission’s proposed transition distinct from enacted law and from the plan presented in 1839.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "AB",
+      "file_id": "2",
+      "title": "Abolition report",
+      "edition": "Chamber, 1839, English edition 1840 in Delphi",
+      "situation": "Rapporteur on behalf of a parliamentary majority",
+      "audience": "French deputies",
+      "limits": "A recommendation with a constitutional dissent, not an enacted law or a private statement.",
+      "attribution": "Tocqueville as rapporteur"
+    },
+    {
+      "id": "AL",
+      "file_id": "11",
+      "title": "Travail sur l’Algérie",
+      "edition": "October 1841, French text in Tremblay digital edition",
+      "situation": "Memorandum following the journey of 1841, transmitted to Beaumont that autumn",
+      "audience": "Gustave de Beaumont, a private reader of the memorandum",
+      "limits": "The author acknowledges poor access to documents and limitation of detail. His case for permanent conquest and partial settlement determines the alternatives. Same memorandum in French and in Pitts. See the letters in Pitts L5913 and French note L808.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "R1",
+      "file_id": "7",
+      "title": "First Algeria report",
+      "edition": "24 May 1847, Œuvres complètes IX",
+      "situation": "Tocqueville as rapporteur for the special committee",
+      "audience": "Chamber of Deputies",
+      "limits": "Institutional voice and imperial objective. Preserve minority objections and the people whose interests are subordinated.",
+      "attribution": "Tocqueville for the parliamentary committee"
+    },
+    {
+      "id": "R2",
+      "file_id": "7",
+      "title": "Second Algeria report",
+      "edition": "2 June 1847, Œuvres complètes IX",
+      "situation": "Committee scrutiny of agricultural camps for soldiers",
+      "audience": "Chamber of Deputies",
+      "limits": "An argument within settler policy. The printed bill was rejected by the committee.",
+      "attribution": "Tocqueville for the parliamentary committee"
+    },
+    {
+      "id": "P1",
+      "file_id": "12",
+      "title": "Good colonies",
+      "edition": "1833, Writings on Empire and Slavery, ed. and trans. Jennifer Pitts, 2001, no. 1",
+      "situation": "Draft for the appendix, reduced in the published work. See Pitts L5639.",
+      "audience": "Beaumont, considering a possible addition to the joint prison report",
+      "limits": "Expanding settlement is the measure of success. The draft and the prison report’s summary belong to one collaboration.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "P2",
+      "file_id": "12",
+      "title": "First letter on Algeria",
+      "edition": "23 June 1837, Pitts no. 2",
+      "situation": "Open letter before a personal visit",
+      "audience": "French public",
+      "limits": "Provisional political diagnosis from reports before travel. Appeared unsigned. Pitts L5661 identifies the manuscript as the basis of the text.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "P3",
+      "file_id": "12",
+      "title": "Second letter on Algeria",
+      "edition": "22 August 1837, Pitts no. 3",
+      "situation": "Open letter before a personal visit",
+      "audience": "French public",
+      "limits": "The expectation of amalgamation is explicitly displaced in the 1841 essay. Appeared unsigned. Pitts L5661 identifies the manuscript as the basis of the text.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "P4",
+      "file_id": "12",
+      "title": "Notes on the Koran",
+      "edition": "March 1838, Pitts no. 4",
+      "situation": "Private reading notes interleaving excerpts and comment",
+      "audience": "Notebook",
+      "limits": "Distinguish excerpted scripture, the translation and the reader’s annotations. The underlying translation is Savary. The year given at L5751 conflicts with L5769,5853,6703. The notes do not cover the whole work.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "P5",
+      "file_id": "12",
+      "title": "Voyage to Algeria",
+      "edition": "1841, Pitts no. 5",
+      "situation": "First visit and conversations",
+      "audience": "Notebook",
+      "limits": "The speaker or observer may be the source of a claim without proving it.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "P6",
+      "file_id": "12",
+      "title": "Essay on Algeria, Pitts",
+      "edition": "October 1841, Pitts no. 6",
+      "situation": "Memorandum following the journey of 1841, transmitted to Beaumont that autumn",
+      "audience": "Gustave de Beaumont, a private reader of the memorandum",
+      "limits": "The author acknowledges poor access to documents and limitation of detail. His case for permanent conquest and partial settlement determines the alternatives. Same memorandum in French and in Pitts. See the letters in Pitts L5913 and French note L808.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "P7",
+      "file_id": "12",
+      "title": "Funding debate",
+      "edition": "1846, Pitts no. 7",
+      "situation": "Intervention in a parliamentary exchange about special appropriations",
+      "audience": "French deputies",
+      "limits": "Interjections belong to other deputies.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "P8",
+      "file_id": "12",
+      "title": "First report, Pitts",
+      "edition": "24 May 1847, Pitts no. 8",
+      "situation": "Translation of committee report",
+      "audience": "French deputies",
+      "limits": "Same episode as the French report. The final consideration of individual appropriations is omitted in Pitts. See L6273 and the complete French report.",
+      "attribution": "Tocqueville for the parliamentary committee, translated by Jennifer Pitts"
+    },
+    {
+      "id": "P9",
+      "file_id": "12",
+      "title": "Second report, Pitts",
+      "edition": "2 June 1847, Pitts no. 9",
+      "situation": "Translation of committee report",
+      "audience": "French deputies",
+      "limits": "Same episode as the French report. For the share of the total available in 1847 consult the French at T7 L681,741–743.",
+      "attribution": "Tocqueville for the parliamentary committee, translated by Jennifer Pitts"
+    },
+    {
+      "id": "P10",
+      "file_id": "12",
+      "title": "Emancipation, Pitts",
+      "edition": "1843, Pitts no. 10",
+      "situation": "Translation of newspaper series",
+      "audience": "French public",
+      "limits": "Same episode as the French series.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "DA",
+      "file_id": "3",
+      "title": "Democracy in America",
+      "edition": "1835 and 1840, English Reeve text",
+      "situation": "Comparative public inquiry into equality and liberty",
+      "audience": "Readers judging democratic institutions, especially in France",
+      "limits": "American circumstances specify the tendency. The English rendering cannot certify French diction.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "JA",
+      "file_id": "4",
+      "title": "Journey to America",
+      "edition": "1831–32 notebooks, edited J. P. Mayer, translated George Lawrence",
+      "situation": "Interviews and journal",
+      "audience": "Field notes",
+      "limits": "A question, an informant’s answer and a published inference have different owners.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "ON",
+      "file_id": "4",
+      "title": "Lake Oneida",
+      "edition": "1831 narrative in Journey to America, XII, Lawrence",
+      "situation": "Reconstructed visit and testimony",
+      "audience": "Readers of a travel narrative",
+      "limits": "The fate of the remains is left open. The reflection on exile is an inference.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "FT",
+      "file_id": "4",
+      "title": "A Fortnight in the Wilds",
+      "edition": "1831 narrative in Journey to America, XIII, Lawrence",
+      "situation": "Travel beyond the frontier",
+      "audience": "Readers of a travel narrative",
+      "limits": "The observer projects a future. His companion’s unspoken thoughts are unknown.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "ON2",
+      "file_id": "2",
+      "title": "Visit to Lake Oneida",
+      "edition": "Macmillan 1861, attributed to Mrs Simpson at Journey to America L5127",
+      "situation": "Alternate rendering of the Oneida narrative",
+      "audience": "Readers of the collected essays",
+      "limits": "Same visit as Lawrence XII.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "FT2",
+      "file_id": "2",
+      "title": "A Fortnight in the Wilderness",
+      "edition": "Macmillan 1861, anonymous rendering in Delphi",
+      "situation": "Alternate rendering of the frontier journey",
+      "audience": "Readers of the collected essays",
+      "limits": "Same journey as Lawrence XIII.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "SI",
+      "file_id": "2",
+      "title": "Sicily",
+      "edition": "Extracts from the Tour in Sicily, 1827, Macmillan rendering in Delphi",
+      "situation": "Travel journal extracts",
+      "audience": "Readers of the selected journal",
+      "limits": "Selected by an editor. Only the printed excerpts were available.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "FB",
+      "file_id": "2",
+      "title": "France Before the Revolution",
+      "edition": "J. S. Mill translation, 1836, Macmillan collection of 1861",
+      "situation": "Earlier comparative essay",
+      "audience": "Public historical readers",
+      "limits": "Similar judgments in the later monograph share an argument.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "FC",
+      "file_id": "2",
+      "title": "France Before the Consulate",
+      "edition": "Two chapters, Miscellaneous Essays, Delphi",
+      "situation": "Retrospective examination of the Directory",
+      "audience": "Readers of French political history",
+      "limits": "Interpretation of 1799 after the event, without clairvoyance.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "PS",
+      "file_id": "2",
+      "title": "Penitentiary System",
+      "edition": "Beaumont and Tocqueville, Francis Lieber trans., 1833, Delphi",
+      "situation": "Joint inquiry into penalties and their results",
+      "audience": "French readers considering American experiments",
+      "limits": "Joint authorship, unavailable follow-up and incomplete identification. No solo phrasing credit.",
+      "attribution": "Gustave de Beaumont and Alexis de Tocqueville"
+    },
+    {
+      "id": "OR",
+      "file_id": "2",
+      "title": "Old Regime",
+      "edition": "Reeve, Delphi edition. The Notes and Illustrations credit Lady Duff Gordon at L8275",
+      "situation": "Political history through documents of administration",
+      "audience": "Readers of French history",
+      "limits": "Keep regime-specific comparisons attached to their period.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "O3",
+      "file_id": "2",
+      "title": "Old Regime III, Reeve",
+      "edition": "Seven posthumous chapters from the projected continuation, Delphi, Reeve second edition",
+      "situation": "Historical continuation printed after the author’s death",
+      "audience": "Readers of French history",
+      "limits": "Book numbering is particular to the edition. These chapters were not the third book in every translation.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "OB",
+      "file_id": "2",
+      "title": "Old Regime, Bonner",
+      "edition": "John Bonner trans., 1856 in Delphi",
+      "situation": "Alternative English translation",
+      "audience": "Historical readers",
+      "limits": "Parallel rendering rather than an independent historical witness.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "OP",
+      "file_id": "9",
+      "title": "Ancien Régime, Bevan",
+      "edition": "Translated and edited by Gerald Bevan, Penguin, 2009 EPUB metadata",
+      "situation": "English translation, authorial notes separate from Brogan’s introduction",
+      "audience": "Historical readers",
+      "limits": "Book III in this arrangement differs from Reeve’s posthumous sequence.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "RC",
+      "file_id": "2",
+      "title": "Recollections",
+      "edition": "Events of 1848 and the ministry, supplementary Berryer conversation, Alexander Teixeira de Mattos trans., 1893, Delphi",
+      "situation": "Retrospective political account",
+      "audience": "Private recollection subsequently published",
+      "limits": "Narrator, recalled speakers, contemporary documents and later editorial notes differ.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "LE",
+      "file_id": "2",
+      "title": "Collected letters",
+      "edition": "Macmillan 1861 letters in Delphi, including Kergorlay and later correspondents",
+      "situation": "Personal correspondence in a later edition",
+      "audience": "Named correspondents",
+      "limits": "Translations and editorial selection, no pooled voice for authors of replies.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "SL",
+      "file_id": "8",
+      "title": "Selected Letters",
+      "edition": "Roger Boesche ed., James Toupin and Roger Boesche trans.",
+      "situation": "Personal correspondence",
+      "audience": "Named correspondents",
+      "limits": "The supplied text layer is damaged. Refer to the numbered letter and printed page. English syntax and punctuation reflect editorial decisions.",
+      "attribution": "Alexis de Tocqueville"
+    },
+    {
+      "id": "CC",
+      "file_id": "10",
+      "title": "Cambridge Companion",
+      "edition": "Cheryl B. Welch ed., 2006",
+      "situation": "Later critical scholarship",
+      "audience": "Students and scholars",
+      "limits": "Interpretation by others, outside the historical record of utterance.",
+      "attribution": "Contributors to the Cambridge Companion"
+    },
+    {
+      "id": "BM",
+      "file_id": "2",
+      "title": "Memoir by Beaumont",
+      "edition": "Macmillan 1861 in Delphi",
+      "situation": "A close associate looks back on the career",
+      "audience": "Posthumous readers",
+      "limits": "Beaumont’s voice, editorial recollection and quoted letters require separate attribution.",
+      "attribution": "Gustave de Beaumont, including identified quotations"
+    },
+    {
+      "id": "EB",
+      "file_id": "2",
+      "title": "Brief biography",
+      "edition": "1911 article in Delphi",
+      "situation": "Later biographical sketch",
+      "audience": "General readers",
+      "limits": "A place of birth conflicts with Beaumont’s account.",
+      "attribution": "Biographical contributor, 1911"
+    },
+    {
+      "id": "DD",
+      "file_id": "2",
+      "title": "Democracy, Delphi",
+      "edition": "English compendium with an introductory headnote",
+      "situation": "Editorial framing before the Reeve text",
+      "audience": "General readers",
+      "limits": "The introductory summary has no authorial voice credit.",
+      "attribution": "Delphi editorial headnote"
+    }
+  ],
+  "selected_letters_pdf": {
+    "name": "Selected Letters on Politics and Society ( etc.) .pdf",
+    "sha256": "7600fffc130dfee65b0568edcfcb679125e93a76d598ebb43b37ab5e64a68563",
+    "pages": 433
+  }
+}

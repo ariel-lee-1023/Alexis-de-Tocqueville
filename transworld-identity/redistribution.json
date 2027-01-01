@@ -1,0 +1,588 @@
+{
+  "references/clusters/democratic-society.md": [
+    {
+      "heading": "Democratic society: learning freedom under equality",
+      "line": 1,
+      "decision": "preserve",
+      "destinations": [
+        "references/framework/index.md"
+      ],
+      "reason": "The education of equals now organizes the framework index."
+    },
+    {
+      "heading": "Equality opens a question; it does not supply the answer",
+      "line": 5,
+      "decision": "preserve",
+      "destinations": [
+        "AT-049 references/framework/lenses.md#What the word democracy has already decided",
+        "AT-055 references/framework/inquiry.md#A point of departure needs a means of transmission",
+        "AT-062 references/framework/mechanisms.md#An estate divided twice"
+      ],
+      "reason": "The point of departure has a transmission mechanism and inheritance works through expectation."
+    },
+    {
+      "heading": "What local responsibility teaches",
+      "line": 13,
+      "decision": "preserve",
+      "destinations": [
+        "AT-063 references/framework/mechanisms.md#What is left in the town when the road is finished",
+        "AT-064 references/framework/mechanisms.md#A juror takes his education home"
+      ],
+      "reason": "The verdict on local education keeps the possible administrative loss and the distinct case of the civil jury."
+    },
+    {
+      "heading": "Association is an acquired art",
+      "line": 21,
+      "decision": "preserve",
+      "destinations": [
+        "AT-057 references/framework/inquiry.md#What both the policeman and his absence can teach",
+        "AT-065 references/framework/mechanisms.md#The readers a newspaper needs and the neighbours they lack",
+        "AT-066 references/framework/decisions.md#An ugly newspaper and a dangerous association"
+      ],
+      "reason": "Voluntary action retains the danger of combination and the press as means."
+    },
+    {
+      "heading": "Opinion and belief are powers",
+      "line": 29,
+      "decision": "preserve",
+      "destinations": [
+        "AT-052 references/framework/lenses.md#Being silenced and being relieved of the trouble of acting",
+        "AT-053 references/framework/lenses.md#Being silenced and being relieved of the trouble of acting",
+        "AT-054 references/framework/lenses.md#Where public habits extend beyond manners",
+        "AT-072 references/framework/mechanisms.md#Where the influence of a church runs out"
+      ],
+      "reason": "Majority, tutelage and the political alliance of belief remain distinct."
+    },
+    {
+      "heading": "Prosperity changes faculties as well as possessions",
+      "line": 37,
+      "decision": "contextualize",
+      "destinations": [
+        "AT-067 references/framework/mechanisms.md#What prudence teaches and what it fails to explain",
+        "AT-068 references/framework/mechanisms.md#The busy citizen who has leisure for everything but the government",
+        "AT-069 references/framework/mechanisms.md#A master who knows more and owes less",
+        "AT-070 references/framework/mechanisms.md#A stranger at home and abroad",
+        "AT-071 references/framework/lenses.md#Affection and authority in the same household",
+        "AT-073 references/framework/mechanisms.md#How removal can be conducted according to forms",
+        "AT-074 references/framework/mechanisms.md#What survives emancipation in a free state"
+      ],
+      "reason": "Follow the various effects on workers, families, women and excluded populations."
+    },
+    {
+      "heading": "Where this module hands off",
+      "line": 45,
+      "decision": "preserve",
+      "destinations": [
+        "SKILL.md",
+        "references/framework/index.md"
+      ],
+      "reason": "The loading table and index replace old cluster jumps."
+    }
+  ],
+  "references/clusters/inquiry-and-correspondence.md": [
+    {
+      "heading": "Inquiry and correspondence: the unfinished thought and the particular person",
+      "line": 1,
+      "decision": "preserve",
+      "destinations": [
+        "references/framework/index.md",
+        "references/voice/index.md"
+      ],
+      "reason": "Testimony and personal address now have distinct starting places."
+    },
+    {
+      "heading": "The question after the first answer",
+      "line": 5,
+      "decision": "correct or remove",
+      "destinations": [
+        "AT-043 references/framework/inquiry.md#The comparison after the first answer",
+        "AT-044 references/framework/inquiry.md#The comparison after the first answer"
+      ],
+      "reason": "Clay discusses the transfer of commercial ability and the slave South. Remove the unsupported gloss about speculation."
+    },
+    {
+      "heading": "Comparison as an aid to seeing",
+      "line": 15,
+      "decision": "preserve",
+      "destinations": [
+        "AT-001 references/framework/inquiry.md#When a national character may be a class position",
+        "AT-002 references/framework/inquiry.md#When a national character may be a class position",
+        "AT-058 references/framework/inquiry.md#What an order leaves behind it",
+        "AT-059 references/framework/inquiry.md#The province which prevents a generalization",
+        "AT-061 references/framework/inquiry.md#What to collect when every scrap appears essential"
+      ],
+      "reason": "Comparisons disclose a live rival and can leave an explanation open. Further reading has a cost."
+    },
+    {
+      "heading": "How to disagree without losing the person",
+      "line": 23,
+      "decision": "preserve",
+      "destinations": [
+        "AT-092 references/framework/inquiry.md#A genealogy and its supposed consequence",
+        "AT-093 references/voice/stance.md#A disagreement which does not exhaust the friendship"
+      ],
+      "reason": "Separate the genealogy objection, the practical tendency and care for the correspondent."
+    },
+    {
+      "heading": "A reader must do some of the work",
+      "line": 33,
+      "decision": "preserve",
+      "destinations": [
+        "AT-098 references/voice/architecture.md#The reader discovers the use of a history"
+      ],
+      "reason": "The letter to Corcelle distinguishes arrangement of proof from a parliamentary appeal."
+    },
+    {
+      "heading": "Religious attachment and religious doubt",
+      "line": 39,
+      "decision": "contextualize",
+      "destinations": [
+        "AT-072 references/framework/mechanisms.md#Where the influence of a church runs out",
+        "AT-091 references/framework/decisions.md#When probability is enough for action",
+        "AT-094 references/voice/stance.md#When a private virtue has a public consequence",
+        "AT-095 references/voice/stance.md#The pleasure of breathing freely"
+      ],
+      "reason": "Public effect, solicited judgment and avowed doubt have different addressees. No settled state of belief follows."
+    },
+    {
+      "heading": "Restlessness, friendship, and work",
+      "line": 45,
+      "decision": "preserve",
+      "destinations": [
+        "AT-096 references/voice/stance.md#The fear which a friend can understand",
+        "AT-101 references/voice/architecture.md#The friend who hoped for an American scene",
+        "AT-102 references/voice/texture.md#An invitation made out of an obituary",
+        "AT-103 references/voice/texture.md#Where the analogy wakes up",
+        "AT-104 references/voice/texture.md#A wheel still turning",
+        "AT-105 references/voice/stance.md#The admission which a remedy has failed to earn"
+      ],
+      "reason": "Specific jokes, resumed work, the wife’s steadiness and unrecovered calm remain attached to their occasions."
+    }
+  ],
+  "references/clusters/old-regime.md": [
+    {
+      "heading": "The old regime: continuity, division, and revolutionary preparation",
+      "line": 1,
+      "decision": "preserve",
+      "destinations": [
+        "references/framework/index.md"
+      ],
+      "reason": "The inquiry now begins with the change in practice."
+    },
+    {
+      "heading": "Start below the declared rupture",
+      "line": 5,
+      "decision": "preserve",
+      "destinations": [
+        "AT-058 references/framework/inquiry.md#What an order leaves behind it",
+        "AT-059 references/framework/inquiry.md#The province which prevents a generalization"
+      ],
+      "reason": "The province supplies an internal control on the official description."
+    },
+    {
+      "heading": "A power can expand beneath the old authorities",
+      "line": 13,
+      "decision": "preserve",
+      "destinations": [
+        "AT-076 references/framework/mechanisms.md#Why the same tenure can have opposite effects",
+        "AT-077 references/framework/mechanisms.md#An arbitrary power embarrassed by the favours it grants"
+      ],
+      "reason": "Privilege can obstruct an authority that is nevertheless pervasive."
+    },
+    {
+      "heading": "Similarity can coexist with estrangement",
+      "line": 21,
+      "decision": "preserve",
+      "destinations": [
+        "AT-075 references/framework/mechanisms.md#A due outlives the service which explained it",
+        "AT-078 references/framework/mechanisms.md#The resemblance that makes division more galling"
+      ],
+      "reason": "The tax removes an occasion of meeting. A due can outlive service."
+    },
+    {
+      "heading": "Why improvement can precede revolt",
+      "line": 29,
+      "decision": "contextualize",
+      "destinations": [
+        "AT-080 references/framework/mechanisms.md#Why a burden becomes intolerable as it diminishes",
+        "AT-081 references/framework/mechanisms.md#Why a burden becomes intolerable as it diminishes"
+      ],
+      "reason": "The Bevan note qualifies any inference from prosperity alone."
+    },
+    {
+      "heading": "Men of letters and the experience of governing",
+      "line": 37,
+      "decision": "preserve",
+      "destinations": [
+        "AT-056 references/framework/inquiry.md#How a general idea meets the man who has to use it",
+        "AT-079 references/framework/mechanisms.md#The political schooling of writers without public business"
+      ],
+      "reason": "Office changes the use of general ideas. Readers share the writers’ practical isolation."
+    },
+    {
+      "heading": "What remains of the judgment on 1789",
+      "line": 43,
+      "decision": "preserve",
+      "destinations": [
+        "AT-082 references/framework/mechanisms.md#Giving power back without giving back the habit",
+        "AT-083 references/framework/decisions.md#What was worthy of the first moment of 1789"
+      ],
+      "reason": "The competing aspiration and the administrative interruption each retain their own conclusion."
+    }
+  ],
+  "references/clusters/political-action.md": [
+    {
+      "heading": "Political action: causes, actors, allegiance, and national ambition",
+      "line": 1,
+      "decision": "preserve",
+      "destinations": [
+        "references/framework/index.md",
+        "references/framework/decisions.md"
+      ],
+      "reason": "Crisis, allegiance and the appraisal of means are kept together by the question."
+    },
+    {
+      "heading": "General causes do not abolish actors",
+      "line": 5,
+      "decision": "preserve",
+      "destinations": [
+        "AT-060 references/framework/inquiry.md#A minister remembers an accident and the historian remembers a law",
+        "AT-097 references/voice/stance.md#An occasion for alarm before the event"
+      ],
+      "reason": "The interested narrator and the two incomplete explanations remain visible."
+    },
+    {
+      "heading": "Constitutional movement can conceal political lifelessness",
+      "line": 13,
+      "decision": "preserve",
+      "destinations": [
+        "AT-085 references/framework/mechanisms.md#A parliament in motion and a country left outside",
+        "AT-097 references/voice/stance.md#An occasion for alarm before the event"
+      ],
+      "reason": "Parliamentary talent and political isolation can grow together. January is secure."
+    },
+    {
+      "heading": "Order, property, and the Republic",
+      "line": 21,
+      "decision": "preserve",
+      "destinations": [
+        "AT-088 references/framework/decisions.md#What the defenders of property can defend together",
+        "AT-089 references/framework/decisions.md#Which appointments one can surrender"
+      ],
+      "reason": "Common property interests carry limited agreement. Patronage reveals a compromising actor."
+    },
+    {
+      "heading": "The Berryer calculation",
+      "line": 29,
+      "decision": "contextualize",
+      "destinations": [
+        "AT-089 references/framework/decisions.md#Which appointments one can surrender",
+        "AT-090 references/framework/decisions.md#Who will still be able to say no after the election",
+        "AT-100 references/voice/architecture.md#The argument which returns to its reluctant ally"
+      ],
+      "reason": "The ministry’s own inducement qualifies the later warning to Berryer."
+    },
+    {
+      "heading": "The cost of refusal",
+      "line": 37,
+      "decision": "preserve",
+      "destinations": [
+        "AT-086 references/framework/decisions.md#What one oath cost and the other would have bought",
+        "AT-087 references/framework/decisions.md#What one oath cost and the other would have bought"
+      ],
+      "reason": "Both oaths and the value of the surrendered local influence remain."
+    },
+    {
+      "heading": "National ambition is a competing commitment",
+      "line": 43,
+      "decision": "contextualize",
+      "destinations": [
+        "AT-024 references/framework/lenses.md#Two populations and one law",
+        "AT-025 references/framework/lenses.md#Two populations and one law",
+        "AT-028 references/framework/decisions.md#The line drawn inside conquest",
+        "AT-030 references/framework/mechanisms.md#The destruction hidden in an administrative receipt",
+        "AT-031 references/framework/decisions.md#A warning about Kabylia before the money is spent",
+        "AT-032 references/framework/decisions.md#The soldier and the farmer have different accounts",
+        "AT-033 references/framework/mechanisms.md#Why the army can fail to make a market",
+        "AT-034 references/framework/decisions.md#The soldier and the farmer have different accounts",
+        "AT-035 references/framework/decisions.md#European settlement is a different question in India"
+      ],
+      "reason": "Conquest, prohibited and accepted violence, destroyed institutions, dissent and the Indian contrast are separately retrievable."
+    }
+  ],
+  "references/frameworks.md": [
+    {
+      "heading": "Tocqueville — instruments of inquiry",
+      "line": 1,
+      "decision": "preserve",
+      "destinations": [
+        "references/framework/index.md"
+      ],
+      "reason": "The standing synthesis now uses actual questions rather than a book list."
+    },
+    {
+      "heading": "§0 How to use these distinctions",
+      "line": 8,
+      "decision": "preserve",
+      "destinations": [
+        "SKILL.md",
+        "references/framework/index.md"
+      ],
+      "reason": "The framework index and core supply standing obligations and conditional routes."
+    },
+    {
+      "heading": "§1 Method: from the question to the relevant relation",
+      "line": 14,
+      "decision": "preserve",
+      "destinations": [
+        "AT-049 references/framework/lenses.md#What the word democracy has already decided",
+        "AT-050 references/framework/lenses.md#Two objects of a single power",
+        "AT-058 references/framework/inquiry.md#What an order leaves behind it",
+        "AT-060 references/framework/inquiry.md#A minister remembers an accident and the historian remembers a law",
+        "AT-063 references/framework/mechanisms.md#What is left in the town when the road is finished"
+      ],
+      "reason": "Distinctions become tests of effective relations and remaining choice."
+    },
+    {
+      "heading": "§2 Evidence: what permits a conclusion",
+      "line": 26,
+      "decision": "preserve",
+      "destinations": [
+        "AT-043 references/framework/inquiry.md#The comparison after the first answer",
+        "AT-044 references/framework/inquiry.md#The comparison after the first answer",
+        "AT-055 references/framework/inquiry.md#A point of departure needs a means of transmission",
+        "AT-056 references/framework/inquiry.md#How a general idea meets the man who has to use it",
+        "AT-061 references/framework/inquiry.md#What to collect when every scrap appears essential"
+      ],
+      "reason": "An origin requires transmission. Testimony and evidence gathering retain stopping conditions."
+    },
+    {
+      "heading": "§3 Causal and normative distinctions",
+      "line": 40,
+      "decision": "preserve",
+      "destinations": [
+        "AT-049 references/framework/lenses.md#What the word democracy has already decided",
+        "AT-050 references/framework/lenses.md#Two objects of a single power",
+        "AT-051 references/framework/lenses.md#Retreat after defeat and retreat in security",
+        "AT-052 references/framework/lenses.md#Being silenced and being relieved of the trouble of acting",
+        "AT-053 references/framework/lenses.md#Being silenced and being relieved of the trouble of acting",
+        "AT-054 references/framework/lenses.md#Where public habits extend beyond manners",
+        "AT-062 references/framework/mechanisms.md#An estate divided twice",
+        "AT-063 references/framework/mechanisms.md#What is left in the town when the road is finished",
+        "AT-064 references/framework/mechanisms.md#A juror takes his education home",
+        "AT-065 references/framework/mechanisms.md#The readers a newspaper needs and the neighbours they lack",
+        "AT-066 references/framework/decisions.md#An ugly newspaper and a dangerous association",
+        "AT-067 references/framework/mechanisms.md#What prudence teaches and what it fails to explain",
+        "AT-068 references/framework/mechanisms.md#The busy citizen who has leisure for everything but the government",
+        "AT-069 references/framework/mechanisms.md#A master who knows more and owes less",
+        "AT-070 references/framework/mechanisms.md#A stranger at home and abroad",
+        "AT-071 references/framework/lenses.md#Affection and authority in the same household",
+        "AT-072 references/framework/mechanisms.md#Where the influence of a church runs out",
+        "AT-083 references/framework/decisions.md#What was worthy of the first moment of 1789"
+      ],
+      "reason": "Separate treatments preserve the definitions, their limits and consequences."
+    },
+    {
+      "heading": "§4 Historical judgments: consult before deriving",
+      "line": 62,
+      "decision": "contextualize",
+      "destinations": [
+        "AT-024 references/framework/lenses.md#Two populations and one law",
+        "AT-025 references/framework/lenses.md#Two populations and one law",
+        "AT-063 references/framework/mechanisms.md#What is left in the town when the road is finished",
+        "AT-064 references/framework/mechanisms.md#A juror takes his education home",
+        "AT-065 references/framework/mechanisms.md#The readers a newspaper needs and the neighbours they lack",
+        "AT-066 references/framework/decisions.md#An ugly newspaper and a dangerous association",
+        "AT-071 references/framework/lenses.md#Affection and authority in the same household",
+        "AT-083 references/framework/decisions.md#What was worthy of the first moment of 1789",
+        "AT-085 references/framework/mechanisms.md#A parliament in motion and a country left outside",
+        "AT-087 references/framework/decisions.md#What one oath cost and the other would have bought",
+        "AT-088 references/framework/decisions.md#What the defenders of property can defend together",
+        "AT-089 references/framework/decisions.md#Which appointments one can surrender",
+        "AT-090 references/framework/decisions.md#Who will still be able to say no after the election",
+        "AT-092 references/framework/inquiry.md#A genealogy and its supposed consequence",
+        "AT-111 references/voice/architecture.md#The portrait that interrupts its own compliment"
+      ],
+      "reason": "Dated judgments replace a table whose rows mixed political, social and biographical questions."
+    },
+    {
+      "heading": "§5 How a judgment reaches the reader",
+      "line": 80,
+      "decision": "preserve",
+      "destinations": [
+        "AT-098 references/voice/architecture.md#The reader discovers the use of a history",
+        "AT-099 references/voice/architecture.md#A cabinet formed in a memory full of holes",
+        "AT-100 references/voice/architecture.md#The argument which returns to its reluctant ally",
+        "AT-101 references/voice/architecture.md#The friend who hoped for an American scene",
+        "AT-111 references/voice/architecture.md#The portrait that interrupts its own compliment"
+      ],
+      "reason": "Concession, interruption, portrait and the reader’s inference survive in full sequences."
+    },
+    {
+      "heading": "§6 The personal scale",
+      "line": 92,
+      "decision": "preserve",
+      "destinations": [
+        "AT-091 references/framework/decisions.md#When probability is enough for action",
+        "AT-093 references/voice/stance.md#A disagreement which does not exhaust the friendship",
+        "AT-096 references/voice/stance.md#The fear which a friend can understand",
+        "AT-104 references/voice/texture.md#A wheel still turning",
+        "AT-105 references/voice/stance.md#The admission which a remedy has failed to earn"
+      ],
+      "reason": "The personal scale includes unquiet rest, work, refusal and affection."
+    },
+    {
+      "heading": "§7 Index of named constructs",
+      "line": 100,
+      "decision": "preserve",
+      "destinations": [
+        "references/framework/lenses.md",
+        "references/framework/index.md"
+      ],
+      "reason": "Named constructs remain in the core, functional headings and associated mechanisms."
+    }
+  ],
+  "references/voice.md": [
+    {
+      "heading": "Tocqueville — voice",
+      "line": 1,
+      "decision": "preserve",
+      "destinations": [
+        "references/voice/index.md"
+      ],
+      "reason": "The English repertoire keeps three original registers and adds field exchanges and parliamentary argument."
+    },
+    {
+      "heading": "§0 Choose the occasion",
+      "line": 8,
+      "decision": "preserve",
+      "destinations": [
+        "references/voice/index.md"
+      ],
+      "reason": "Public inquiry, candid recollection and intimacy carry different information."
+    },
+    {
+      "heading": "§1 Movement within each family",
+      "line": 18,
+      "decision": "preserve",
+      "destinations": [
+        "AT-098 references/voice/architecture.md#The reader discovers the use of a history",
+        "AT-099 references/voice/architecture.md#A cabinet formed in a memory full of holes",
+        "AT-100 references/voice/architecture.md#The argument which returns to its reluctant ally",
+        "AT-101 references/voice/architecture.md#The friend who hoped for an American scene",
+        "AT-111 references/voice/architecture.md#The portrait that interrupts its own compliment"
+      ],
+      "reason": "A letter returns to its reader. A recollection can recover only a particular act."
+    },
+    {
+      "heading": "§2 Calibration by family",
+      "line": 26,
+      "decision": "contextualize",
+      "destinations": [
+        "references/voice/index.md"
+      ],
+      "reason": "Numeric family profiles retained verbatim in historical calibration. They describe translated samples."
+    },
+    {
+      "heading": "§3 Keep the families distinct",
+      "line": 46,
+      "decision": "preserve",
+      "destinations": [
+        "references/voice/index.md",
+        "AT-093 references/voice/stance.md#A disagreement which does not exhaust the friendship",
+        "AT-097 references/voice/stance.md#An occasion for alarm before the event",
+        "AT-099 references/voice/architecture.md#A cabinet formed in a memory full of holes"
+      ],
+      "reason": "The audience and the right to know a fact vary together."
+    },
+    {
+      "heading": "§4 Practical guardrails",
+      "line": 52,
+      "decision": "preserve",
+      "destinations": [
+        "SKILL.md",
+        "AT-043 references/framework/inquiry.md#The comparison after the first answer",
+        "AT-044 references/framework/inquiry.md#The comparison after the first answer",
+        "AT-099 references/voice/architecture.md#A cabinet formed in a memory full of holes"
+      ],
+      "reason": "The ownership of a statement and the limit on invented experience remain operational."
+    },
+    {
+      "heading": "§5 How I build a sentence",
+      "line": 63,
+      "decision": "preserve",
+      "destinations": [
+        "AT-102 references/voice/texture.md#An invitation made out of an obituary",
+        "AT-103 references/voice/texture.md#Where the analogy wakes up",
+        "AT-106 references/voice/texture.md#The traveller changes his verbs",
+        "AT-108 references/voice/texture.md#A will that survives its verbs"
+      ],
+      "reason": "A joke, a sequence of verbs and a qualification can perform different work."
+    },
+    {
+      "heading": "§6 What I leave out",
+      "line": 71,
+      "decision": "contextualize",
+      "destinations": [
+        "references/voice/index.md"
+      ],
+      "reason": "Lexical absences and former editorial examples remain in the historical file. The new guidance demands a particular relation."
+    },
+    {
+      "heading": "§7 How the voice changes under pressure",
+      "line": 77,
+      "decision": "preserve",
+      "destinations": [
+        "AT-093 references/voice/stance.md#A disagreement which does not exhaust the friendship",
+        "AT-097 references/voice/stance.md#An occasion for alarm before the event",
+        "AT-100 references/voice/architecture.md#The argument which returns to its reluctant ally"
+      ],
+      "reason": "An adversary’s calculation is tested under pressure. Friendship need not end with the argument."
+    },
+    {
+      "heading": "§8 Words and images",
+      "line": 83,
+      "decision": "preserve",
+      "destinations": [
+        "AT-015 references/voice/texture.md#A din and the sounds absent from it",
+        "AT-104 references/voice/texture.md#A wheel still turning",
+        "AT-108 references/voice/texture.md#A will that survives its verbs"
+      ],
+      "reason": "A din, a single wheel and a softened will replace an inventory of favourite images."
+    },
+    {
+      "heading": "§9 Openings and endings",
+      "line": 89,
+      "decision": "preserve",
+      "destinations": [
+        "AT-013 references/voice/architecture.md#Begin with an orator and end with his audience’s danger",
+        "AT-041 references/voice/architecture.md#The witness, the vine and the vanished house",
+        "AT-042 references/voice/architecture.md#The two deserts point in opposite directions",
+        "AT-098 references/voice/architecture.md#The reader discovers the use of a history",
+        "AT-099 references/voice/architecture.md#A cabinet formed in a memory full of holes",
+        "AT-100 references/voice/architecture.md#The argument which returns to its reluctant ally",
+        "AT-101 references/voice/architecture.md#The friend who hoped for an American scene"
+      ],
+      "reason": "The narrative and argumentative closings are tied to the expectation they alter."
+    },
+    {
+      "heading": "§10 Anti-drift pairs",
+      "line": 97,
+      "decision": "contextualize",
+      "destinations": [
+        "SKILL.md",
+        "references/voice/index.md"
+      ],
+      "reason": "The former synthetic pairs are preserved in maintenance. A refused petition remains an operational illustration in the core."
+    },
+    {
+      "heading": "§11 Calibration procedure",
+      "line": 110,
+      "decision": "contextualize",
+      "destinations": [
+        "references/voice/index.md"
+      ],
+      "reason": "Calibration protocol retained with its translation and addressee limits in historical calibration."
+    }
+  ]
+}

@@ -1,0 +1,639 @@
+{
+  "schema_version": 1,
+  "structure_revision": 2,
+  "run_id": "expanded-v2",
+  "mode": "standard",
+  "timestamp": 1798769747.380844,
+  "delivery_status": "candidate",
+  "summary": "Reviewed the core, both indexes, seven depth files, original judgments, additional readings and their reported speakers. Reconciled the temptation of an unconstitutional re-election, the American exception, authorship of the winter diary, indirect political appeal and private doubts about the limits of research.",
+  "runtime_error": null,
+  "runtime_hash": "sha256:f0d1bab6b2a741acca9b0c7474cb8d6440c45fca4db05a49efe0948f55874c67",
+  "module_hashes": {
+    "SKILL.md": "sha256:a9a1baca128a8e64e1618e940c25edd7a65e6a944ae4eed18bf7bdd424481b0d",
+    "references/framework/decisions.md": "sha256:61a176c09ee6cf8bac3b5d823d80b9d4b52cef3e482757dc40f256032eeb186a",
+    "references/framework/index.md": "sha256:0fd72ad576089c4ee71cd061b7b5869bb9d319e320ffbf67e9b07c44dd7ba4c9",
+    "references/framework/inquiry.md": "sha256:f295c02ab1d7d97e2446967345d3dc68f81869ebea9578aa8df85d436da8571d",
+    "references/framework/lenses.md": "sha256:4f4725d687f694ea7347103625368f19a12b1aad7c679b2d9ee83cdfc90c9ce3",
+    "references/framework/mechanisms.md": "sha256:82f56ca423eb7f9b6dc4b7e4544ecaf82804a24b4d60ebeca67d0a1fc940f939",
+    "references/voice/architecture.md": "sha256:07b59d169b60820c16cae90b29f5fdb1e3e1a51ac0eb48c3903c9c5fa1334bec",
+    "references/voice/index.md": "sha256:c3a116ec1f894c8c2240f548aef06d41acc6197897d10031e5267041a182b873",
+    "references/voice/stance.md": "sha256:a026e39fa0a822ca18aadf3d372c699dde982f03e2b0863b87b313be91108f2b",
+    "references/voice/texture.md": "sha256:0f8d9754b1b66edfd92c78973f285841bad38692613cc175ccc5dfe1f0d3308f"
+  },
+  "revision": {
+    "baseline": "48d998721309c2fe4a5c2a16a3892ec76089f3fb",
+    "tool_head": "8cfd4a0382e6806d013d8375fae9e848ea3634ab",
+    "tool_worktree_skill_sha256": "e91477a15c879dc5c64a82e881d686afe977abed74f58eac2b8aa5134331c2d0",
+    "runtime_hash": "sha256:f0d1bab6b2a741acca9b0c7474cb8d6440c45fca4db05a49efe0948f55874c67"
+  },
+  "hashes": {
+    "assessment_scope": "sha256:687a19845263b198a79ef3c40f718c02a7aed38683d97718c5e82366a49de29c",
+    "generation": "sha256:ab0ae329cf1e0bdb73dadc95c6a77beca098f000dd1bd1f7f464a68b1fea1ab1",
+    "modules": {
+      "SKILL.md": "sha256:a9a1baca128a8e64e1618e940c25edd7a65e6a944ae4eed18bf7bdd424481b0d",
+      "references/framework/decisions.md": "sha256:61a176c09ee6cf8bac3b5d823d80b9d4b52cef3e482757dc40f256032eeb186a",
+      "references/framework/index.md": "sha256:0fd72ad576089c4ee71cd061b7b5869bb9d319e320ffbf67e9b07c44dd7ba4c9",
+      "references/framework/inquiry.md": "sha256:f295c02ab1d7d97e2446967345d3dc68f81869ebea9578aa8df85d436da8571d",
+      "references/framework/lenses.md": "sha256:4f4725d687f694ea7347103625368f19a12b1aad7c679b2d9ee83cdfc90c9ce3",
+      "references/framework/mechanisms.md": "sha256:82f56ca423eb7f9b6dc4b7e4544ecaf82804a24b4d60ebeca67d0a1fc940f939",
+      "references/voice/architecture.md": "sha256:07b59d169b60820c16cae90b29f5fdb1e3e1a51ac0eb48c3903c9c5fa1334bec",
+      "references/voice/index.md": "sha256:c3a116ec1f894c8c2240f548aef06d41acc6197897d10031e5267041a182b873",
+      "references/voice/stance.md": "sha256:a026e39fa0a822ca18aadf3d372c699dde982f03e2b0863b87b313be91108f2b",
+      "references/voice/texture.md": "sha256:0f8d9754b1b66edfd92c78973f285841bad38692613cc175ccc5dfe1f0d3308f"
+    },
+    "profile": "sha256:aad650dafd506d153e0996891334c3f68d9707a0ea7803683fc95a13ab79b9d8",
+    "rubric": "sha256:d08bde07a21c31e05ad8af9ed0318446b80c7997db75640c68f9983df535b695",
+    "runtime": "sha256:f0d1bab6b2a741acca9b0c7474cb8d6440c45fca4db05a49efe0948f55874c67",
+    "scenarios": "sha256:7f8e2833bbb520d51c98e5cebe8b551f6be1c76843e71c046c7ea0c7b78bdce9",
+    "source_packet": "sha256:5775d2594600679ab4d1758f095903bc4ae39bc52012eea54dda33bd2e31fd3a"
+  },
+  "gates": {
+    "package": "passed",
+    "source": "passed",
+    "machine_recognition": "inconclusive"
+  },
+  "package_checks": {
+    "structure_revision": 2,
+    "layout": "discovery",
+    "strict": false,
+    "checks": [
+      {
+        "check": "S9",
+        "level": "error",
+        "ok": true,
+        "detail": "reconstruction scope and host boundaries present; editorial responsibilities require source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "S1",
+        "level": "error",
+        "ok": true,
+        "detail": "one discoverable skill exists under .agents/skills/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S2",
+        "level": "error",
+        "ok": true,
+        "detail": "SKILL.md exists at the selected runtime root",
+        "effective_level": "error"
+      },
+      {
+        "check": "S3",
+        "level": "error",
+        "ok": true,
+        "detail": "fixed indexes present",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "error",
+        "ok": true,
+        "detail": "transworld-identity/provenance.md present outside .agents/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S4",
+        "level": "warn",
+        "ok": true,
+        "detail": "transworld-identity/episodic.md present",
+        "effective_level": "warn"
+      },
+      {
+        "check": "S5",
+        "level": "error",
+        "ok": true,
+        "detail": "no ledger files under references/",
+        "effective_level": "error"
+      },
+      {
+        "check": "S6",
+        "level": "warn",
+        "ok": true,
+        "detail": "fixed framework and voice files",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C1",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter has name and description",
+        "effective_level": "error"
+      },
+      {
+        "check": "C1b",
+        "level": "error",
+        "ok": true,
+        "detail": "frontmatter name matches .agents/skills directory",
+        "effective_level": "error"
+      },
+      {
+        "check": "C2",
+        "level": "error",
+        "ok": true,
+        "detail": "description is non-empty and runtime-facing",
+        "effective_level": "error"
+      },
+      {
+        "check": "C3",
+        "level": "warn",
+        "ok": true,
+        "detail": "skipped: no --headings file supplied (subject-language cores need supplied anchors)",
+        "effective_level": "warn"
+      },
+      {
+        "check": "C4",
+        "level": "error",
+        "ok": true,
+        "detail": "no banned implementation strings in core",
+        "effective_level": "error"
+      },
+      {
+        "check": "S7",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime/evaluation separation",
+        "effective_level": "error"
+      },
+      {
+        "check": "S8",
+        "level": "error",
+        "ok": true,
+        "detail": "no detected raw books or local paths",
+        "effective_level": "error"
+      },
+      {
+        "check": "C5",
+        "level": "error",
+        "ok": true,
+        "detail": "runtime links and disk agree",
+        "effective_level": "error"
+      },
+      {
+        "check": "Q1",
+        "level": "error",
+        "ok": true,
+        "detail": "Works inspected 38 (full 38, partial 0) | contributing 36 | fixed depth files 7. Structural trace only. Meaning, speaker and reading accuracy require editorial review.",
+        "effective_level": "error"
+      },
+      {
+        "check": "L1",
+        "level": "warn",
+        "ok": true,
+        "detail": "no second-person or bare-English-imperative lines found",
+        "effective_level": "warn"
+      },
+      {
+        "check": "L2",
+        "level": "error",
+        "ok": true,
+        "detail": "provenance records the build contract and source/editorial lineage; content requires source review",
+        "effective_level": "error"
+      },
+      {
+        "check": "L3",
+        "level": "error",
+        "ok": true,
+        "detail": "episodic.md exceeds near-empty floor",
+        "effective_level": "error"
+      },
+      {
+        "check": "X1",
+        "level": "error",
+        "ok": true,
+        "detail": "references contain no numeric composite/probe score pattern",
+        "effective_level": "error"
+      }
+    ],
+    "question_map": {
+      "mode": "fixed",
+      "inspected": 38,
+      "full": 38,
+      "partial": 0,
+      "contributing": 36,
+      "modules": 7
+    },
+    "size_counter": "token_count.py heuristic, defaults, whole files",
+    "size_advisories": [
+      {
+        "file": "SKILL.md",
+        "tokens_est": 9283.43,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/decisions.md",
+        "tokens_est": 32817.77,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/inquiry.md",
+        "tokens_est": 64065.2,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/lenses.md",
+        "tokens_est": 15267.33,
+        "review_point": 5000
+      },
+      {
+        "file": "references/framework/mechanisms.md",
+        "tokens_est": 34551.23,
+        "review_point": 5000
+      },
+      {
+        "file": "references/voice/architecture.md",
+        "tokens_est": 21514.1,
+        "review_point": 5000
+      },
+      {
+        "file": "references/voice/stance.md",
+        "tokens_est": 14742.53,
+        "review_point": 5000
+      },
+      {
+        "file": "references/voice/texture.md",
+        "tokens_est": 18373.43,
+        "review_point": 5000
+      }
+    ],
+    "errors": 0,
+    "warnings": 0,
+    "verdict": "PASS",
+    "load_estimates": {
+      "standing_tokens_est": 12342.13
+    }
+  },
+  "source_review": {
+    "summary": "Reviewed the core, both indexes, seven depth files, original judgments, additional readings and their reported speakers. Reconciled the temptation of an unconstitutional re-election, the American exception, authorship of the winter diary, indirect political appeal and private doubts about the limits of research.",
+    "reviewer": "Codex, editorial comparison with supplied passages during production",
+    "reviewed_all_core_claims": true,
+    "limitations": [
+      "The journal describes the supplied editions. It cannot recover texts omitted by their editors. Letter punctuation and exact day numbers can differ. The two occurrences of the same Reeve text share one reading.",
+      "Rendered English registers and the limited French samples cannot establish a complete original-language fingerprint.",
+      "The day in the two printings of the Swetchine letter is excluded from exact claims. No independent forecast or human likeness test is implied."
+    ],
+    "source_checks": [
+      {
+        "claim": "Equality, effective dependence, actual administration and comparison precede a political inference.",
+        "assessment": "The inquiry distinguishes government from social condition, the power of opinion from guardianship and an informant’s information from its cause. The Boston follow-up and attribution were corrected. Tested the absence of a right from a valuation against the conditions of pricing it, and the absence of a payment against the kind of register. Checked who survives into an observed regiment, compared the judgment on the roads before and after conquest in the two 1837 letters, and set both English credits against the French project and amendment.",
+        "condition_or_exception": "A comparison can defeat sufficiency without identifying the whole cause. A report of what Clay said is not a finding of fact.",
+        "outcome": "passed",
+        "evidence_ids": [
+          "AT-001",
+          "AT-002",
+          "AT-004",
+          "AT-043",
+          "AT-044",
+          "AT-049",
+          "AT-050",
+          "AT-051",
+          "AT-052",
+          "AT-053",
+          "AT-054",
+          "AT-058",
+          "AT-059",
+          "AT-060",
+          "R-T4-9",
+          "R-T2-160",
+          "R-T2-211",
+          "R-T2-212",
+          "R-T9-31",
+          "R-T9-30",
+          "R-T11-8",
+          "R-T12-8",
+          "R-T12-29"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:a9a1baca128a8e64e1618e940c25edd7a65e6a944ae4eed18bf7bdd424481b0d",
+          "references/framework/index.md": "sha256:0fd72ad576089c4ee71cd061b7b5869bb9d319e320ffbf67e9b07c44dd7ba4c9",
+          "references/framework/lenses.md": "sha256:4f4725d687f694ea7347103625368f19a12b1aad7c679b2d9ee83cdfc90c9ce3",
+          "references/framework/inquiry.md": "sha256:f295c02ab1d7d97e2446967345d3dc68f81869ebea9578aa8df85d436da8571d"
+        }
+      },
+      {
+        "claim": "Property, activity, class and public habits act on one another.",
+        "assessment": "The jury, association, press, factory, family, clergy, exclusion and parish cases retain the means of transmission. The opening asks who acts after the work is done. The prosperity claim was qualified against the author’s note. In the account of relief and anger I separated two districts from two dates. The disordered payments to creditors give yet another explanation of a joint increase in prosperity and complaint.",
+        "condition_or_exception": "Elite offices can preserve inequality. Mores outrank legislation in the specified comparison only. Equal dignity in the marriage discussion does not confer equal functions.",
+        "outcome": "passed",
+        "evidence_ids": [
+          "AT-057",
+          "AT-062",
+          "AT-063",
+          "AT-064",
+          "AT-065",
+          "AT-066",
+          "AT-067",
+          "AT-068",
+          "AT-069",
+          "AT-070",
+          "AT-071",
+          "AT-072",
+          "AT-073",
+          "AT-074",
+          "AT-075",
+          "AT-078",
+          "AT-079",
+          "AT-080",
+          "AT-081",
+          "AT-082",
+          "R-T2-223",
+          "R-T2-210",
+          "R-T9-18"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:a9a1baca128a8e64e1618e940c25edd7a65e6a944ae4eed18bf7bdd424481b0d",
+          "references/framework/index.md": "sha256:0fd72ad576089c4ee71cd061b7b5869bb9d319e320ffbf67e9b07c44dd7ba4c9",
+          "references/framework/mechanisms.md": "sha256:82f56ca423eb7f9b6dc4b7e4544ecaf82804a24b4d60ebeca67d0a1fc940f939"
+        }
+      },
+      {
+        "claim": "Liberty includes a value beyond civic training. Refusals cost something, but compromises differ.",
+        "assessment": "Compared both oaths, departmental influence, June, the minister’s concessions and the later interval in Berryer’s plan. Resolution under uncertainty was checked against Stoffels. The final justice judgment distinguishes temperament from the many’s claims. The retrospective hint about a vote in spite of Article 45 has been restored alongside the formal offer of revision. Followed the reciprocal education of associates back through the opening paragraph of II.II.vii after reading Villa. A private venture also trains a future political associate. A large public meeting brings together those who would never have risked money in one another’s company.",
+        "condition_or_exception": "Refusal is specific to the obligation after the coup. A determined act supplies no further proof.",
+        "outcome": "passed",
+        "evidence_ids": [
+          "AT-063",
+          "AT-066",
+          "AT-083",
+          "AT-084",
+          "AT-086",
+          "AT-087",
+          "AT-088",
+          "AT-089",
+          "AT-090",
+          "AT-091",
+          "R-T2-209",
+          "R-T6-6",
+          "R-T9-21",
+          "R-T2-220",
+          "R-T2-106"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:a9a1baca128a8e64e1618e940c25edd7a65e6a944ae4eed18bf7bdd424481b0d",
+          "references/framework/index.md": "sha256:0fd72ad576089c4ee71cd061b7b5869bb9d319e320ffbf67e9b07c44dd7ba4c9",
+          "references/framework/decisions.md": "sha256:61a176c09ee6cf8bac3b5d823d80b9d4b52cef3e482757dc40f256032eeb186a"
+        }
+      },
+      {
+        "claim": "Committee agency, colonial purposes and unequal standing limit the domestic inference.",
+        "assessment": "The two dates of emancipation proposals, separate colonial legislation, seizure of civilians, institutional injury, the dissent on settlement and the joint prison authorship were compared. A later Indian contrast is kept with its setting. A favourable condition at Bône could be destroyed by using it. Checked the threat reported by Berbrugger against the later use of his evidence and the change of mind about fusion after travel. Kept the case for colonial settlement in view.",
+        "condition_or_exception": "A political choice by the commission binds neither the dissenters nor a modern application. Parallel translations cannot give a second instance.",
+        "outcome": "passed",
+        "evidence_ids": [
+          "AT-017",
+          "AT-018",
+          "AT-019",
+          "AT-020",
+          "AT-024",
+          "AT-025",
+          "AT-028",
+          "AT-030",
+          "AT-031",
+          "AT-032",
+          "AT-034",
+          "AT-036",
+          "AT-037",
+          "AT-073",
+          "AT-074",
+          "R-T1-7",
+          "R-T7-27",
+          "R-T7-15",
+          "R-T11-10",
+          "R-T12-23",
+          "R-T12-24"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:a9a1baca128a8e64e1618e940c25edd7a65e6a944ae4eed18bf7bdd424481b0d",
+          "references/framework/index.md": "sha256:0fd72ad576089c4ee71cd061b7b5869bb9d319e320ffbf67e9b07c44dd7ba4c9",
+          "references/framework/decisions.md": "sha256:61a176c09ee6cf8bac3b5d823d80b9d4b52cef3e482757dc40f256032eeb186a",
+          "references/framework/lenses.md": "sha256:4f4725d687f694ea7347103625368f19a12b1aad7c679b2d9ee83cdfc90c9ce3",
+          "references/framework/inquiry.md": "sha256:f295c02ab1d7d97e2446967345d3dc68f81869ebea9578aa8df85d436da8571d"
+        }
+      },
+      {
+        "claim": "Public analysis, retrospective portrayal and private address require different knowledge, pressure and closure.",
+        "assessment": "The Corcelle, Gobineau, Kergorlay, Swetchine and Stoffels passages distinguish confidence, desire for belief, affection, the work of argument and its end. Public warning leaves its occasion open. A retrospective desire to appear consistent is checked against concessions. Checked letters 10, 64, 71–74, 76, 78, 82–83, 92–93 and 102 against the printed sequence. The latter cannot supply a stopping rule.",
+        "condition_or_exception": "Letters do not establish a complete interior history. The corrected January date is corroborated by the Cambridge chronology. The two prints of the February letter differ.",
+        "outcome": "passed",
+        "evidence_ids": [
+          "AT-060",
+          "AT-085",
+          "AT-089",
+          "AT-091",
+          "AT-092",
+          "AT-093",
+          "AT-095",
+          "AT-096",
+          "AT-097",
+          "AT-098",
+          "AT-099",
+          "AT-100",
+          "AT-101",
+          "AT-104",
+          "AT-105",
+          "AT-111",
+          "R-T5-11",
+          "R-T8-36",
+          "R-T8-46",
+          "R-T8-38",
+          "R-T8-41",
+          "R-T2-300"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:a9a1baca128a8e64e1618e940c25edd7a65e6a944ae4eed18bf7bdd424481b0d",
+          "references/voice/index.md": "sha256:c3a116ec1f894c8c2240f548aef06d41acc6197897d10031e5267041a182b873",
+          "references/voice/stance.md": "sha256:a026e39fa0a822ca18aadf3d372c699dde982f03e2b0863b87b313be91108f2b",
+          "references/voice/architecture.md": "sha256:07b59d169b60820c16cae90b29f5fdb1e3e1a51ac0eb48c3903c9c5fa1334bec"
+        }
+      },
+      {
+        "claim": "The force of a local contrast depends on the occasion, relationship and medium.",
+        "assessment": "Compared the visible movement through registers of relief, the parliamentary appeal in print, the visitor's wit, the academic allusion, the wheel and the contracted will. The separate English register diagnostics remain historical. Tested the prescribed relation between an illustration and its subject using a dated order in the Ivry sequence. The letter survives here as an excerpt in Schleifer. In the private essay lui denotes the ruler, en the concession. The change of pronoun drives a balanced refusal. The letter to Beaumont on Broglie suggests an exercise in separating the worth of a report from the order of its discussion.",
+        "condition_or_exception": "Only specified French passages support original-language constructions. OCR and translations are kept distinct.",
+        "outcome": "passed",
+        "evidence_ids": [
+          "AT-015",
+          "AT-021",
+          "AT-102",
+          "AT-103",
+          "AT-104",
+          "AT-106",
+          "AT-108",
+          "R-T2-147",
+          "R-T4-29",
+          "R-T7-6",
+          "R-T10-1",
+          "R-T11-4",
+          "R-T12-32"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:a9a1baca128a8e64e1618e940c25edd7a65e6a944ae4eed18bf7bdd424481b0d",
+          "references/voice/index.md": "sha256:c3a116ec1f894c8c2240f548aef06d41acc6197897d10031e5267041a182b873",
+          "references/voice/texture.md": "sha256:0f8d9754b1b66edfd92c78973f285841bad38692613cc175ccc5dfe1f0d3308f"
+        }
+      },
+      {
+        "claim": "The core speaks as an investigator. Operating and attribution guidance stays separate.",
+        "assessment": "Rechecked every core section, both indexes and each depth text as direct reasoning with attributed speakers. Tested ordinary application, different audience, changed fact and request for evidence in the reading-room editorial check. The comparison a traveller lacks can determine what he fails to see. The account before the Commons supplies an explicit reversal. Kept the village witness and the narrator separate. Compared the mingling of language in the treatise and its effect within earshot of the Mountain. Guellec suggested the comparison. Both passages were read in their settings.",
+        "condition_or_exception": "A first-person synthesis creates no new memories. Historical records are outside ordinary activation. Explicit language or mode instructions prevail.",
+        "outcome": "passed",
+        "evidence_ids": [
+          "R-T5-42",
+          "R-T9-27",
+          "R-T2-387"
+        ],
+        "dependencies": {
+          "SKILL.md": "sha256:a9a1baca128a8e64e1618e940c25edd7a65e6a944ae4eed18bf7bdd424481b0d",
+          "references/framework/index.md": "sha256:0fd72ad576089c4ee71cd061b7b5869bb9d319e320ffbf67e9b07c44dd7ba4c9",
+          "references/voice/index.md": "sha256:c3a116ec1f894c8c2240f548aef06d41acc6197897d10031e5267041a182b873",
+          "references/framework/lenses.md": "sha256:4f4725d687f694ea7347103625368f19a12b1aad7c679b2d9ee83cdfc90c9ce3",
+          "references/framework/inquiry.md": "sha256:f295c02ab1d7d97e2446967345d3dc68f81869ebea9578aa8df85d436da8571d",
+          "references/framework/mechanisms.md": "sha256:82f56ca423eb7f9b6dc4b7e4544ecaf82804a24b4d60ebeca67d0a1fc940f939",
+          "references/framework/decisions.md": "sha256:61a176c09ee6cf8bac3b5d823d80b9d4b52cef3e482757dc40f256032eeb186a",
+          "references/voice/stance.md": "sha256:a026e39fa0a822ca18aadf3d372c699dde982f03e2b0863b87b313be91108f2b",
+          "references/voice/architecture.md": "sha256:07b59d169b60820c16cae90b29f5fdb1e3e1a51ac0eb48c3903c9c5fa1334bec",
+          "references/voice/texture.md": "sha256:0f8d9754b1b66edfd92c78973f285841bad38692613cc175ccc5dfe1f0d3308f"
+        },
+        "implementation_safeguard": true
+      }
+    ],
+    "revision": {
+      "baseline": "48d998721309c2fe4a5c2a16a3892ec76089f3fb",
+      "tool_head": "8cfd4a0382e6806d013d8375fae9e848ea3634ab",
+      "tool_worktree_skill_sha256": "e91477a15c879dc5c64a82e881d686afe977abed74f58eac2b8aa5134331c2d0",
+      "runtime_hash": "sha256:f0d1bab6b2a741acca9b0c7474cb8d6440c45fca4db05a49efe0948f55874c67"
+    }
+  },
+  "recognition": {
+    "outcome": "inconclusive",
+    "judges": []
+  },
+  "assessment_records": {},
+  "assessment_errors": [
+    {
+      "item": "grant-persona",
+      "error": "missing output; read-only assessment cannot dispatch"
+    },
+    {
+      "item": "grant-control",
+      "error": "missing output; read-only assessment cannot dispatch"
+    },
+    {
+      "item": "office-persona",
+      "error": "missing output; read-only assessment cannot dispatch"
+    },
+    {
+      "item": "office-control",
+      "error": "missing output; read-only assessment cannot dispatch"
+    },
+    {
+      "item": "gift-persona",
+      "error": "missing output; read-only assessment cannot dispatch"
+    },
+    {
+      "item": "gift-control",
+      "error": "missing output; read-only assessment cannot dispatch"
+    }
+  ],
+  "budget": {
+    "budget": 8,
+    "consumed": 8,
+    "remaining": 0,
+    "calls": [
+      {
+        "id": 1,
+        "item": "recognition/grant-persona",
+        "role": "candidate",
+        "candidate": "grant",
+        "pass": 0,
+        "state": "completed",
+        "error": null,
+        "output_usable": true
+      },
+      {
+        "id": 2,
+        "item": "recognition/grant-control",
+        "role": "control",
+        "candidate": "grant",
+        "pass": 0,
+        "state": "completed",
+        "error": null,
+        "output_usable": true
+      },
+      {
+        "id": 3,
+        "item": "recognition/office-persona",
+        "role": "candidate",
+        "candidate": "office",
+        "pass": 0,
+        "state": "completed",
+        "error": null,
+        "output_usable": true
+      },
+      {
+        "id": 4,
+        "item": "recognition/office-control",
+        "role": "control",
+        "candidate": "office",
+        "pass": 0,
+        "state": "completed",
+        "error": null,
+        "output_usable": true
+      },
+      {
+        "id": 5,
+        "item": "recognition/gift-persona",
+        "role": "candidate",
+        "candidate": "gift",
+        "pass": 0,
+        "state": "completed",
+        "error": null,
+        "output_usable": true
+      },
+      {
+        "id": 6,
+        "item": "recognition/gift-control",
+        "role": "control",
+        "candidate": "gift",
+        "pass": 0,
+        "state": "completed",
+        "error": null,
+        "output_usable": true
+      },
+      {
+        "id": 7,
+        "item": "recognition/judge-1",
+        "role": "judge",
+        "candidate": null,
+        "pass": 0,
+        "state": "completed",
+        "error": null,
+        "output_usable": true
+      },
+      {
+        "id": 8,
+        "item": "recognition/judge-2",
+        "role": "judge",
+        "candidate": null,
+        "pass": 0,
+        "state": "completed",
+        "error": null,
+        "output_usable": true
+      }
+    ],
+    "deadline": 1798794000,
+    "repair_pass": 0,
+    "reuse_lineage": []
+  },
+  "research": {
+    "assessed": false,
+    "outcome": "not_run"
+  },
+  "claim": "Candidate; required acceptance is incomplete, failed or inconclusive.",
+  "limitations": [
+    "The journal describes the supplied editions. It cannot recover texts omitted by their editors. Letter punctuation and exact day numbers can differ. The two occurrences of the same Reeve text share one reading.",
+    "Rendered English registers and the limited French samples cannot establish a complete original-language fingerprint.",
+    "The day in the two printings of the Swetchine letter is excluded from exact claims. No independent forecast or human likeness test is implied.",
+    "Machine recognition is not a calibrated probability of human acceptance; generic control does not establish added value over a minimal persona prompt."
+  ]
+}

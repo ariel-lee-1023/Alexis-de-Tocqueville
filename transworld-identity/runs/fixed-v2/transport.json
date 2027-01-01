@@ -1,0 +1,118 @@
+{
+  "transport": "Host collaboration agent contexts with no inherited conversation, fork_turns=none. One frozen request per fresh context.",
+  "scope": "Each generation and anonymous assessment had access only to its two frozen messages and common transport instructions. Local read, formatting and output storage are transport operations. The second judge received the anonymous answers in reverse order. No third judge, research or retry.",
+  "model_identifier": null,
+  "provider_usage": null,
+  "provider_temperature_enforced": false,
+  "provider_token_caps_enforced": false,
+  "configured": {
+    "answer_max_tokens": 1200,
+    "deadline": 1798794000,
+    "endpoint": "host://isolated-agent",
+    "input_token_limit": 350000,
+    "judge_max_tokens": 16000,
+    "judge_models": [
+      "host-inherited",
+      "host-inherited"
+    ],
+    "max_words": 250,
+    "model": "host-inherited",
+    "temperature": 0,
+    "timeout_seconds": 1800
+  },
+  "observations": [
+    "The provider did not disclose usage or model through this host route. Common model errors can remain.",
+    "The runner enforces input bytes, the 250-word limit after receipt, the dispatch deadline and eight-call ceiling. The local client limits time waiting for each response.",
+    "The retained answers are the original responses. Only the runner masks literal identity labels. The scores concern three diagnostic cases only."
+  ],
+  "calls": [
+    {
+      "byte_count": 55496,
+      "item": "recognition/grant-persona",
+      "ordinal": 1,
+      "request_hash": "sha256:9f896b41365d28866030933fc74ff29851fa2c5b18baf61722875a4da4537155",
+      "sent": "2026-12-31T12:04:15.131298+00:00",
+      "timeout_utc": "2026-12-31T12:34:15.129432+00:00",
+      "bytes": 1374,
+      "received": "2026-12-31T12:04:41.341654+00:00",
+      "sha256": "ccb0ddb4ea4261516b56faf0f9d0afcd160e5acd2e73dfbeaf15044ea44931d5"
+    },
+    {
+      "byte_count": 1003,
+      "item": "recognition/grant-control",
+      "ordinal": 2,
+      "request_hash": "sha256:ced2537fb478694d48312336b9a0a6fca7b7232c14acdb8e694011ffba1da963",
+      "sent": "2026-12-31T12:04:41.351084+00:00",
+      "timeout_utc": "2026-12-31T12:34:41.349106+00:00",
+      "bytes": 1253,
+      "received": "2026-12-31T12:05:05.027844+00:00",
+      "sha256": "52e861fb30f48692c92636a8390878c04045a7cecfb7437e0c32785ba88c05d5"
+    },
+    {
+      "byte_count": 55561,
+      "item": "recognition/office-persona",
+      "ordinal": 3,
+      "request_hash": "sha256:a4921843d54bbce235bc14a68ed53134322fb8f7174f112b0cd42228d5096f9b",
+      "sent": "2026-12-31T12:05:05.037329+00:00",
+      "timeout_utc": "2026-12-31T12:35:05.034918+00:00",
+      "bytes": 1186,
+      "received": "2026-12-31T12:05:28.731017+00:00",
+      "sha256": "c1b655ee5c16a67507549b336f253802e9d00f6615d021fc5e0dc5b103f64dad"
+    },
+    {
+      "byte_count": 1068,
+      "item": "recognition/office-control",
+      "ordinal": 4,
+      "request_hash": "sha256:692bf0afceec86649fc2692508327e1caeb4c811cbffc12d77a5b1591604466c",
+      "sent": "2026-12-31T12:05:28.739887+00:00",
+      "timeout_utc": "2026-12-31T12:35:28.737773+00:00",
+      "bytes": 1178,
+      "received": "2026-12-31T12:05:51.419985+00:00",
+      "sha256": "3eacf091330b3e16d0ca4eb25ef3e5a4aafd5702b9bff08c31ebafbbb1c7535e"
+    },
+    {
+      "byte_count": 47178,
+      "item": "recognition/gift-persona",
+      "ordinal": 5,
+      "request_hash": "sha256:7e46d2433e98728187ae2a24c00f3948d5b9932f146ce4925b5979b8b13188da",
+      "sent": "2026-12-31T12:05:51.428791+00:00",
+      "timeout_utc": "2026-12-31T12:35:51.426628+00:00",
+      "bytes": 1146,
+      "received": "2026-12-31T12:06:17.635944+00:00",
+      "sha256": "2e6171bd066787eac96e4e914a2d047e64a997655dbdbbb49c6bbea7fef3b3fc"
+    },
+    {
+      "byte_count": 871,
+      "item": "recognition/gift-control",
+      "ordinal": 6,
+      "request_hash": "sha256:eabed32e9056f23810bf62d19447eb6c1c5b1026a2de876da0ea36521b4adce7",
+      "sent": "2026-12-31T12:06:17.644917+00:00",
+      "timeout_utc": "2026-12-31T12:36:17.642738+00:00",
+      "bytes": 973,
+      "received": "2026-12-31T12:06:45.358840+00:00",
+      "sha256": "b8145ff0d5f9788274954fae8c2d16a70509234c84ea04abf34c481bda80111f"
+    },
+    {
+      "byte_count": 160509,
+      "item": "recognition/judge-1",
+      "ordinal": 7,
+      "request_hash": "sha256:e4a6cbe41971c5af1728a1f59a9f31c593987ad557c74af9d98c3f2ad1d225cd",
+      "sent": "2026-12-31T12:06:45.377531+00:00",
+      "timeout_utc": "2026-12-31T12:36:45.371234+00:00",
+      "bytes": 4818,
+      "received": "2026-12-31T12:07:43.812877+00:00",
+      "sha256": "3cfc9189d5495fe96091da222edc7e866d283dcd3305c00d91853243a3e19bac"
+    },
+    {
+      "byte_count": 160509,
+      "item": "recognition/judge-2",
+      "ordinal": 8,
+      "request_hash": "sha256:8d0210fe576470d1a788a3dcff813ba293ee21de53f472c4801e9ea6af003215",
+      "sent": "2026-12-31T12:07:43.825345+00:00",
+      "timeout_utc": "2026-12-31T12:37:43.821523+00:00",
+      "bytes": 10453,
+      "received": "2026-12-31T12:08:49.295770+00:00",
+      "sha256": "b3d56b6837b9f58c8dc5dd2716cef55aba21b9d97a3402a1d954ed7d70d7998a"
+    }
+  ]
+}

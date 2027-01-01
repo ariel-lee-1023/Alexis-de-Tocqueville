@@ -15,15 +15,16 @@ def main():
     errors=[]
     def require(ok,msg):
         if not ok:errors.append(msg)
-    def load(name):return json.loads((ROOT/'fidelity-ledger'/name).read_text())
+    def load(name):return json.loads((ROOT/'transworld-identity'/name).read_text())
     try:
         core=(SKILL/'SKILL.md').read_text()
-        require(re.search(r'^name: tocqueville-investigator-perspective$',core,re.M),'Unexpected skill name')
+        require(re.search(r'^name: alexis-de-tocqueville$',core,re.M),'Unexpected skill name')
         require((ROOT/'SKILL.md').is_file() and not (ROOT/'SKILL.md').is_symlink(),'Root SKILL.md must be a regular file')
         require((ROOT/'references').is_dir() and not (ROOT/'references').is_symlink(),'Root references must be a real directory')
-        require(not (ROOT/'.agents/skills').exists(),'Unexpected nested runtime package')
+        alias=ROOT/'.agents/skills/alexis-de-tocqueville'
+        require(alias.is_symlink() and alias.readlink()==Path('../..') and alias.resolve()==ROOT, 'The discovery alias must point to this root')
         for p in ROOT.rglob('*'):
-            if '.git' not in p.parts:require(not p.is_symlink(),'Unexpected symlink: '+str(p.relative_to(ROOT)))
+            if '.git' not in p.parts and p!=alias:require(not p.is_symlink(),'Unexpected symlink: '+str(p.relative_to(ROOT)))
         for heading in ['The axis','How I read a question','What I will not concede','How I move in an exchange','How I sound','What my vocabulary is for','When I stop','Loading depth (host-agent note)']:
             require('## '+heading in core,'Missing core section: '+heading)
         for p in sorted(ROOT.rglob('*.md')):
@@ -32,7 +33,8 @@ def main():
             for target in re.findall(r'\[[^\]]*\]\(([^)]+)\)',text):
                 target=target.strip('<>').split('#')[0]
                 if not target or re.match(r'^[a-zA-Z][\w+.-]*:',target):continue
-                path=p.parent/target
+                base=ROOT/'transworld-identity' if p==ROOT/'transworld-identity/history/pre-fixed/provenance.md' else p.parent
+                path=base/target
                 require(path.exists(),f'{p.relative_to(ROOT)}: missing link {target}')
                 if p==ROOT/'README.md':
                     relative=path.relative_to(ROOT)
@@ -60,12 +62,34 @@ def main():
         fidelity=load('fidelity.json')
         if fidelity['stale']:
             require(fidelity['stale']==['runtime_package'] and bool(fidelity.get('maintenance_note')),'Unexplained historical fidelity results')
-            require(fidelity.get('current_runtime_hash')==runtime_hash(),'Runtime changed since maintenance review')
+            require(fidelity.get('current_runtime_hash')==load('fixed-integrity.json')['historical_hash'],'Historical reference hash changed')
         else:
             require(fidelity['content_hash']==runtime_hash(),'Runtime changed: fidelity results are stale')
+        baseline=load('fixed-integrity.json')
+        require(runtime_hash()==baseline['runtime_hash'],'Runtime changed since the fixed-label review')
+        require('<!-- question-map: 2 -->' in core and load('question-map.json')['version']==2,'Work map version mismatch')
+        for rel,sha in baseline['files'].items():
+            require(hashlib.sha256((ROOT/rel).read_bytes()).hexdigest()==sha,'Changed review input: '+rel)
+        for work in load('question-map.json')['works']:
+            for item in work['items']:
+                if item.get('reason'):continue
+                [target]=item['targets']
+                rel,heading=target.split('#',1)
+                require(rel.startswith('references/') and '## '+heading in (ROOT/rel).read_text().splitlines(),'Unresolved reading entry: '+target)
+        recorded=load('evidence.json')['records']+load('passage-records.json')['records']
+        require(len(recorded)==len({r['id'] for r in recorded}),'Duplicate passage ID')
+        homes={t for r in recorded for t in r['runtime_support'] if t.startswith('references/') and 'index.md#' not in t}
+        required={t for w in load('question-map.json')['works'] for row in w['items'] for t in row.get('targets',[])}
+        require(required==homes,'Reading map and evidence destinations differ')
+        require('transworld-identity/full-reading.md' in baseline['files'],'The continuous register needs an integrity entry')
+        snapshot=ROOT/'transworld-identity/validation.json'
+        if snapshot.exists():
+            report=load('validation.json')
+            actual={p.relative_to(ROOT).as_posix():'sha256:'+hashlib.sha256(json.dumps(p.read_text(),ensure_ascii=False,sort_keys=True,allow_nan=False).encode()).hexdigest() for p in [ROOT/'SKILL.md',*(ROOT/'references').rglob('*.md')]}
+            require(actual==report['module_hashes'],'Current assessment module hashes differ')
         hashes=load('test-hashes.json')
         for name,expected in hashes['samples'].items():
-            require(hashlib.sha256((ROOT/'fidelity-ledger/samples'/name).read_bytes()).hexdigest()==expected,'Sample changed: '+name)
+            require(hashlib.sha256((ROOT/'transworld-identity/samples'/name).read_bytes()).hexdigest()==expected,'Sample changed: '+name)
         key=load('discrimination-key.json')['labels'];answers=load('gate-results.json')['discrimination']['answers']
         require(len(answers)==len(key),'Discrimination denominator mismatch')
         measured=sum(a==key[str(i+1)] for i,a in enumerate(answers))/len(answers)
@@ -78,21 +102,26 @@ def main():
         finals=load('projection-final.json');require(len(finals)==len(items),'Incomplete final projection review')
         require(abs(sum(x['score'] for x in finals)/(2*len(finals))-fidelity['projection']['final']['overall'])<1e-8,'Final projection arithmetic mismatch')
         require(load('holdout-split.json')['n_masked']==fidelity['projection']['n_masked'],'Mask count mismatch')
-        for p in (ROOT/'fidelity-ledger/samples').glob('*.md'):
+        for p in (ROOT/'transworld-identity/samples').glob('*.md'):
             for phrase in ['win-win','actionable insights','game changer','as an ai']:
                 require(phrase not in p.read_text().lower(),'Avoid-list violation in '+p.name)
-        require(max(len(p.read_text().split()) for p in (ROOT/'fidelity-ledger/samples').glob('*.md'))>=400,'No sustained-prose sample')
+        require(max(len(p.read_text().split()) for p in (ROOT/'transworld-identity/samples').glob('*.md'))>=400,'No sustained-prose sample')
         # Prevent accidental publishing of the local source corpus or workstation paths.
         for p in ROOT.rglob('*'):
             if '.git' in p.parts or not p.is_file() or p.is_symlink():continue
-            require(p.stat().st_size<350000,'Unexpectedly large tracked artifact: '+str(p.relative_to(ROOT)))
+            rel=p.relative_to(ROOT).as_posix()
+            reviewed_records={'transworld-identity/'+name for name in ('question-map.json','passage-records.json','full-reading.md')}
+            pinned_record=rel in reviewed_records and baseline['files'].get(rel)==hashlib.sha256(p.read_bytes()).hexdigest()
+            run_json=p.is_relative_to(ROOT/'transworld-identity/runs') and p.suffix=='.json'
+            limit=2000000 if pinned_record or run_json else 350000
+            require(p.stat().st_size<limit,'Unexpectedly large tracked artifact: '+rel)
             if p.suffix in {'.md','.json','.py'}:
-                require(('/Users/'+'Extracurriculars/') not in p.read_text(),'Private corpus path in '+str(p.relative_to(ROOT)))
+                require(not any(prefix in p.read_text() for prefix in ('/'+'Users/', '/'+'home/', '/'+'private/tmp/')),'Private corpus path in '+str(p.relative_to(ROOT)))
     except (OSError,KeyError,ValueError) as ex:
         errors.append(str(ex))
     if errors:
         print('\n'.join('ERROR: '+s for s in errors));return 1
     print('PASS: package, links, source IDs, scoring, sample coverage, and current runtime hash.')
-    if fidelity['stale']:print('NOTE: fidelity results are historical; runtime fidelity has not been rerun after maintenance.')
+    if fidelity['stale']:print('NOTE: Earlier fidelity results are historical. The current assessment is separately recorded.')
     return 0
 if __name__=='__main__':sys.exit(main())

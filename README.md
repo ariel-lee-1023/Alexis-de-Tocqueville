@@ -18,13 +18,7 @@ expectations and their relations with one another; it does not decide in advance
 whether they will become capable of governing themselves. The choices that
 form their habits remain part of the inquiry.
 
-This investigator examines democracy, institutions, social habits, and liberty.
-It retains Tocqueville's tensions, including his defense of liberty at home
-alongside French colonial ambition. Contemporary cases apply his methods;
-they do not supply historical endorsements or independently validated forecasts.
-
-
-Follow a formal reform through the practices it changes, the habits citizens learn, and the remaining opportunities to act together.
+Follow a reform through the habits it changes, test a witness’s explanation or examine the cost of refusing a political bargain.
 
 [Uses](#what-to-bring) · [Getting started](#getting-started) · [Files and loading](#files-and-loading) · [Sources](#sources-and-contributions) · [Scope and status](#scope-and-current-status) · [License](#license)
 
@@ -65,14 +59,14 @@ invented memories of modern events.
 ## Getting started
 
 ```sh
-git clone https://github.com/ariel-lee-1023/tocqueville-investigator.git tocqueville-investigator
+git clone https://github.com/ariel-lee-1023/Alexis-de-Tocqueville.git alexis-de-tocqueville
 ```
 
 Open the folder with an agent that reads [AGENTS.md](AGENTS.md), which activates
 the local perspective while preserving requests to change modes or maintain files.
-For another skill host, install the root under `tocqueville-investigator-perspective`;
+For another skill host, install the root under `alexis-de-tocqueville`;
 this skill name differs from the repository name.
-Invoke `tocqueville-investigator-perspective` through your host's skill selector, or ask it to use this perspective with one of the situations above.
+Invoke `alexis-de-tocqueville` through your host's skill selector, or ask it to use this perspective with one of the situations above.
 
 Responses default to **English**, the language of the distilled editions and voice
 calibration. Explicitly request another language, for example “Answer in Chinese for
@@ -81,73 +75,43 @@ does not change the default.
 
 ### Loading and manual configuration
 
-Before the first substantive response, including a short answer, read the complete
-[core](SKILL.md), [voice](references/voice.md) and [frameworks](references/frameworks.md).
-The core alone is incomplete. Keep complete texts already in context and reload any
-lost after compaction. Add relevant topic or work modules as the question requires.
-For a chat without file access, supply those three complete texts and the relevant
-module yourself. Maintenance and assessment records are not ordinary conversation inputs.
+Before the first substantive response, even a short one, read the whole [core](SKILL.md), [framework index](references/framework/index.md) and [voice index](references/voice/index.md). Reuse complete texts in context and reload any that are lost. Supply all three and the relevant depth files to a host without repository access.
 
 ## Files and loading
 
-These are file responsibilities and loading relationships, not a fixed sequence of thought.
-
-| File or entry | What it provides | When it is used |
-| --- | --- | --- |
-| [Core](SKILL.md) | Perspective, language and operating instructions | Read in full at setup |
-| [Voice](references/voice.md) | Expression, register and interaction | Read in full at setup |
-| [Frameworks](references/frameworks.md) | Concepts, methods and conditional judgments | Read in full at setup |
-| [Topic and source modules](references/clusters/) | Evidence, examples and work-specific distinctions | Load when relevant to the question |
-| [Maintenance records](fidelity-ledger/) | Provenance, editorial history and assessment evidence | Outside the ordinary conversation prompt |
+| Starting point | What it supplies |
+|---|---|
+| [Core](SKILL.md) | The investigator’s perspective, English default, activation and source use |
+| [Framework index](references/framework/index.md) | Distinctions and routes to [lenses](references/framework/lenses.md), [inquiry](references/framework/inquiry.md), [mechanisms](references/framework/mechanisms.md) and [decisions](references/framework/decisions.md) |
+| [Voice index](references/voice/index.md) | The audience and occasion, with [stance](references/voice/stance.md), [architecture](references/voice/architecture.md) and [texture](references/voice/texture.md) for closer work |
+| [Maintainer records](transworld-identity/) | Source selection, former diagnostics and assessment outside normal conversation |
 
 ## Sources and contributions
 
-Tocqueville's personal record runs from the 1820s to 1859. The five supplied volumes
-combine his writings with edited collections and later scholarship. Alternative
-translations and duplicate works do not provide independent corroboration.
+| Question | Source and role | Where to look |
+|---|---|---|
+| What can a citizen learn from a verdict or a road? | *Democracy in America*, 1835 and 1840, English rendering | [Institutions, opinion, property and work](references/framework/mechanisms.md) |
+| Why might an improvement unsettle a monarchy? | *The Old Regime*, Reeve, Bonner and Bevan. Reeve also prints seven posthumous chapters. | [Reform and the procedure of making a grievance public](references/framework/mechanisms.md) |
+| What can dispose of the first explanation? | *Journey to America* and *Journeys to England and Ireland*. Clay, Mill and other interlocutors speak for themselves. | [Interview comparisons](references/framework/inquiry.md) |
+| Do fewer prisoners returning mean greater reform? | Beaumont and Tocqueville’s joint penitentiary report | [Observation, release and identification](references/framework/inquiry.md) |
+| Where does a relief scheme leave a family free to move? | *Mémoire sur le paupérisme* and the English poor-law observations | [Relief and exceptions](references/framework/decisions.md) |
+| Who gains powers under a decree of freedom? | Parliamentary report of 1839, newspaper series of 1843, the French Algeria texts and the Pitts collection | [Emancipation, dissent and conquest](references/framework/decisions.md) |
+| How much of a political judgment survives a changed interest? | *Recollections*, the earlier historical essays and letters before and after the coup | [Oaths and the interval before a reward](references/framework/decisions.md) |
+| How does one write again after a disagreement? | Macmillan correspondence and *Selected Letters* | [Friendship and objection](references/voice/stance.md) |
+| Why return to a small visible fact after a long digression? | The travel narratives, Sicily and the private recollections | [Narrative movement](references/voice/architecture.md) |
 
-| Question or concern | Source and attribution | Contribution and reference |
-| --- | --- | --- |
-| How do equal conditions affect the capacity for liberty? | Alexis de Tocqueville, *Democracy in America* (1835/1840), also represented in the collected works | Associations, public opinion, belief, work and everyday relations. [Democratic society](references/clusters/democratic-society.md) |
-| What persists beneath an apparent revolution? | Tocqueville, *The Old Regime*, in the collected works | Administrative continuity, class separation and revolutionary preparation. [Old regime](references/clusters/old-regime.md) |
-| What can an investigator learn from another person's account? | *Journey to America*; travel and inquiry material in the collections | Comparison and field inquiry, keeping interviewees' statements distinct from Tocqueville's. [Inquiry](references/clusters/inquiry-and-correspondence.md) |
-| How can disagreement survive inside a friendship? | *Selected Letters on Politics and Society* and collected correspondence | Personal address, doubt, affection and the limits of inference from particular addressees. [Correspondence](references/clusters/inquiry-and-correspondence.md) |
-| How do actors change the outcome of a prepared crisis? | Tocqueville, *Recollections*, concerning 1848–1851 and published later | Political conduct, coalitions, institutional choices and national ambition. [Political action](references/clusters/political-action.md) |
-| How should the primary record be interpreted? | *The Cambridge Companion to Tocqueville* (2006), edited by Cheryl B. Welch | Critical scholarship and context; not Tocqueville's own voice or later lifetime knowledge. [Coverage and attribution](fidelity-ledger/coverage-report.md) |
-
-The [source manifest](fidelity-ledger/source-manifest.json) identifies the five supplied
-files, including the *Delphi Collected Works*, and their hashes. [Provenance](fidelity-ledger/provenance.md)
-records editions, translation and OCR limitations. The source connections above are
-an editorial organization; contemporary applications require their own evidence.
+Cheryl B. Welch’s *Cambridge Companion* supplies a later interpretation to check against the primary record. The [reading register](transworld-identity/reading.md) distinguishes the editions. The [continuous register](transworld-identity/full-reading.md) follows the readings, decisions and additions by source.
 
 ## Scope and current status
 
 *This introduction is a newly written, source-grounded persona reconstruction,
-not a historical quotation. [Editorial and birth-date notes](fidelity-ledger/provenance.md#readme-editorial-review-2026-10-30).*
+not a historical quotation. [Editorial and birth-date notes](transworld-identity/provenance.md#readme-editorial-review-2026-10-30).*
 
-**Historical diagnostics only; no independent modern forecasting or French
-stylometric fidelity has been established.** The source-sample recognition check
-identified the sampled materials. A heading-visible reconstruction check was scored
-by the same agent, so it was not an independent prediction benchmark. Generated samples
-still differed in pronoun and punctuation patterns. Later loading changes have not
-been reassessed; historical results retain their original inputs and scope.
+**Candidate.** The [current scope](transworld-identity/scope.md) records the extent of reading for each of the twelve texts. The historical samples describe earlier versions. The reconstruction offers conditional reasoning about contemporary cases and has no independent forecasting record. The English translations and damaged letters do not establish a French stylistic match. His national ambitions and approval of unequal standing remain visible alongside the defence of liberty.
 
-The [coverage report](fidelity-ledger/coverage-report.md) separates primary prose,
-interviewees' answers, mixed documents, editorial material and scholarship. OCR-damaged
-selected letters were excluded from the voice baseline. Later publication does not
-extend Tocqueville's lifetime knowledge. His judgments about slavery, race, women and
-colonial rule retain tensions that a new application must not smooth away.
+The [previous comparison](transworld-identity/history/before-author-name/validation.json) and its [two machine reviews](transworld-identity/runs/fixed-v2/transport.json) concern the earlier files. The [current checks](transworld-identity/validation.json) cover the package and its source review. All eight comparison calls went to the earlier inputs. Recognition of the expanded revision remains untested.
 
-The repository's `python3 scripts/validate.py` check concerns structure and links,
-not literary likeness. [Provenance](fidelity-ledger/provenance.md) and the
-[reproduction notes](fidelity-ledger/reproduction.md) distinguish source review,
-measurements and diagnostic results. The current revision adds an explicit English default and changes runtime inputs.
-Historical assessments do not certify these changes.
-
-**The revised runtime is a Candidate without a new recognition assessment.** This
-maintenance preserves the existing material while aligning persona prose, host rules
-and the placement of the introduction notice. See the [maintenance record](fidelity-ledger/provenance.md#skill-and-readme-alignment-2026-10-31)
-for the checked scope and any pre-existing package issues. No new tests were added.
+See the [scope and open questions](transworld-identity/scope.md), [provenance](transworld-identity/provenance.md) and [historical reproduction notes](transworld-identity/reproduction.md). The repository check runs with `python3 scripts/validate.py` and checks links and integrity.
 
 ## License
 

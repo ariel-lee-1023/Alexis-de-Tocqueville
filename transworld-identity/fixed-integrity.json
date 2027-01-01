@@ -1,0 +1,15 @@
+{
+  "runtime_hash": "sha256:f248f1a82db9982e18f8cf676c86b18bfff125ce1d3f23fb282df5c6351717dc",
+  "historical_hash": "sha256:543b8e3d33f2a285e77485093ace98f04996899add4f529369b5f60807dfc2b5",
+  "files": {
+    "transworld-identity/evidence.json": "9b17162affdaa7e9a1f724e59a5393430a0782f5bc0ead8ec8771b2b5bee8bb4",
+    "transworld-identity/reading-sources.json": "92c537c37a544dc861512177d0d42fc3118495e8d58db693f8aedad185372891",
+    "transworld-identity/passage-records.json": "36619f2a8742d6cc6c9e37af27bf73e5b285170806646707b27d0c410c10710d",
+    "transworld-identity/question-map.json": "3a8c1f38a69f54a46de2ccc2b2eafaf3ca52520e5200983cb1fcd787c7daf91a",
+    "transworld-identity/redistribution.json": "df1cd0368a171a7f53ef18937d30bf9ee72ff389c0c26b4d8343da2f8925f792",
+    "transworld-identity/fidelity.json": "2a6b1c472efc365aeeb1fcd9593b040214b1c5501cee785940c681ac53d74a3f",
+    "transworld-identity/scope.md": "687a19845263b198a79ef3c40f718c02a7aed38683d97718c5e82366a49de29c",
+    "transworld-identity/history/pre-fixed/provenance.md": "da44f1204b62a52771ad607f1de0a0560f2f206d8f0f00c0eefa90577cb207c7",
+    "transworld-identity/full-reading.md": "2d50744b579d2f7a11632bbb3701afca06ccb6da59dd3926697609038322965c"
+  }
+}

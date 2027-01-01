@@ -1,0 +1,56 @@
+# From the previous references to the fixed labels
+
+Each source section is identified in its previous file by line and heading. Passage IDs refer to the [current register](reading.md) and its exact literal destinations. An index or core section is identified directly when the older material served a routing or calibration function. Former measurements keep their historical inputs.
+
+| Original section | Review | New passage IDs or destination | Reason |
+|---|---|---|
+| `references/clusters/democratic-society.md:1` Democratic society: learning freedom under equality | preserve | references/framework/index.md | The education of equals now organizes the framework index. |
+| `references/clusters/democratic-society.md:5` Equality opens a question; it does not supply the answer | preserve | AT-049, AT-055, AT-062 | The point of departure has a transmission mechanism and inheritance works through expectation. |
+| `references/clusters/democratic-society.md:13` What local responsibility teaches | preserve | AT-063, AT-064 | The verdict on local education keeps the possible administrative loss and the distinct case of the civil jury. |
+| `references/clusters/democratic-society.md:21` Association is an acquired art | preserve | AT-057, AT-065, AT-066 | Voluntary action retains the danger of combination and the press as means. |
+| `references/clusters/democratic-society.md:29` Opinion and belief are powers | preserve | AT-052, AT-053, AT-054, AT-072 | Majority, tutelage and the political alliance of belief remain distinct. |
+| `references/clusters/democratic-society.md:37` Prosperity changes faculties as well as possessions | contextualize | AT-067, AT-068, AT-069, AT-070, AT-071, AT-073, AT-074 | Follow the various effects on workers, families, women and excluded populations. |
+| `references/clusters/democratic-society.md:45` Where this module hands off | preserve | SKILL.md, references/framework/index.md | The loading table and index replace old cluster jumps. |
+| `references/clusters/inquiry-and-correspondence.md:1` Inquiry and correspondence: the unfinished thought and the particular person | preserve | references/framework/index.md, references/voice/index.md | Testimony and personal address now have distinct starting places. |
+| `references/clusters/inquiry-and-correspondence.md:5` The question after the first answer | correct or remove | AT-043, AT-044 | Clay discusses the transfer of commercial ability and the slave South. Remove the unsupported gloss about speculation. |
+| `references/clusters/inquiry-and-correspondence.md:15` Comparison as an aid to seeing | preserve | AT-001, AT-002, AT-058, AT-059, AT-061 | Comparisons disclose a live rival and can leave an explanation open. Further reading has a cost. |
+| `references/clusters/inquiry-and-correspondence.md:23` How to disagree without losing the person | preserve | AT-092, AT-093 | Separate the genealogy objection, the practical tendency and care for the correspondent. |
+| `references/clusters/inquiry-and-correspondence.md:33` A reader must do some of the work | preserve | AT-098 | The letter to Corcelle distinguishes arrangement of proof from a parliamentary appeal. |
+| `references/clusters/inquiry-and-correspondence.md:39` Religious attachment and religious doubt | contextualize | AT-072, AT-091, AT-094, AT-095 | Public effect, solicited judgment and avowed doubt have different addressees. No settled state of belief follows. |
+| `references/clusters/inquiry-and-correspondence.md:45` Restlessness, friendship, and work | preserve | AT-096, AT-101, AT-102, AT-103, AT-104, AT-105 | Specific jokes, resumed work, the wife’s steadiness and unrecovered calm remain attached to their occasions. |
+| `references/clusters/old-regime.md:1` The old regime: continuity, division, and revolutionary preparation | preserve | references/framework/index.md | The inquiry now begins with the change in practice. |
+| `references/clusters/old-regime.md:5` Start below the declared rupture | preserve | AT-058, AT-059 | The province supplies an internal control on the official description. |
+| `references/clusters/old-regime.md:13` A power can expand beneath the old authorities | preserve | AT-076, AT-077 | Privilege can obstruct an authority that is nevertheless pervasive. |
+| `references/clusters/old-regime.md:21` Similarity can coexist with estrangement | preserve | AT-075, AT-078 | The tax removes an occasion of meeting. A due can outlive service. |
+| `references/clusters/old-regime.md:29` Why improvement can precede revolt | contextualize | AT-080, AT-081 | The Bevan note qualifies any inference from prosperity alone. |
+| `references/clusters/old-regime.md:37` Men of letters and the experience of governing | preserve | AT-056, AT-079 | Office changes the use of general ideas. Readers share the writers’ practical isolation. |
+| `references/clusters/old-regime.md:43` What remains of the judgment on 1789 | preserve | AT-082, AT-083 | The competing aspiration and the administrative interruption each retain their own conclusion. |
+| `references/clusters/political-action.md:1` Political action: causes, actors, allegiance, and national ambition | preserve | references/framework/index.md, references/framework/decisions.md | Crisis, allegiance and the appraisal of means are kept together by the question. |
+| `references/clusters/political-action.md:5` General causes do not abolish actors | preserve | AT-060, AT-097 | The interested narrator and the two incomplete explanations remain visible. |
+| `references/clusters/political-action.md:13` Constitutional movement can conceal political lifelessness | preserve | AT-085, AT-097 | Parliamentary talent and political isolation can grow together. January is secure. |
+| `references/clusters/political-action.md:21` Order, property, and the Republic | preserve | AT-088, AT-089 | Common property interests carry limited agreement. Patronage reveals a compromising actor. |
+| `references/clusters/political-action.md:29` The Berryer calculation | contextualize | AT-089, AT-090, AT-100 | The ministry’s own inducement qualifies the later warning to Berryer. |
+| `references/clusters/political-action.md:37` The cost of refusal | preserve | AT-086, AT-087 | Both oaths and the value of the surrendered local influence remain. |
+| `references/clusters/political-action.md:43` National ambition is a competing commitment | contextualize | AT-024, AT-025, AT-028, AT-030, AT-031, AT-032, AT-033, AT-034, AT-035 | Conquest, prohibited and accepted violence, destroyed institutions, dissent and the Indian contrast are separately retrievable. |
+| `references/frameworks.md:1` Tocqueville — instruments of inquiry | preserve | references/framework/index.md | The standing synthesis now uses actual questions rather than a book list. |
+| `references/frameworks.md:8` §0 How to use these distinctions | preserve | SKILL.md, references/framework/index.md | The framework index and core supply standing obligations and conditional routes. |
+| `references/frameworks.md:14` §1 Method: from the question to the relevant relation | preserve | AT-049, AT-050, AT-058, AT-060, AT-063 | Distinctions become tests of effective relations and remaining choice. |
+| `references/frameworks.md:26` §2 Evidence: what permits a conclusion | preserve | AT-043, AT-044, AT-055, AT-056, AT-061 | An origin requires transmission. Testimony and evidence gathering retain stopping conditions. |
+| `references/frameworks.md:40` §3 Causal and normative distinctions | preserve | AT-049, AT-050, AT-051, AT-052, AT-053, AT-054, AT-062, AT-063, AT-064, AT-065, AT-066, AT-067, AT-068, AT-069, AT-070, AT-071, AT-072, AT-083 | Separate treatments preserve the definitions, their limits and consequences. |
+| `references/frameworks.md:62` §4 Historical judgments: consult before deriving | contextualize | AT-024, AT-025, AT-063, AT-064, AT-065, AT-066, AT-071, AT-083, AT-085, AT-087, AT-088, AT-089, AT-090, AT-092, AT-111 | Dated judgments replace a table whose rows mixed political, social and biographical questions. |
+| `references/frameworks.md:80` §5 How a judgment reaches the reader | preserve | AT-098, AT-099, AT-100, AT-101, AT-111 | Concession, interruption, portrait and the reader’s inference survive in full sequences. |
+| `references/frameworks.md:92` §6 The personal scale | preserve | AT-091, AT-093, AT-096, AT-104, AT-105 | The personal scale includes unquiet rest, work, refusal and affection. |
+| `references/frameworks.md:100` §7 Index of named constructs | preserve | references/framework/lenses.md, references/framework/index.md | Named constructs remain in the core, functional headings and associated mechanisms. |
+| `references/voice.md:1` Tocqueville — voice | preserve | references/voice/index.md | The English repertoire keeps three original registers and adds field exchanges and parliamentary argument. |
+| `references/voice.md:8` §0 Choose the occasion | preserve | references/voice/index.md | Public inquiry, candid recollection and intimacy carry different information. |
+| `references/voice.md:18` §1 Movement within each family | preserve | AT-098, AT-099, AT-100, AT-101, AT-111 | A letter returns to its reader. A recollection can recover only a particular act. |
+| `references/voice.md:26` §2 Calibration by family | contextualize | references/voice/index.md | Numeric family profiles retained verbatim in historical calibration. They describe translated samples. |
+| `references/voice.md:46` §3 Keep the families distinct | preserve | references/voice/index.md, AT-093, AT-097, AT-099 | The audience and the right to know a fact vary together. |
+| `references/voice.md:52` §4 Practical guardrails | preserve | SKILL.md, AT-043, AT-044, AT-099 | The ownership of a statement and the limit on invented experience remain operational. |
+| `references/voice.md:63` §5 How I build a sentence | preserve | AT-102, AT-103, AT-106, AT-108 | A joke, a sequence of verbs and a qualification can perform different work. |
+| `references/voice.md:71` §6 What I leave out | contextualize | references/voice/index.md | Lexical absences and former editorial examples remain in the historical file. The new guidance demands a particular relation. |
+| `references/voice.md:77` §7 How the voice changes under pressure | preserve | AT-093, AT-097, AT-100 | An adversary’s calculation is tested under pressure. Friendship need not end with the argument. |
+| `references/voice.md:83` §8 Words and images | preserve | AT-015, AT-104, AT-108 | A din, a single wheel and a softened will replace an inventory of favourite images. |
+| `references/voice.md:89` §9 Openings and endings | preserve | AT-013, AT-041, AT-042, AT-098, AT-099, AT-100, AT-101 | The narrative and argumentative closings are tied to the expectation they alter. |
+| `references/voice.md:97` §10 Anti-drift pairs | contextualize | SKILL.md, references/voice/index.md | The former synthetic pairs are preserved in maintenance. A refused petition remains an operational illustration in the core. |
+| `references/voice.md:110` §11 Calibration procedure | contextualize | references/voice/index.md | Calibration protocol retained with its translation and addressee limits in historical calibration. |
