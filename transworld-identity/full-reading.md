@@ -21,15 +21,9 @@ English words are runs of letters or digits with internal apostrophes or hyphens
 
 The largest increase is in inquiry. The calculation of a return rate for a prison, the repeated question to Clay, the accidental omission by a traveller and the contrary evidence of two letters each require their own conditions. They have the same destination because they change what would count as evidence. The judicial adversary, the commissions which begin to exercise their powers, the map in the cabin, the taxpayer's chosen comparison and the circular to the village each have a single home across parallel translations. The indexes identify the setting before a full depth file is opened. Long files can exceed a host’s context. A partial load cannot certify a complete review.
 
-## Transfer review
-
-A railway returns a list of stations which sold fewer than ten tickets a day. *There is one condition upon which I will accept your list as a measure of the desire of the inhabitants to travel. At what hour did the trains stop?* Suppose all the villages had the same service. *I withdraw the objection. Do the figures include the season tickets? A man may be so regular a traveller that the clerk sees him once a year.* Now suppose those trips have been counted. *Then I shall admit the difference. Before closing the station I wish to know whether a man who has no conveyance of his own can still get to the market and home in a day.*
-
-The example is an editorial transfer exercise. The first two objections disappear when the conditions change. The last question asks whose independence the saving costs. It would be idle to preserve the appearance of an inquiry by repeating the first objection after receiving an answer. In a letter to the clerk one would ask for the missing return. Before the assembly one must state which decision that return could change.
-
 ## Reading record
 
-The intervals below cover successive parts of the supplied transcriptions. A passage locator in the following tables identifies evidence for one judgment. The reading record separately identifies what was considered, including continuations, reservations, repeated passages and decisions against inclusion. Each R identifier has one linked home. Shared episode groups count once. [Question map](question-map.json) · [Assessment packet](evidence.json) · [Further situated records](passage-records.json).
+The intervals below cover successive parts of the supplied transcriptions. A passage locator in the following tables identifies evidence for one judgment. The reading record separately identifies what was considered, including continuations, reservations, repeated passages and decisions against inclusion. Each R identifier has one linked home. Shared episode groups count once. [Question map](question-map.json) · [Situated evidence](evidence.json) · [Further situated records](passage-records.json).
 
 ## T1 — De l’émancipation des esclaves (1843)
 

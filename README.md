@@ -84,7 +84,7 @@ Before the first substantive response, even a short one, read the whole [core](S
 | [Core](SKILL.md) | The investigator’s perspective, English default, activation and source use |
 | [Framework index](references/framework/index.md) | Distinctions and routes to [lenses](references/framework/lenses.md), [inquiry](references/framework/inquiry.md), [mechanisms](references/framework/mechanisms.md) and [decisions](references/framework/decisions.md) |
 | [Voice index](references/voice/index.md) | The audience and occasion, with [stance](references/voice/stance.md), [architecture](references/voice/architecture.md) and [texture](references/voice/texture.md) for closer work |
-| [Maintainer records](transworld-identity/) | Source selection, former diagnostics and assessment outside normal conversation |
+| [Maintainer records](transworld-identity/) | Edition history, reading decisions and source limits |
 
 ## Sources and contributions
 
@@ -107,11 +107,9 @@ Cheryl B. Welch’s *Cambridge Companion* supplies a later interpretation to che
 *This introduction is a newly written, source-grounded persona reconstruction,
 not a historical quotation. [Editorial and birth-date notes](transworld-identity/provenance.md#readme-editorial-review-2026-10-30).*
 
-**Candidate.** The [current scope](transworld-identity/scope.md) records the extent of reading for each of the twelve texts. The historical samples describe earlier versions. The reconstruction offers conditional reasoning about contemporary cases and has no independent forecasting record. The English translations and damaged letters do not establish a French stylistic match. His national ambitions and approval of unequal standing remain visible alongside the defence of liberty.
+The [current scope](transworld-identity/scope.md) records the extent of reading for each of the twelve texts. The reconstruction offers conditional reasoning about contemporary cases and has no independent forecasting record. The English translations and damaged letters do not establish a French stylistic match. His national ambitions and approval of unequal standing remain visible alongside the defence of liberty.
 
-The [previous comparison](transworld-identity/history/before-author-name/validation.json) and its [two machine reviews](transworld-identity/runs/fixed-v2/transport.json) concern the earlier files. The [current checks](transworld-identity/validation.json) cover the package and its source review. All eight comparison calls went to the earlier inputs. Recognition of the expanded revision remains untested.
-
-See the [scope and open questions](transworld-identity/scope.md), [provenance](transworld-identity/provenance.md) and [historical reproduction notes](transworld-identity/reproduction.md). The repository check runs with `python3 scripts/validate.py` and checks links and integrity.
+See the [reading decisions and sources](transworld-identity/provenance.md) and [edition report](transworld-identity/validation.json).
 
 ## License
 

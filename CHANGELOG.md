@@ -1,3 +1,7 @@
+# Sources and reading record · 1 January 2027
+
+The two indexes lead to the seven references. The continuous register follows the twelve texts through their apparatus, marks the duplicate Reeve text and identifies conflicts in the colonial reports. The five-text measurement scripts and their workflow have been retired. [Current edition](transworld-identity/validation.json)
+
 # Root layout — 2026-09-12
 
 ## Activation entry (2026-09-17)
